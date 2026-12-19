@@ -26,10 +26,23 @@ You can follow the discussion in [Pull requests](https://github.com/Rexmen1/RexK
 - **Merge.** A maintainer accepts the change into `main`, the shared version of these files.
 - **Restart.** RKSync checks the review and downloads eligible files. Once the update is ready, it takes effect on a server restart. If an admin also edited the same file on the server, the team resolves the conflict first.
 
-You may also see PRs from RKSync. These share settings that staff have already changed on the server. Players can open their own PRs independently.
+Staff edits to whitelisted server files can also sync directly to GitHub.
 
 ## What belongs here
 
 Only files explicitly selected by server admins can sync. Adding a new file to this repository cannot make the server load it.
 
 **Everything posted here is public.** Keep passwords, tokens, private player information and unedited logs out of files, issues, screenshots and PRs. If you find exposed credentials or a security issue, contact server staff privately.
+
+## License and reuse
+
+You’re welcome to read these files, learn from them, and fork the repo to test
+a fix or open a pull request. Please get permission before using RexKraft’s
+original configs or menus on another server, selling them, or sharing them
+outside the contribution process.
+
+You keep ownership of your contributions and give RexKraft permission to
+adapt, publish and run them, including in future seasons. Only submit work
+you have permission to share. Third-party material keeps its own terms.
+
+Read the [RexKraft Community Contribution License v1.0](LICENSE) before submitting changes.

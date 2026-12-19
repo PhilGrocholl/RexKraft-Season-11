@@ -1,0 +1,48 @@
+RexKraft Community Contribution License v1.0
+
+1. Scope
+
+This license covers the original configuration files, menus, text and other
+material in this repository to the extent the rights holders can license them.
+"RexKraft" means the operators of the RexKraft Minecraft server. Copyright
+remains with each rights holder. All rights not expressly granted are reserved.
+
+2. What you may do
+
+You may read the files and learn from them. You may fork, download, modify
+and test the files, including on a private test server, to investigate issues
+or prepare contributions to RexKraft. You may share those changes through
+GitHub forks, issues and pull requests for that purpose. Keep this license
+and existing attribution notices with copies you share.
+
+3. Limits on reuse
+
+Unless you have separate permission from the relevant rights holders, you
+may not use protected material from this repository to operate another
+server, redistribute it outside the contribution process, sell it, or
+rebrand it as your own. This license grants no right to use RexKraft branding
+to imply endorsement.
+
+These limits do not restrict independent work, ideas, facts, game mechanics
+or anything else outside copyright protection. They do not override rights
+you have under applicable law, GitHub's Terms of Service (including viewing
+and forking public repositories), or a separate license. Third-party material,
+including plugin defaults, remains subject to its own terms.
+
+4. Contributions
+
+You keep ownership of your contributions. By intentionally submitting a
+contribution for inclusion after this license is published, you confirm you
+have the right to do so and agree to make it available under this license.
+
+You also grant RexKraft a non-exclusive, worldwide, perpetual, irrevocable,
+royalty-free license to copy, modify, combine, deploy, display and distribute
+your contribution as part of operating, maintaining and developing RexKraft,
+including future seasons and public configuration repositories. RexKraft
+may authorize its maintainers and hosting providers to exercise these rights
+on its behalf. No transfer of copyright is required.
+
+5. Warranty
+
+To the extent permitted by law, the material is provided as is, without
+warranty. You are responsible for testing changes in a safe environment.
