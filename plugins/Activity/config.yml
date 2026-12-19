@@ -1,0 +1,1022 @@
+settings:
+  debug:
+    enabled: false
+    log-blocks: false
+    log-entities: false
+    log-rewards: false
+    log-boosts: false
+    log-startup: false
+    log-anti-abuse: false
+
+anti-abuse:
+  # Paper native spawner mob check (prevents spawner grinders)
+  spawner-mobs:
+    enabled: false
+    multiplier: 0.0          # 0.0 = no rewards, 0.5 = 50% chance, 1.0 = normal
+
+  # Radius bucket grinder check (prevents funnel grinders/mob farms)
+  mob-kill-area:
+    enabled: false           # default off as requested
+    radius: 16               # block radius bucket
+    window-seconds: 60       # time window in seconds
+    max-kills: 25            # max kills allowed in this radius within window
+    multiplier: 0.0          # multiplier applied once max-kills is reached (0.0 = no rewards, 0.5 = half)
+
+  # Anti cobble-gen / macro-farming re-breaking identical coordinates
+  block-reuse:
+    enabled: false            # anti cobble-gen / macro-farming identical coords
+    window-seconds: 60       # time window in seconds
+    threshold: 3             # max times exact coordinate can be broken in window
+    multiplier: 0.0          # multiplier for repeated breaks (0.0 = no rewards)
+    max-tracked-blocks: 64   # memory bound per player
+
+  # Multi-break per-tick check (prevents Trench, Timber, Veinminer, and Nuker exploits in a single tick)
+  blocks-per-tick:
+    enabled: true
+    max-blocks: 1            # max blocks counted for rewards per player per tick (50ms)
+boosts:
+  chance:
+    first:
+      multiplier: 1.03
+      description: "3% increased reward chance"
+      permission: "activity.boost.chance.first"
+    second:
+      multiplier: 1.06
+      description: "6% increased reward chance"
+      permission: "activity.boost.chance.second"
+    third:
+      multiplier: 1.09
+      description: "9% increased reward chance"
+      permission: "activity.boost.chance.third"
+    fourth:
+      multiplier: 1.12
+      description: "12% increased reward chance"
+      permission: "activity.boost.chance.fourth"
+    fifth:
+      multiplier: 1.15
+      description: "15% increased reward chance"
+      permission: "activity.boost.chance.fifth"
+    sixth:
+      multiplier: 1.18
+      description: "18% increased reward chance"
+      permission: "activity.boost.chance.sixth"
+    seventh:
+      multiplier: 1.21
+      description: "21% increased reward chance"
+      permission: "activity.boost.chance.seventh"
+    eighth:
+      multiplier: 1.24
+      description: "24% increased reward chance"
+      permission: "activity.boost.chance.eighth"
+    ninth:
+      multiplier: 1.27
+      description: "27% increased reward chance"
+      permission: "activity.boost.chance.ninth"
+    tenth:
+      multiplier: 1.30
+      description: "30% increased reward chance"
+      permission: "activity.boost.chance.tenth"
+    super:
+      multiplier: 1.70
+      description: "70% increased reward chance"
+      permission: "activity.boost.chance.super"
+    double:
+      multiplier: 2.0
+      description: "100% increased reward chance"
+      permission: "activity.boost.chance.double"
+  amount:
+    first:
+      multiplier: 1.1
+      description: "10% more rewards"
+      permission: "activity.boost.amount.first"
+    second:
+      multiplier: 1.2
+      description: "20% more rewards"
+      permission: "activity.boost.amount.second"
+    third:
+      multiplier: 1.3
+      description: "30% more rewards"
+      permission: "activity.boost.amount.third"
+    fourth:
+      multiplier: 1.4
+      description: "40% more rewards"
+      permission: "activity.boost.amount.fourth"
+    fifth:
+      multiplier: 1.5
+      description: "50% more rewards"
+      permission: "activity.boost.amount.fifth"
+    sixth:
+      multiplier: 1.6
+      description: "60% more rewards"
+      permission: "activity.boost.amount.sixth"
+    seventh:
+      multiplier: 1.7
+      description: "70% more rewards"
+      permission: "activity.boost.amount.seventh"
+    eighth:
+      multiplier: 1.8
+      description: "80% more rewards"
+      permission: "activity.boost.amount.eighth"
+    ninth:
+      multiplier: 1.9
+      description: "90% more rewards"
+      permission: "activity.boost.amount.ninth"
+    tenth:
+      multiplier: 2.0
+      description: "100% more rewards"
+      permission: "activity.boost.amount.tenth"
+      
+activities:
+  woodcutting:
+    enabled: true
+    default-amount: 1
+    blocks:
+      # Logs
+      - 'OAK_LOG'
+      - 'SPRUCE_LOG'
+      - 'BIRCH_LOG'
+      - 'JUNGLE_LOG'
+      - 'ACACIA_LOG'
+      - 'DARK_OAK_LOG'
+      - 'MANGROVE_LOG'
+      - 'CHERRY_LOG'
+      - 'PALE_OAK_LOG'
+      - 'CRIMSON_STEM'
+      - 'WARPED_STEM'
+    
+      # Woods
+      - 'OAK_WOOD'
+      - 'SPRUCE_WOOD'
+      - 'BIRCH_WOOD'
+      - 'JUNGLE_WOOD'
+      - 'ACACIA_WOOD'
+      - 'DARK_OAK_WOOD'
+      - 'MANGROVE_WOOD'
+      - 'CHERRY_WOOD'
+      - 'PALE_OAK_WOOD'
+      - 'CRIMSON_HYPHAE'
+      - 'WARPED_HYPHAE'
+    
+      # Stripped Logs
+      - 'STRIPPED_OAK_LOG'
+      - 'STRIPPED_SPRUCE_LOG'
+      - 'STRIPPED_BIRCH_LOG'
+      - 'STRIPPED_JUNGLE_LOG'
+      - 'STRIPPED_ACACIA_LOG'
+      - 'STRIPPED_DARK_OAK_LOG'
+      - 'STRIPPED_MANGROVE_LOG'
+      - 'STRIPPED_CHERRY_LOG'
+      - 'STRIPPED_PALE_OAK_LOG'
+      - 'STRIPPED_CRIMSON_STEM'
+      - 'STRIPPED_WARPED_STEM'
+    
+      # Stripped Woods
+      - 'STRIPPED_OAK_WOOD'
+      - 'STRIPPED_SPRUCE_WOOD'
+      - 'STRIPPED_BIRCH_WOOD'
+      - 'STRIPPED_JUNGLE_WOOD'
+      - 'STRIPPED_ACACIA_WOOD'
+      - 'STRIPPED_DARK_OAK_WOOD'
+      - 'STRIPPED_MANGROVE_WOOD'
+      - 'STRIPPED_CHERRY_WOOD'
+      - 'STRIPPED_PALE_OAK_WOOD'
+      - 'STRIPPED_CRIMSON_HYPHAE'
+      - 'STRIPPED_WARPED_HYPHAE'
+    
+      # Leaves
+      - 'OAK_LEAVES'
+      - 'SPRUCE_LEAVES'
+      - 'BIRCH_LEAVES'
+      - 'JUNGLE_LEAVES'
+      - 'ACACIA_LEAVES'
+      - 'DARK_OAK_LEAVES'
+      - 'MANGROVE_LEAVES'
+      - 'CHERRY_LEAVES'
+      - 'PALE_OAK_LEAVES'
+      - 'AZALEA_LEAVES'
+      - 'FLOWERING_AZALEA_LEAVES'
+    
+      # Mushrooms / Others
+      - 'MUSHROOM_STEM'
+      - 'BROWN_MUSHROOM_BLOCK'
+      - 'RED_MUSHROOM_BLOCK'
+      - 'MANGROVE_ROOTS'
+    rewards:
+      woodcuttingcluescroll:
+        chance: 0.006
+        cooldown: 82800
+        commands:
+          - 'cluescroll give {player} scroll mystery mystery {amount}'    
+      woodcuttingtokens:
+        chance: 14
+        commands:
+          - 'tokens give {player} {amount} -s -sf'
+      woodcuttingbattlepass:
+        chance: 0.023
+        commands:
+          - 'bpa give points {player} {amount}'
+      woodcuttingshards:
+        chance: 0.084
+        commands:
+          - 'shard give {player} {amount}'
+      woodcuttingspawnershards:
+        chance: 0.021
+        cooldown: 5
+        commands:
+          - 'spawnershards give {player} {amount}'
+      woodcuttingsouls:
+        chance: 2.1
+        commands:
+          - 'souls give {player} {amount} -s -sf'
+      power_stone:
+        chance: 0.0041
+        commands:
+          - 'discord broadcast #1136188318351110315 {player} got power stone'
+          - 'mm i give -d {player} power_stone {amount}'
+          - 'svar add power_stone 1'
+          - 'svar add personal_power_stone 1 {player} silent:true'
+  farming:
+    enabled: true
+    default-amount: 1
+    fully-grown: true
+    blocks:
+      - 'BEETROOTS'
+      - 'CARROTS'
+      - 'COCOA'
+      - 'NETHER_WART'
+      - 'POTATOES'
+      - 'WHEAT'
+      - 'PUMPKIN'
+      - 'MELON'
+      - 'SUGAR_CANE'
+    rewards:
+      farmingcluescroll:
+        chance: 0.004
+        cooldown: 82800
+        commands:
+          - 'cluescroll give {player} scroll mystery mystery {amount}'    
+      farmingtokens:
+        chance: 6.0
+        commands:
+          - 'tokens give {player} {amount} -s -sf'
+      farmingbattlepass:
+        chance: 0.0099
+        commands:
+          - 'bpa give points {player} {amount}'
+      farmingshards:
+        chance: 0.037
+        commands:
+          - 'shard give {player} {amount}'
+      farmingspawnershards:
+        chance: 0.0091
+        cooldown: 5
+        commands:
+          - 'spawnershards give {player} {amount}'
+      farmingsouls:
+        chance: 0.91
+        commands:
+          - 'souls give {player} {amount} -s -sf'
+      mind_stone:
+        chance: 0.0018
+        commands:
+          - 'discord broadcast #1136188318351110315 {player} got mind stone'
+          - 'mm i give -d {player} mind_stone {amount}'
+          - 'svar add mind_stone 1'
+          - 'svar add personal_mind_stone 1 {player} silent:true'
+  mining:
+    enabled: true
+    default-amount: 1
+    blocks:
+      - 'STONE'
+      - 'TERRACOTTA'
+      - 'WHITE_TERRACOTTA'
+      - 'ORANGE_TERRACOTTA'
+      - 'MAGENTA_TERRACOTTA'
+      - 'LIGHT_BLUE_TERRACOTTA'
+      - 'YELLOW_TERRACOTTA'
+      - 'LIME_TERRACOTTA'
+      - 'PINK_TERRACOTTA'
+      - 'GRAY_TERRACOTTA'
+      - 'LIGHT_GRAY_TERRACOTTA'
+      - 'CYAN_TERRACOTTA'
+      - 'PURPLE_TERRACOTTA'
+      - 'BLUE_TERRACOTTA'
+      - 'BROWN_TERRACOTTA'
+      - 'GREEN_TERRACOTTA'
+      - 'RED_TERRACOTTA'
+      - 'BLACK_TERRACOTTA'      
+      - 'GRANITE'
+      - 'DIORITE'
+      - 'ANDESITE'
+      - 'DEEPSLATE'
+      - 'COBBLED_DEEPSLATE'
+      - 'TUFF'
+      - 'CALCITE'
+      - 'DRIPSTONE_BLOCK'
+      - 'BASALT'
+      - 'SMOOTH_BASALT'
+      - 'BLACKSTONE'
+      - 'COBBLESTONE'
+      - 'MOSSY_COBBLESTONE'
+      - 'OBSIDIAN'
+      - 'ICE'
+      - 'PACKED_ICE'
+      - 'BLUE_ICE'
+      - 'COAL_ORE'
+      - 'DEEPSLATE_COAL_ORE'
+      - 'IRON_ORE'
+      - 'DEEPSLATE_IRON_ORE'
+      - 'COPPER_ORE'
+      - 'DEEPSLATE_COPPER_ORE'
+      - 'GOLD_ORE'
+      - 'DEEPSLATE_GOLD_ORE'
+      - 'REDSTONE_ORE'
+      - 'DEEPSLATE_REDSTONE_ORE'
+      - 'LAPIS_ORE'
+      - 'DEEPSLATE_LAPIS_ORE'
+      - 'DIAMOND_ORE'
+      - 'DEEPSLATE_DIAMOND_ORE'
+      - 'EMERALD_ORE'
+      - 'DEEPSLATE_EMERALD_ORE'
+      - 'AMETHYST_BLOCK'
+      - 'BUDDING_AMETHYST'
+      - 'END_STONE'  # Not in Overworld but included in original list
+      - 'NETHERRACK'  # Not in Overworld but included in original list
+    rewards:
+      miningcluescroll:
+        chance: 0.003
+        cooldown: 82800
+        commands:
+          - 'cluescroll give {player} scroll mystery mystery {amount}'    
+      miningtokens:
+        chance: 6.0
+        commands:
+          - 'tokens give {player} {amount} -s -sf'
+      miningbattlepass:
+        chance: 0.01
+        commands:
+          - 'bpa give points {player} {amount}'
+      miningshards:
+        chance: 0.037
+        commands:
+          - 'shard give {player} {amount}'
+      miningspawnershards:
+        chance: 0.0092
+        cooldown: 5
+        commands:
+          - 'spawnershards give {player} {amount}'
+      miningsouls:
+        chance: 0.92
+        commands:
+          - 'souls give {player} {amount} -s -sf'
+      reality_stone:
+        chance: 0.0018
+        commands:
+          - 'discord broadcast #1136188318351110315 {player} got reality stone'
+          - 'mm i give -d {player} reality_stone {amount}'
+          - 'svar add reality_stone 1'
+          - 'svar add personal_reality_stone 1 {player} silent:true'           
+  digging:
+    enabled: true
+    default-amount: 1
+    blocks:
+      - 'DIRT'
+      - 'GRASS_BLOCK'
+      - 'SNOW'
+      - 'GRAVEL'
+      - 'SAND'
+      - 'SANDSTONE'
+      - 'SOUL_SOIL'
+      - 'PODZOL'
+      - 'MYCELIUM'
+      - 'SOUL_SAND'
+      - 'RED_SAND'
+    rewards:
+      diggingcluescroll:
+        chance: 0.004
+        cooldown: 82800
+        commands:
+          - 'cluescroll give {player} scroll mystery mystery {amount}'    
+      diggingtokens:
+        chance: 5.5
+        commands:
+          - 'tokens give {player} {amount} -s -sf'
+      diggingbattlepass:
+        chance: 0.0091
+        commands:
+          - 'bpa give points {player} {amount}'
+      diggingshards:
+        chance: 0.034
+        commands:
+          - 'shard give {player} {amount}'
+      diggingspawnershards:
+        chance: 0.0084
+        cooldown: 5
+        commands:
+          - 'spawnershards give {player} {amount}'
+      diggingsouls:
+        chance: 0.84
+        commands:
+          - 'souls give {player} {amount} -s -sf'
+      space_stone:
+        chance: 0.0016
+        commands:
+          - 'discord broadcast #1136188318351110315 {player} got space stone'
+          - 'mm i give -d {player} space_stone {amount}'
+          - 'svar add space_stone 1'
+          - 'svar add personal_space_stone 1 {player} silent:true'
+  fishing:
+    enabled: true
+    default-amount: 1
+    items:
+      - 'COD'
+      - 'SALMON'
+    rewards:
+      fishingcluescroll:
+        chance: 0.4
+        cooldown: 82800
+        commands:
+          - 'cluescroll give {player} scroll mystery mystery {amount}'    
+      fishingtokens:
+        chance: 95.0
+        commands:
+          - 'tokens give {player} 3.7 -s -sf'
+      fishingbattlepass:
+        chance: 0.58
+        commands:
+          - 'bpa give points {player} {amount}' 
+      fishingshards:
+        chance: 2.2
+        commands:
+          - 'shard give {player} {amount}'
+      fishingspawnershards:
+        chance: 0.54
+        cooldown: 5
+        commands:
+          - 'spawnershards give {player} {amount}'
+      fishingsouls:
+        chance: 54
+        commands:
+          - 'souls give {player} 1 -s -sf'
+      time_stone:
+        chance: 0.1
+        commands:
+          - 'discord broadcast #1136188318351110315 {player} got time stone'
+          - 'mm i give -d {player} time_stone {amount}'
+          - 'svar add time_stone 1'
+          - 'svar add personal_time_stone 1 {player} silent:true'
+  breeding:
+    enabled: false
+    default-amount: 1
+    entities:
+      - 'COW'
+      - 'SHEEP'
+      - 'CHICKEN'
+      - 'PIG'
+      - 'HORSE'
+      - 'DONKEY'
+    rewards:
+      breedingtokens:
+        chance: 66.0
+        commands:
+          - 'tokens give {player} {amount} -s -sf'
+      breedingbattlepass:
+        chance: 2.5
+        commands:
+          - 'bpa give points {player} {amount}' 
+      breedingshards:
+        chance: 5.0
+        commands:
+          - 'shard give {player} {amount}'
+      breedingspawnershards:
+        chance: 1.0
+        cooldown: 5
+        commands:
+          - 'spawnershards give {player} {amount}'
+      breedingsouls:
+        chance: 33.0
+        commands:
+          - 'souls give {player} {amount} -s -sf'
+  killing:
+    enabled: true
+    default-amount: 1
+    entities:
+    - 'CAVE_SPIDER'
+    - 'ZOMBIE'
+    - 'SKELETON'
+    - 'CREEPER'
+    - 'SPIDER'
+    - 'ENDERMAN'
+    - 'BLAZE'
+    - 'DROWNED'
+    - 'WITCH'
+    - 'HUSK'
+    - 'WITHER_SKELETON'
+    - 'ZOMBIE_PIGMAN'
+    - 'ZOMBIE_VILLAGER'
+    - 'STRAY'
+    - 'PILLAGER'
+    - 'RAVAGER'
+    - 'PHANTOM'
+    - 'GHAST'
+    #- 'SILVERFISH'
+    - 'MAGMA_CUBE'
+    - 'SLIME'
+    - 'ENDERMITE'
+    - 'GUARDIAN'
+    - 'ELDER_GUARDIAN'
+    - 'SHULKER'
+    - 'VINDICATOR'
+    - 'EVOKER'
+    - 'VEX'
+    - 'CHICKEN_JOCKEY'
+    - 'HOGLIN'
+    - 'ZOGLIN'
+    - 'PIGLIN'
+    - 'PIGLIN_BRUTE'
+    - 'ZOMBIFIED_PIGLIN'
+    - 'WARDEN'
+    rewards:
+      killingtokens:
+        chance: 23
+        commands:
+          - 'tokens give {player} {amount} -s -sf'
+      killingbattlepass:
+        chance: 0.038
+        commands:
+          - 'bpa give points {player} {amount}' 
+      killingshards:
+        chance: 0.14
+        commands:
+          - 'shard give {player} {amount}'
+      killingspawnershards:
+        chance: 0.035
+        cooldown: 30
+        commands:
+          - 'spawnershards give {player} {amount}'
+      killingsouls:
+        chance: 3.5
+        commands:
+          - 'souls give {player} {amount} -s -sf'
+      soul_stone:
+        chance: 0.0068
+        commands:
+          - 'discord broadcast #1136188318351110315 {player} got soul stone'
+          - 'mm i give -d {player} soul_stone {amount}'
+          - 'svar add soul_stone 1'
+          - 'svar add personal_soul_stone 1 {player} silent:true'
+  crafting:
+    enabled: false
+    default-amount: 1
+    items:
+      - 'BEACON'
+      - 'SHULKER_BOX'
+      - 'ENCHANTING_TABLE'
+    rewards:
+      craftingtokens:
+        chance: 10.0
+        commands:
+          - 'tokens give {player} {amount} -s -sf'
+      craftingshards:
+        chance: 1.0
+        commands:
+          - 'shard give {player} {amount}'
+      craftingspawnershards:
+        chance: 0.25
+        cooldown: 5
+        commands:
+          - 'spawnershards give {player} {amount}'
+      craftingsouls:
+        chance: 2.5
+        commands:
+          - 'souls give {player} {amount} -s -sf'
+  building:
+    enabled: true
+    default-amount: 1
+    blocks:
+      - 'RED_SAND'
+      - 'MOSS_BLOCK'
+      - 'MOSS_CARPET'
+      - 'CHERRY_WOOD'
+      - 'PALE_OAK_WOOD'
+      - 'ANDESITE'
+      - 'GRANITE'
+      - 'DIORITE'
+      - 'COBBLESTONE'
+      - 'OAK_PLANKS'
+      - 'SPRUCE_PLANKS'
+      - 'BIRCH_PLANKS'
+      - 'JUNGLE_PLANKS'
+      - 'ACACIA_PLANKS'
+      - 'DARK_OAK_PLANKS'
+      - 'WOOL'
+      - 'GOLD_BLOCK'
+      - 'IRON_BLOCK'
+      - 'OAK_SLAB'
+      - 'SPRUCE_SLAB'
+      - 'BIRCH_SLAB'
+      - 'JUNGLE_SLAB'
+      - 'ACACIA_SLAB'
+      - 'DARK_OAK_SLAB'
+      - 'STONE_SLAB'
+      - 'SANDSTONE_SLAB'
+      - 'PETRIFIED_OAK_SLAB'
+      - 'COBBLESTONE_SLAB'
+      - 'BRICK_SLAB'
+      - 'STONE_BRICK_SLAB'
+      - 'NETHER_BRICK_SLAB'
+      - 'QUARTZ_SLAB'
+      - 'RED_SANDSTONE_SLAB'
+      - 'PURPUR_SLAB'
+      - 'BRICKS'
+      - 'BOOKSHELF'
+      - 'MOSSY_COBBLESTONE'
+      - 'OBSIDIAN'
+      - 'COBBLESTONE_STAIRS'
+      - 'ACACIA_STAIRS'
+      - 'BIRCH_STAIRS'
+      - 'BRICK_STAIRS'
+      - 'DARK_OAK_STAIRS'
+      - 'DARK_PRISMARINE_STAIRS'
+      - 'JUNGLE_STAIRS'
+      - 'OAK_STAIRS'
+      - 'PRISMARINE_BRICK_STAIRS'
+      - 'PRISMARINE_STAIRS'
+      - 'PURPUR_STAIRS'
+      - 'QUARTZ_STAIRS'
+      - 'RED_SANDSTONE_STAIRS'
+      - 'SANDSTONE_STAIRS'
+      - 'SANDSTONE'
+      - 'SPRUCE_STAIRS'
+      - 'STONE_BRICK_STAIRS'
+      - 'CHEST'
+      - 'DIAMOND_BLOCK'
+      - 'CRAFTING_TABLE'
+      - 'FURNACE'
+      - 'LADDER'
+      - 'ICE'
+      - 'SNOW_BLOCK'
+      - 'JUKEBOX'
+      - 'OAK_FENCE'
+      - 'SPRUCE_FENCE'
+      - 'BIRCH_FENCE'
+      - 'JUNGLE_FENCE'
+      - 'ACACIA_FENCE'
+      - 'DARK_OAK_FENCE'
+      - 'OAK_FENCE_GATE'
+      - 'SPRUCE_FENCE_GATE'
+      - 'BIRCH_FENCE_GATE'
+      - 'JUNGLE_FENCE_GATE'
+      - 'ACACIA_FENCE_GATE'
+      - 'DARK_OAK_FENCE_GATE'
+      - 'GLOWSTONE'
+      - 'GLASS'
+      - 'WHITE_STAINED_GLASS'
+      - 'ORANGE_STAINED_GLASS'
+      - 'MAGENTA_STAINED_GLASS'
+      - 'LIGHT_BLUE_STAINED_GLASS'
+      - 'YELLOW_STAINED_GLASS'
+      - 'LIME_STAINED_GLASS'
+      - 'PINK_STAINED_GLASS'
+      - 'GRAY_STAINED_GLASS'
+      - 'LIGHT_GRAY_STAINED_GLASS'
+      - 'CYAN_STAINED_GLASS'
+      - 'PURPLE_STAINED_GLASS'
+      - 'BLUE_STAINED_GLASS'
+      - 'BROWN_STAINED_GLASS'
+      - 'GREEN_STAINED_GLASS'
+      - 'RED_STAINED_GLASS'
+      - 'BLACK_STAINED_GLASS'
+      - 'TINTED_GLASS'
+      - 'IRON_TRAPDOOR'
+      - 'OAK_TRAPDOOR'
+      - 'SPRUCE_TRAPDOOR'
+      - 'BIRCH_TRAPDOOR'
+      - 'JUNGLE_TRAPDOOR'
+      - 'ACACIA_TRAPDOOR'
+      - 'DARK_OAK_TRAPDOOR'
+      - 'STONE_BRICKS'
+      - 'MOSSY_STONE_BRICKS'
+      - 'CRACKED_STONE_BRICKS'
+      - 'CHISELED_STONE_BRICKS'
+      - 'IRON_BARS'
+      - 'GLASS_PANE'
+      - 'WHITE_STAINED_GLASS_PANE'
+      - 'ORANGE_STAINED_GLASS_PANE'
+      - 'MAGENTA_STAINED_GLASS_PANE'
+      - 'LIGHT_BLUE_STAINED_GLASS_PANE'
+      - 'YELLOW_STAINED_GLASS_PANE'
+      - 'LIME_STAINED_GLASS_PANE'
+      - 'PINK_STAINED_GLASS_PANE'
+      - 'GRAY_STAINED_GLASS_PANE'
+      - 'LIGHT_GRAY_STAINED_GLASS_PANE'
+      - 'CYAN_STAINED_GLASS_PANE'
+      - 'PURPLE_STAINED_GLASS_PANE'
+      - 'BLUE_STAINED_GLASS_PANE'
+      - 'BROWN_STAINED_GLASS_PANE'
+      - 'GREEN_STAINED_GLASS_PANE'
+      - 'RED_STAINED_GLASS_PANE'
+      - 'BLACK_STAINED_GLASS_PANE'
+      - 'NETHER_BRICKS'
+      - 'NETHER_BRICK_FENCE'
+      - 'NETHER_BRICK_STAIRS'
+      - 'ENCHANTING_TABLE'
+      - 'END_PORTAL_FRAME'
+      - 'REDSTONE_LAMP'
+      - 'ENDER_CHEST'
+      - 'EMERALD_BLOCK'
+      - 'COBBLESTONE_WALL'
+      - 'MOSSY_COBBLESTONE_WALL'
+      - 'TRAPPED_CHEST'
+      - 'REDSTONE_BLOCK'
+      - 'HOPPER'
+      - 'QUARTZ_BLOCK'
+      - 'SMOOTH_QUARTZ'
+      - 'QUARTZ_PILLAR'
+      - 'CHISELED_QUARTZ_BLOCK'
+      - 'TERRACOTTA'
+      - 'WHITE_TERRACOTTA'
+      - 'ORANGE_TERRACOTTA'
+      - 'MAGENTA_TERRACOTTA'
+      - 'LIGHT_BLUE_TERRACOTTA'
+      - 'YELLOW_TERRACOTTA'
+      - 'LIME_TERRACOTTA'
+      - 'PINK_TERRACOTTA'
+      - 'GRAY_TERRACOTTA'
+      - 'LIGHT_GRAY_TERRACOTTA'
+      - 'CYAN_TERRACOTTA'
+      - 'PURPLE_TERRACOTTA'
+      - 'BLUE_TERRACOTTA'
+      - 'BROWN_TERRACOTTA'
+      - 'GREEN_TERRACOTTA'
+      - 'RED_TERRACOTTA'
+      - 'BLACK_TERRACOTTA'
+      - 'OAK_LEAVES'
+      - 'SPRUCE_LEAVES'
+      - 'BIRCH_LEAVES'
+      - 'JUNGLE_LEAVES'
+      - 'ACACIA_LEAVES'
+      - 'DARK_OAK_LEAVES'
+      - 'PRISMARINE'
+      - 'PRISMARINE_BRICKS'
+      - 'DARK_PRISMARINE'
+      - 'SEA_LANTERN'
+      - 'HAY_BLOCK'
+      - 'COAL_BLOCK'
+      - 'PACKED_ICE'
+      - 'RED_SANDSTONE'
+      - 'CHISELED_RED_SANDSTONE'
+      - 'CUT_RED_SANDSTONE'
+      - 'COBBLED_DEEPSLATE'
+      - 'DEEPSLATE'
+      - 'COBBLED_DEEPSLATE_STAIRS'
+      - 'COBBLED_DEEPSLATE_SLAB'
+      - 'CHISELED_DEEPSLATE'
+      - 'POLISHED_DEEPSLATE'
+      - 'POLISHED_DEEPSLATE_STAIRS'
+      - 'POLISHED_DEEPSLATE_SLAB'
+      - 'DEEPSLATE_BRICKS'
+      - 'CRACKED_DEEPSLATE_BRICKS'
+      - 'DEEPSLATE_BRICK_STAIRS'
+      - 'DEEPSLATE_BRICK_SLAB'
+      - 'DEEPSLATE_TILES'
+      - 'CRACKED_DEEPSLATE_TILES'
+      - 'DEEPSLATE_TILE_STAIRS'
+      - 'DEEPSLATE_TILE_SLAB'
+      - 'GRASS_BLOCK'
+      #- 'DIRT'
+      #- 'SAND'
+      #- 'GRAVEL'
+      - 'STONE'
+      - 'TUFF'
+      - 'TUFF_STAIRS'
+      - 'TUFF_SLAB'
+      - 'CHISELED_TUFF'
+      - 'POLISHED_TUFF'
+      - 'POLISHED_TUFF_STAIRS'
+      - 'POLISHED_TUFF_SLAB'
+      - 'TUFF_BRICKS'
+      - 'TUFF_BRICK_STAIRS'
+      - 'TUFF_BRICK_SLAB'
+      - 'CHISELED_TUFF_BRICKS'
+      - 'WHITE_CONCRETE'
+      - 'ORANGE_CONCRETE'
+      - 'MAGENTA_CONCRETE'
+      - 'LIGHT_BLUE_CONCRETE'
+      - 'YELLOW_CONCRETE'
+      - 'LIME_CONCRETE'
+      - 'PINK_CONCRETE'
+      - 'GRAY_CONCRETE'
+      - 'LIGHT_GRAY_CONCRETE'
+      - 'CYAN_CONCRETE'
+      - 'PURPLE_CONCRETE'
+      - 'BLUE_CONCRETE'
+      - 'BROWN_CONCRETE'
+      - 'GREEN_CONCRETE'
+      - 'RED_CONCRETE'
+      - 'BLACK_CONCRETE'
+      - 'PRISMARINE_SLAB'
+      - 'PRISMARINE_BRICK_SLAB'
+      - 'DARK_PRISMARINE_SLAB'
+      - 'OCHRE_FROGLIGHT'
+      - 'VERDANT_FROGLIGHT'
+      - 'PEARLESCENT_FROGLIGHT'
+      - 'BRICK_WALL'
+      - 'STONE_BRICK_WALL'
+      - 'MOSSY_STONE_BRICK_WALL'
+      - 'ANDESITE_WALL'
+      - 'GRANITE_WALL'
+      - 'DIORITE_WALL'
+      - 'SANDSTONE_WALL'
+      - 'RED_SANDSTONE_WALL'
+      - 'NETHER_BRICK_WALL'
+      - 'RED_NETHER_BRICK_WALL'
+      - 'END_STONE_BRICK_WALL'
+      - 'BLACKSTONE_WALL'
+      - 'POLISHED_BLACKSTONE_WALL'
+      - 'POLISHED_BLACKSTONE_BRICK_WALL'
+      - 'DEEPSLATE_BRICK_WALL'
+      - 'DEEPSLATE_TILE_WALL'
+      - 'BAMBOO_BLOCK'
+      - 'STRIPPED_BAMBOO_BLOCK'
+      - 'BAMBOO_PLANKS'
+      - 'BAMBOO_SLAB'
+      - 'BAMBOO_STAIRS'
+      - 'BAMBOO_FENCE'
+      - 'BAMBOO_FENCE_GATE'
+      - 'BAMBOO_DOOR'
+      - 'BAMBOO_TRAPDOOR'
+      - 'BAMBOO_MOSAIC'
+      - 'BAMBOO_MOSAIC_SLAB'
+      - 'BAMBOO_MOSAIC_STAIRS'
+      - 'WHITE_GLAZED_TERRACOTTA'
+      - 'LIGHT_GRAY_GLAZED_TERRACOTTA'
+      - 'GRAY_GLAZED_TERRACOTTA'
+      - 'BLACK_GLAZED_TERRACOTTA'
+      - 'BROWN_GLAZED_TERRACOTTA'
+      - 'RED_GLAZED_TERRACOTTA'
+      - 'ORANGE_GLAZED_TERRACOTTA'
+      - 'YELLOW_GLAZED_TERRACOTTA'
+      - 'LIME_GLAZED_TERRACOTTA'
+      - 'GREEN_GLAZED_TERRACOTTA'
+      - 'CYAN_GLAZED_TERRACOTTA'
+      - 'LIGHT_BLUE_GLAZED_TERRACOTTA'
+      - 'BLUE_GLAZED_TERRACOTTA'
+      - 'PURPLE_GLAZED_TERRACOTTA'
+      - 'MAGENTA_GLAZED_TERRACOTTA'
+      - 'PINK_GLAZED_TERRACOTTA'
+      - 'OAK_LOG'
+      - 'SPRUCE_LOG'
+      - 'BIRCH_LOG'
+      - 'JUNGLE_LOG'
+      - 'ACACIA_LOG'
+      - 'DARK_OAK_LOG'
+      - 'MANGROVE_LOG'
+      - 'CHERRY_LOG'
+      - 'BLACKSTONE'
+      - 'GILDED_BLACKSTONE'
+      - 'BLACKSTONE_SLAB'
+      - 'CHISELED_POLISHED_BLACKSTONE'
+      - 'POLISHED_BLACKSTONE'
+      - 'POLISHED_BLACKSTONE_STAIRS'
+      - 'POLISHED_BLACKSTONE_SLAB'
+      - 'POLISHED_BLACKSTONE_BRICKS'
+      - 'CRACKED_POLISHED_BLACKSTONE_BRICKS'
+      - 'POLISHED_BLACKSTONE_BRICK_STAIRS'
+      - 'BASALT'
+      - 'SMOOTH_BASALT'
+      - 'POLISHED_BASALT'
+      - 'CALCITE'
+      - 'AMETHYST_BLOCK'
+      - 'PALE_OAK_LOG'
+      - 'STRIPPED_PALE_OAK_LOG'
+      - 'STRIPPED_PALE_OAK_WOOD'
+      - 'PALE_OAK_PLANKS'
+      - 'PALE_OAK_STAIRS'
+      - 'PALE_OAK_SLAB'
+      - 'PALE_OAK_FENCE'
+      - 'PALE_OAK_FENCE_GATE'
+      - 'PALE_OAK_TRAPDOOR'
+      - 'PALE_OAK_LEAVES'
+      - 'PALE_OAK_DOOR'
+      - 'PALE_MOSS_BLOCK'
+      - 'PALE_MOSS_CARPET'
+      - 'SMOOTH_STONE'
+      - 'SMOOTH_STONE_SLAB'
+      - 'POLISHED_ANDESITE'
+      - 'POLISHED_DIORITE'
+      - 'POLISHED_GRANITE'
+      - 'COPPER_BLOCK'
+      - 'EXPOSED_COPPER'
+      - 'WEATHERED_COPPER'
+      - 'OXIDIZED_COPPER'
+      - 'WAXED_COPPER_BLOCK'
+      - 'WAXED_EXPOSED_COPPER'
+      - 'WAXED_WEATHERED_COPPER'
+      - 'WAXED_OXIDIZED_COPPER'
+      - 'CUT_COPPER'
+      - 'EXPOSED_CUT_COPPER'
+      - 'WEATHERED_CUT_COPPER'
+      - 'OXIDIZED_CUT_COPPER'
+      - 'WAXED_CUT_COPPER'
+      - 'WAXED_EXPOSED_CUT_COPPER'
+      - 'WAXED_WEATHERED_CUT_COPPER'
+      - 'WAXED_OXIDIZED_CUT_COPPER'
+      - 'CUT_COPPER_STAIRS'
+      - 'EXPOSED_CUT_COPPER_STAIRS'
+      - 'WEATHERED_CUT_COPPER_STAIRS'
+      - 'OXIDIZED_CUT_COPPER_STAIRS'
+      - 'WAXED_CUT_COPPER_STAIRS'
+      - 'WAXED_EXPOSED_CUT_COPPER_STAIRS'
+      - 'WAXED_WEATHERED_CUT_COPPER_STAIRS'
+      - 'WAXED_OXIDIZED_CUT_COPPER_STAIRS'
+      - 'CUT_COPPER_SLAB'
+      - 'EXPOSED_CUT_COPPER_SLAB'
+      - 'WEATHERED_CUT_COPPER_SLAB'
+      - 'OXIDIZED_CUT_COPPER_SLAB'
+      - 'WAXED_CUT_COPPER_SLAB'
+      - 'WAXED_EXPOSED_CUT_COPPER_SLAB'
+      - 'WAXED_WEATHERED_CUT_COPPER_SLAB'
+      - 'WAXED_OXIDIZED_CUT_COPPER_SLAB'
+      - 'COPPER_DOOR'
+      - 'EXPOSED_COPPER_DOOR'
+      - 'WEATHERED_COPPER_DOOR'
+      - 'OXIDIZED_COPPER_DOOR'
+      - 'WAXED_COPPER_DOOR'
+      - 'WAXED_EXPOSED_COPPER_DOOR'
+      - 'WAXED_WEATHERED_COPPER_DOOR'
+      - 'WAXED_OXIDIZED_COPPER_DOOR'
+      - 'COPPER_TRAPDOOR'
+      - 'EXPOSED_COPPER_TRAPDOOR'
+      - 'WEATHERED_COPPER_TRAPDOOR'
+      - 'OXIDIZED_COPPER_TRAPDOOR'
+      - 'WAXED_COPPER_TRAPDOOR'
+      - 'WAXED_EXPOSED_COPPER_TRAPDOOR'
+      - 'WAXED_WEATHERED_COPPER_TRAPDOOR'
+      - 'WAXED_OXIDIZED_COPPER_TRAPDOOR'
+      - 'COPPER_GRATE'
+      - 'EXPOSED_COPPER_GRATE'
+      - 'WEATHERED_COPPER_GRATE'
+      - 'OXIDIZED_COPPER_GRATE'
+      - 'WAXED_COPPER_GRATE'
+      - 'WAXED_EXPOSED_COPPER_GRATE'
+      - 'WAXED_WEATHERED_COPPER_GRATE'
+      - 'WAXED_OXIDIZED_COPPER_GRATE'
+      - 'COPPER_BULB'
+      - 'EXPOSED_COPPER_BULB'
+      - 'WEATHERED_COPPER_BULB'
+      - 'OXIDIZED_COPPER_BULB'
+      - 'WAXED_COPPER_BULB'
+      - 'WAXED_EXPOSED_COPPER_BULB'
+      - 'WAXED_WEATHERED_COPPER_BULB'
+      - 'WAXED_OXIDIZED_COPPER_BULB'
+      - 'CHISELED_COPPER'
+      - 'EXPOSED_CHISELED_COPPER'
+      - 'WEATHERED_CHISELED_COPPER'
+      - 'OXIDIZED_CHISELED_COPPER'
+      - 'WAXED_CHISELED_COPPER'
+      - 'WAXED_EXPOSED_CHISELED_COPPER'
+      - 'WAXED_WEATHERED_CHISELED_COPPER'
+      - 'WAXED_OXIDIZED_CHISELED_COPPER'
+    rewards:
+      buildingtokens:
+        chance: 5.0
+        commands:
+          - 'tokens give {player} {amount} -s -sf'
+      buildingbattlepass:
+        chance: 0.1
+        commands:
+          - 'bpa give points {player} {amount}' 
+      buildingshards:
+        chance: 0.4
+        commands:
+          - 'shard give {player} {amount}'
+      buildingspawnershards:
+        chance: 0.04
+        commands:
+          - 'spawnershards give {player} {amount}'
+      buildingsouls:
+        chance: 1.5
+        commands:
+          - 'souls give {player} {amount} -s -sf'
+  chat:
+    enabled: true
+    #cooldown: 10
+    rewards:
+      chattokens:
+        chance: 100.0
+        commands:
+          - 'tokens give {player} {amount} -s -sf'
+      chatshards:
+        chance: 2.5
+        commands:
+          - 'shard give {player} {amount}'
+      chatspawnershards:
+        chance: 1.0
+        cooldown: 5
+        commands:
+          - 'spawnershards give {player} {amount}'
+      chatsouls:
+        chance: 20.0
+        commands:
+          - 'souls give {player} {amount} -s -sf'
