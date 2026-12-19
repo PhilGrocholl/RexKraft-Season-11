@@ -1,0 +1,11 @@
+# RkAdvancements Messages
+# Use MiniMessage format: https://docs.advntr.dev/minimessage.html
+
+# Prefix
+prefix: "<gold>[AdvRewards] <white>"
+
+# Messages
+no-permission: "<red>You don't have permission to use this command."
+not-unlocked: "<red>You haven't completed this advancement yet!"
+already-claimed: "<red>You have already claimed this reward!"
+reward-claimed: "<green>You claimed the reward for %advancement%!"

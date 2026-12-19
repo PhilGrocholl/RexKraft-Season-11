@@ -1,0 +1,1400 @@
+menu_title: 'Monthly Voting Levels'
+open_command:
+- monthlyvotingreward
+size: 54
+update_interval: 1
+items:
+  'glass':
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 0-53
+    display_name: '&r '
+  'mnthlyr1':
+    material: FURNACE_MINECART
+    slot: 10
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 1 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &720 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71,300 Tokens'
+    - '&e&l'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: vote.monthly.%server_time_M%.first
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '20'
+    left_click_requirement:
+      requirements:
+        day_check:
+          type: '>='
+          input: '%server_time_d%'
+          output: '2'
+      deny_commands:
+      - '[console] cmi msg %player_name% &cCannot claim monthly rewards on day 1 (placeholders not refreshed yet).'
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp vote.monthly.%server_time_M%.first true 33d'
+    - '[console] cmi broadcast &7[&bMonthly&7] %player_name% voted 20 times and claimed voting rewards.'
+    - '[console] tokens give %player_name% 1300'
+    - '[refresh]'
+  'mnthlyr1a':
+    material: TNT_MINECART
+    slot: 10
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 1 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '20'
+    lore:
+    - '&e&l'
+    - '&bRequires: &720 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71,300 Tokens'
+    - '&e&l'
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr1b':
+    material: MINECART
+    slot: 10
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 1 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: vote.monthly.%server_time_M%.first
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '20'
+    lore:
+    - '&e&l'
+    - '&bRequires: &720 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71,300 Tokens'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr2':
+    material: FURNACE_MINECART
+    slot: 11
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 2 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &740 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71,800 Tokens'
+    - '&e&l'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: vote.monthly.%server_time_M%.second
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '40'
+    left_click_requirement:
+      requirements:
+        day_check:
+          type: '>='
+          input: '%server_time_d%'
+          output: '2'
+      deny_commands:
+      - '[console] cmi msg %player_name% &cCannot claim monthly rewards on day 1 (placeholders not refreshed yet).'
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp vote.monthly.%server_time_M%.second true 33d'
+    - '[console] cmi broadcast &7[&bMonthly&7] %player_name% voted 40 times and claimed voting rewards.'
+    - '[console] tokens give %player_name% 1800'
+    - '[refresh]'
+  'mnthlyr2a':
+    material: TNT_MINECART
+    slot: 11
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 2 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '40'
+    lore:
+    - '&e&l'
+    - '&bRequires: &740 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71,800 Tokens'
+    - '&e&l'
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr2b':
+    material: MINECART
+    slot: 11
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 2 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: vote.monthly.%server_time_M%.second
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '40'
+    lore:
+    - '&e&l'
+    - '&bRequires: &740 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71,800 Tokens'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr3':
+    material: FURNACE_MINECART
+    slot: 12
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 3 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &760 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &72,300 Tokens'
+    - '&e&l'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: vote.monthly.%server_time_M%.third
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '60'
+    left_click_requirement:
+      requirements:
+        day_check:
+          type: '>='
+          input: '%server_time_d%'
+          output: '2'
+      deny_commands:
+      - '[console] cmi msg %player_name% &cCannot claim monthly rewards on day 1 (placeholders not refreshed yet).'
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp vote.monthly.%server_time_M%.third true 33d'
+    - '[console] cmi broadcast &7[&bMonthly&7] %player_name% voted 60 times and claimed voting rewards.'
+    - '[console] tokens give %player_name% 2300'
+    - '[refresh]'
+  'mnthlyr3a':
+    material: TNT_MINECART
+    slot: 12
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 3 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '60'
+    lore:
+    - '&e&l'
+    - '&bRequires: &760 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &72,300 Tokens'
+    - '&e&l'
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr3b':
+    material: MINECART
+    slot: 12
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 3 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: vote.monthly.%server_time_M%.third
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '60'
+    lore:
+    - '&e&l'
+    - '&bRequires: &760 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &72,300 Tokens'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr4':
+    material: FURNACE_MINECART
+    slot: 13
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 4 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &780 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &72,800 Tokens'
+    - '&e&l'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: vote.monthly.%server_time_M%.fourth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '80'
+    left_click_requirement:
+      requirements:
+        day_check:
+          type: '>='
+          input: '%server_time_d%'
+          output: '2'
+      deny_commands:
+      - '[console] cmi msg %player_name% &cCannot claim monthly rewards on day 1 (placeholders not refreshed yet).'
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp vote.monthly.%server_time_M%.fourth true 33d'
+    - '[console] cmi broadcast &7[&bMonthly&7] %player_name% voted 80 times and claimed voting rewards.'
+    - '[console] tokens give %player_name% 2800'
+    - '[refresh]'
+  'mnthlyr4a':
+    material: TNT_MINECART
+    slot: 13
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 4 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '80'
+    lore:
+    - '&e&l'
+    - '&bRequires: &780 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &72,800 Tokens'
+    - '&e&l'
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr4b':
+    material: MINECART
+    slot: 13
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 4 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: vote.monthly.%server_time_M%.fourth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '80'
+    lore:
+    - '&e&l'
+    - '&bRequires: &780 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &72,800 Tokens'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr5':
+    material: FURNACE_MINECART
+    slot: 14
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 5 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7100 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &73,300 Tokens'
+    - '&e&l'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: vote.monthly.%server_time_M%.fifth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '100'
+    left_click_requirement:
+      requirements:
+        day_check:
+          type: '>='
+          input: '%server_time_d%'
+          output: '2'
+      deny_commands:
+      - '[console] cmi msg %player_name% &cCannot claim monthly rewards on day 1 (placeholders not refreshed yet).'
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp vote.monthly.%server_time_M%.fifth true 33d'
+    - '[console] cmi broadcast &7[&bMonthly&7] %player_name% voted 100 times and claimed voting rewards.'
+    - '[console] tokens give %player_name% 3300'
+    - '[refresh]'
+  'mnthlyr5a':
+    material: TNT_MINECART
+    slot: 14
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 5 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '100'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7100 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &73,300 Tokens'
+    - '&e&l'
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr5b':
+    material: MINECART
+    slot: 14
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 5 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: vote.monthly.%server_time_M%.fifth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '100'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7100 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &73,300 Tokens'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr6':
+    material: FURNACE_MINECART
+    slot: 15
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 6 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7120 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &73,800 Tokens'
+    - '&e&l'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: vote.monthly.%server_time_M%.sixth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '120'
+    left_click_requirement:
+      requirements:
+        day_check:
+          type: '>='
+          input: '%server_time_d%'
+          output: '2'
+      deny_commands:
+      - '[console] cmi msg %player_name% &cCannot claim monthly rewards on day 1 (placeholders not refreshed yet).'
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp vote.monthly.%server_time_M%.sixth true 33d'
+    - '[console] cmi broadcast &7[&bMonthly&7] %player_name% voted 120 times and claimed voting rewards.'
+    - '[console] tokens give %player_name% 3800'
+    - '[refresh]'
+  'mnthlyr6a':
+    material: TNT_MINECART
+    slot: 15
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 6 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '120'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7120 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &73,800 Tokens'
+    - '&e&l'
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr6b':
+    material: MINECART
+    slot: 15
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 6 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: vote.monthly.%server_time_M%.sixth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '120'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7120 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &73,800 Tokens'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr7':
+    material: FURNACE_MINECART
+    slot: 16
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 7 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7140 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &74,300 Tokens'
+    - '&e&l'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: vote.monthly.%server_time_M%.seventh
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '140'
+    left_click_requirement:
+      requirements:
+        day_check:
+          type: '>='
+          input: '%server_time_d%'
+          output: '2'
+      deny_commands:
+      - '[console] cmi msg %player_name% &cCannot claim monthly rewards on day 1 (placeholders not refreshed yet).'
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp vote.monthly.%server_time_M%.seventh true 33d'
+    - '[console] cmi broadcast &7[&bMonthly&7] %player_name% voted 140 times and claimed voting rewards.'
+    - '[console] tokens give %player_name% 4300'
+    - '[refresh]'
+  'mnthlyr7a':
+    material: TNT_MINECART
+    slot: 16
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 7 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '140'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7140 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &74,300 Tokens'
+    - '&e&l'
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr7b':
+    material: MINECART
+    slot: 16
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 7 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: vote.monthly.%server_time_M%.seventh
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '140'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7140 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &74,300 Tokens'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr8':
+    material: FURNACE_MINECART
+    slot: 19
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 8 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7160 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &74,800 Tokens'
+    - '&e&l'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: vote.monthly.%server_time_M%.eighth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '160'
+    left_click_requirement:
+      requirements:
+        day_check:
+          type: '>='
+          input: '%server_time_d%'
+          output: '2'
+      deny_commands:
+      - '[console] cmi msg %player_name% &cCannot claim monthly rewards on day 1 (placeholders not refreshed yet).'
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp vote.monthly.%server_time_M%.eighth true 33d'
+    - '[console] cmi broadcast &7[&bMonthly&7] %player_name% voted 160 times and claimed voting rewards.'
+    - '[console] tokens give %player_name% 4800'
+    - '[refresh]'
+  'mnthlyr8a':
+    material: TNT_MINECART
+    slot: 19
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 8 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '160'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7160 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &74,800 Tokens'
+    - '&e&l'
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr8b':
+    material: MINECART
+    slot: 19
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 8 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: vote.monthly.%server_time_M%.eighth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '160'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7160 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &74,800 Tokens'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr9':
+    material: FURNACE_MINECART
+    slot: 20
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 9 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7180 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &75,300 Tokens'
+    - '&e&l'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: vote.monthly.%server_time_M%.ninth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '180'
+    left_click_requirement:
+      requirements:
+        day_check:
+          type: '>='
+          input: '%server_time_d%'
+          output: '2'
+      deny_commands:
+      - '[console] cmi msg %player_name% &cCannot claim monthly rewards on day 1 (placeholders not refreshed yet).'
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp vote.monthly.%server_time_M%.ninth true 33d'
+    - '[console] cmi broadcast &7[&bMonthly&7] %player_name% voted 180 times and claimed voting rewards.'
+    - '[console] tokens give %player_name% 5300'
+    - '[refresh]'
+  'mnthlyr9a':
+    material: TNT_MINECART
+    slot: 20
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 9 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '180'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7180 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &75,300 Tokens'
+    - '&e&l'
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr9b':
+    material: MINECART
+    slot: 20
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 9 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: vote.monthly.%server_time_M%.ninth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '180'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7180 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &75,300 Tokens'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr10':
+    material: FURNACE_MINECART
+    slot: 21
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 10 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7200 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &75,800 Tokens'
+    - '&e&l'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: vote.monthly.%server_time_M%.tenth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '200'
+    left_click_requirement:
+      requirements:
+        day_check:
+          type: '>='
+          input: '%server_time_d%'
+          output: '2'
+      deny_commands:
+      - '[console] cmi msg %player_name% &cCannot claim monthly rewards on day 1 (placeholders not refreshed yet).'
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp vote.monthly.%server_time_M%.tenth true 33d'
+    - '[console] cmi broadcast &7[&bMonthly&7] %player_name% voted 200 times and claimed voting rewards.'
+    - '[console] tokens give %player_name% 5800'
+    - '[refresh]'
+  'mnthlyr10a':
+    material: TNT_MINECART
+    slot: 21
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 10 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '200'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7200 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &75,800 Tokens'
+    - '&e&l'
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr10b':
+    material: MINECART
+    slot: 21
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 10 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: vote.monthly.%server_time_M%.tenth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '200'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7200 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &75,800 Tokens'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr11':
+    material: FURNACE_MINECART
+    slot: 22
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 11 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7210 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &76,300 Tokens'
+    - '&f&l➥ &725 Bits'
+    - '&e&l'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: vote.monthly.%server_time_M%.eleventh
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '210'
+    left_click_requirement:
+      requirements:
+        day_check:
+          type: '>='
+          input: '%server_time_d%'
+          output: '2'
+      deny_commands:
+      - '[console] cmi msg %player_name% &cCannot claim monthly rewards on day 1 (placeholders not refreshed yet).'
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp vote.monthly.%server_time_M%.eleventh true 33d'
+    - '[console] cmi broadcast &7[&bMonthly&7] %player_name% voted 210 times and claimed voting rewards.'
+    - '[console] tokens give %player_name% 6300'
+    - '[console] bits give %player_name% 25'
+    - '[refresh]'
+  'mnthlyr11a':
+    material: TNT_MINECART
+    slot: 22
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 11 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '210'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7210 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &76,300 Tokens'
+    - '&f&l➥ &725 Bits'
+    - '&e&l'
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr11b':
+    material: MINECART
+    slot: 22
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 11 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: vote.monthly.%server_time_M%.eleventh
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '210'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7210 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &76,300 Tokens'
+    - '&f&l➥ &725 Bits'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr12':
+    material: FURNACE_MINECART
+    slot: 23
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 12 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7220 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &76,800 Tokens'
+    - '&f&l➥ &725 Bits'
+    - '&e&l'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: vote.monthly.%server_time_M%.twelfth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '220'
+    left_click_requirement:
+      requirements:
+        day_check:
+          type: '>='
+          input: '%server_time_d%'
+          output: '2'
+      deny_commands:
+      - '[console] cmi msg %player_name% &cCannot claim monthly rewards on day 1 (placeholders not refreshed yet).'
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp vote.monthly.%server_time_M%.twelfth true 33d'
+    - '[console] cmi broadcast &7[&bMonthly&7] %player_name% voted 220 times and claimed voting rewards.'
+    - '[console] tokens give %player_name% 6800'
+    - '[console] bits give %player_name% 25'
+    - '[refresh]'
+  'mnthlyr12a':
+    material: TNT_MINECART
+    slot: 23
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 12 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '220'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7220 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &76,800 Tokens'
+    - '&f&l➥ &725 Bits'
+    - '&e&l'
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr12b':
+    material: MINECART
+    slot: 23
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 12 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: vote.monthly.%server_time_M%.twelfth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '220'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7220 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &76,800 Tokens'
+    - '&f&l➥ &725 Bits'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr13':
+    material: FURNACE_MINECART
+    slot: 24
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 13 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7230 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &77,300 Tokens'
+    - '&f&l➥ &750 Bits'
+    - '&e&l'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: vote.monthly.%server_time_M%.thirteenth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '230'
+    left_click_requirement:
+      requirements:
+        day_check:
+          type: '>='
+          input: '%server_time_d%'
+          output: '2'
+      deny_commands:
+      - '[console] cmi msg %player_name% &cCannot claim monthly rewards on day 1 (placeholders not refreshed yet).'
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp vote.monthly.%server_time_M%.thirteenth true 33d'
+    - '[console] cmi broadcast &7[&bMonthly&7] %player_name% voted 230 times and claimed voting rewards.'
+    - '[console] tokens give %player_name% 7300'
+    - '[console] bits give %player_name% 50'
+    - '[refresh]'
+  'mnthlyr13a':
+    material: TNT_MINECART
+    slot: 24
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 13 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '230'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7230 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &77,300 Tokens'
+    - '&f&l➥ &750 Bits'
+    - '&e&l'
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr13b':
+    material: MINECART
+    slot: 24
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 13 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: vote.monthly.%server_time_M%.thirteenth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '230'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7230 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &77,300 Tokens'
+    - '&f&l➥ &750 Bits'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr14':
+    material: FURNACE_MINECART
+    slot: 25
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 14 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7240 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &77,800 Tokens'
+    - '&f&l➥ &750 Bits'
+    - '&e&l'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: vote.monthly.%server_time_M%.fourteenth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '240'
+    left_click_requirement:
+      requirements:
+        day_check:
+          type: '>='
+          input: '%server_time_d%'
+          output: '2'
+      deny_commands:
+      - '[console] cmi msg %player_name% &cCannot claim monthly rewards on day 1 (placeholders not refreshed yet).'
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp vote.monthly.%server_time_M%.fourteenth true 33d'
+    - '[console] cmi broadcast &7[&bMonthly&7] %player_name% voted 240 times and claimed voting rewards.'
+    - '[console] tokens give %player_name% 7800'
+    - '[console] bits give %player_name% 50'
+    - '[refresh]'
+  'mnthlyr14a':
+    material: TNT_MINECART
+    slot: 25
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 14 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '240'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7240 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &77,800 Tokens'
+    - '&f&l➥ &750 Bits'
+    - '&e&l'
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr14b':
+    material: MINECART
+    slot: 25
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 14 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: vote.monthly.%server_time_M%.fourteenth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '240'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7240 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &77,800 Tokens'
+    - '&f&l➥ &750 Bits'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr15':
+    material: FURNACE_MINECART
+    slot: 29
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 15 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7250 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &78,300 Tokens'
+    - '&f&l➥ &750 Bits'
+    - '&e&l'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: vote.monthly.%server_time_M%.fifteenth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '250'
+    left_click_requirement:
+      requirements:
+        day_check:
+          type: '>='
+          input: '%server_time_d%'
+          output: '2'
+      deny_commands:
+      - '[console] cmi msg %player_name% &cCannot claim monthly rewards on day 1 (placeholders not refreshed yet).'
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp vote.monthly.%server_time_M%.fifteenth true 33d'
+    - '[console] cmi broadcast &7[&bMonthly&7] %player_name% voted 250 times and claimed voting rewards.'
+    - '[console] tokens give %player_name% 8300'
+    - '[console] bits give %player_name% 50'
+    - '[refresh]'
+  'mnthlyr15a':
+    material: TNT_MINECART
+    slot: 29
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 15 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '250'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7250 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &78,300 Tokens'
+    - '&f&l➥ &750 Bits'
+    - '&e&l'
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr15b':
+    material: MINECART
+    slot: 29
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 15 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: vote.monthly.%server_time_M%.fifteenth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '250'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7250 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &78,300 Tokens'
+    - '&f&l➥ &750 Bits'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr16':
+    material: FURNACE_MINECART
+    slot: 30
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 16 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7260 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &78,800 Tokens'
+    - '&f&l➥ &7100 Bits'
+    - '&e&l'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: vote.monthly.%server_time_M%.sixteenth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '260'
+    left_click_requirement:
+      requirements:
+        day_check:
+          type: '>='
+          input: '%server_time_d%'
+          output: '2'
+      deny_commands:
+      - '[console] cmi msg %player_name% &cCannot claim monthly rewards on day 1 (placeholders not refreshed yet).'
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp vote.monthly.%server_time_M%.sixteenth true 33d'
+    - '[console] cmi broadcast &7[&bMonthly&7] %player_name% voted 260 times and claimed voting rewards.'
+    - '[console] tokens give %player_name% 8800'
+    - '[console] bits give %player_name% 100'
+    - '[refresh]'
+  'mnthlyr16a':
+    material: TNT_MINECART
+    slot: 30
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 16 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '260'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7260 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &78,800 Tokens'
+    - '&f&l➥ &7100 Bits'
+    - '&e&l'
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr16b':
+    material: MINECART
+    slot: 30
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 16 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: vote.monthly.%server_time_M%.sixteenth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '260'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7260 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &78,800 Tokens'
+    - '&f&l➥ &7100 Bits'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr17':
+    material: FURNACE_MINECART
+    slot: 32
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 17 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7270 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &79,300 Tokens'
+    - '&f&l➥ &7100 Bits'
+    - '&e&l'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: vote.monthly.%server_time_M%.seventeenth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '270'
+    left_click_requirement:
+      requirements:
+        day_check:
+          type: '>='
+          input: '%server_time_d%'
+          output: '2'
+      deny_commands:
+      - '[console] cmi msg %player_name% &cCannot claim monthly rewards on day 1 (placeholders not refreshed yet).'
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp vote.monthly.%server_time_M%.seventeenth true 33d'
+    - '[console] cmi broadcast &7[&bMonthly&7] %player_name% voted 270 times and claimed voting rewards.'
+    - '[console] tokens give %player_name% 9300'
+    - '[console] bits give %player_name% 100'
+    - '[refresh]'
+  'mnthlyr17a':
+    material: TNT_MINECART
+    slot: 32
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 17 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '270'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7270 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &79,300 Tokens'
+    - '&f&l➥ &7100 Bits'
+    - '&e&l'
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr17b':
+    material: MINECART
+    slot: 32
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 17 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: vote.monthly.%server_time_M%.seventeenth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '270'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7270 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &79,300 Tokens'
+    - '&f&l➥ &7100 Bits'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr18':
+    material: FURNACE_MINECART
+    slot: 33
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 18 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7280 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &79,900 Tokens'
+    - '&f&l➥ &7100 Bits'
+    - '&e&l'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: vote.monthly.%server_time_M%.eighteenth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '280'
+    left_click_requirement:
+      requirements:
+        day_check:
+          type: '>='
+          input: '%server_time_d%'
+          output: '2'
+      deny_commands:
+      - '[console] cmi msg %player_name% &cCannot claim monthly rewards on day 1 (placeholders not refreshed yet).'
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp vote.monthly.%server_time_M%.eighteenth true 33d'
+    - '[console] cmi broadcast &7[&bMonthly&7] %player_name% voted 280 times and claimed voting rewards.'
+    - '[console] tokens give %player_name% 9900'
+    - '[console] bits give %player_name% 100'
+    - '[refresh]'
+  'mnthlyr18a':
+    material: TNT_MINECART
+    slot: 33
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 18 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '280'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7280 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &79,900 Tokens'
+    - '&f&l➥ &7100 Bits'
+    - '&e&l'
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'
+  'mnthlyr18b':
+    material: MINECART
+    slot: 33
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 18 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: vote.monthly.%server_time_M%.eighteenth
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_Monthly%'
+          output: '280'
+    lore:
+    - '&e&l'
+    - '&bRequires: &7280 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &79,900 Tokens'
+    - '&f&l➥ &7100 Bits'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'back':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODY1NDI2YTMzZGY1OGI0NjVmMDYwMWRkOGI5YmVjMzY5MGIyMTkzZDFmOTUwM2MyY2FhYjc4ZjZjMjQzOCJ9fX0=
+    slot: 49
+    display_name: '&cGo Back'
+    lore: ''
+    left_click_commands:
+    - '[player] vote'

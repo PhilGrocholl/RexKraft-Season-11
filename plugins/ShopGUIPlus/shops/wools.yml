@@ -1,0 +1,83 @@
+wools:
+    name: '&a&nWools&r &8(&f%page%&7/&f1&8)'
+    items:
+        '1':
+            type: item
+            item: {material: WHITE_WOOL, quantity: 1}
+            sellPrice: 1
+            slot: 10
+        '2':
+            type: item
+            item: {material: ORANGE_WOOL, quantity: 1}
+            sellPrice: 1
+            slot: 11
+        '3':
+            type: item
+            item: {material: MAGENTA_WOOL, quantity: 1}
+            sellPrice: 1
+            slot: 12
+        '4':
+            type: item
+            item: {material: LIGHT_BLUE_WOOL, quantity: 1}
+            sellPrice: 1
+            slot: 13
+        '5':
+            type: item
+            item: {material: YELLOW_WOOL, quantity: 1}
+            sellPrice: 1
+            slot: 14
+        '6':
+            type: item
+            item: {material: LIME_WOOL, quantity: 1}
+            sellPrice: 1
+            slot: 15
+        '7':
+            type: item
+            item: {material: PINK_WOOL, quantity: 1}
+            sellPrice: 1
+            slot: 16
+        '8':
+            type: item
+            item: {material: GRAY_WOOL, quantity: 1}
+            sellPrice: 1
+            slot: 19
+        '9':
+            type: item
+            item: {material: LIGHT_GRAY_WOOL, quantity: 1}
+            sellPrice: 1
+            slot: 20
+        '10':
+            type: item
+            item: {material: CYAN_WOOL, quantity: 1}
+            sellPrice: 1
+            slot: 21
+        '11':
+            type: item
+            item: {material: PURPLE_WOOL, quantity: 1}
+            sellPrice: 1
+            slot: 22
+        '12':
+            type: item
+            item: {material: BLUE_WOOL, quantity: 1}
+            sellPrice: 1
+            slot: 23
+        '13':
+            type: item
+            item: {material: BROWN_WOOL, quantity: 1}
+            sellPrice: 1
+            slot: 24
+        '14':
+            type: item
+            item: {material: GREEN_WOOL, quantity: 1}
+            sellPrice: 1
+            slot: 25
+        '15':
+            type: item
+            item: {material: RED_WOOL, quantity: 1}
+            sellPrice: 1
+            slot: 30
+        '16':
+            type: item
+            item: {material: BLACK_WOOL, quantity: 1}
+            sellPrice: 1
+            slot: 32

@@ -1,0 +1,236 @@
+# DeluxeMenus 1.14.1-Release main configuration file
+#
+# A full wiki on how to use this plugin can be found at:
+# https://wiki.helpch.at/helpchat-plugins/deluxemenus
+
+check_updates: false
+debug: LOW
+use_admin_commands_in_menus_list: false
+menus_list_page_size: 10
+metas_list_page_size: 15
+gui_menus:
+  #  halloween:
+  #    file: events/halloween.yml
+  # halloweenshop:
+  #  file: events/halloweenshop.yml
+
+    #  scrolls:
+  #    file: scrolls.yml
+  tokenscrates:
+    file: tokenshop/tokenscrates.yml
+  tokensspawners:
+    file: tokenshop/tokensspawners.yml
+  tokensspawneggs:
+    file: tokenshop/tokensspawneggs.yml
+  tokensshards:
+    file: tokenshop/tokensshards.yml
+  tokensothers:
+    file: tokenshop/tokensothers.yml
+  tokensenchanter:
+    file: tokenshop/tokensenchanter.yml
+  # votecrate:
+  #  file: crates/votecrate.yml
+  # spawnercrate:
+  #  file: crates/spawnercrate.yml
+  #  atomiccrate:
+  #    file: crates/atomiccrate.yml
+  menu:
+    file: menu.yml
+  replacement:
+    file: replacement.yml
+  #  halloween:
+  #    file: halloween.yml
+  #  eventshop:
+  #    file: eventshop.yml
+  beacon:
+    file: beacon.yml
+  #  globaltracker:
+  #    file: tracker/globaltracker.yml
+  stones:
+    file: stones.yml
+  # merge:
+  # file: merge.yml
+  #  advancements1:
+  #    file: advancements/advancements1.yml
+  #  advancements2:
+  #    file: advancements/advancements2.yml
+  #  advancements3:
+  #    file: advancements/advancements3.yml
+  #  fishingrods:
+  #    file: skins/fishingrods.yml
+  #  pickaxe:
+  #    file: skins/pickaxe.yml
+  #  shovel:
+  #    file: skins/shovel.yml
+  #  sword:
+  #    file: skins/sword.yml
+  #  axe:
+  #    file: skins/axe.yml
+  #  hoe:
+  #    file: skins/hoe.yml
+  #  bow:
+  #    file: skins/bow.yml
+  #  crossbow:
+  #    file: skins/crossbow.yml
+  #  shield:
+  #    file: skins/shield.yml
+  #  skins:
+  #    file: skins/skins.yml
+  #  helmet:
+  #    file: skins/helmet.yml
+  #  chestplate:
+  #    file: skins/chestplate.yml
+  #  leggings:
+  #    file: skins/leggings.yml
+  #  boots:
+  #    file: skins/boots.yml
+  #  elytra:
+  #    file: skins/elytra.yml
+  #  wolf_armor:
+  #    file: skins/wolf_armor.yml
+  #  horse_armor:
+  #    file: skins/horse_armor.yml
+  # leaderboard:
+  # file: leaderboard.yml
+  # crateblacklist:
+  # file: crateblacklist.yml
+  bitranks:
+    file: bitshop/bitranks.yml
+  bitranksupgrades:
+    file: bitshop/bitranksupgrades.yml
+  bitbattlepass:
+    file: bitshop/bitbattlepass.yml
+  bitunbtools:
+    file: bitshop/bitunbtools.yml
+  bitcrates:
+    file: bitshop/bitcrates.yml
+  bitothers:
+    file: bitshop/bitothers.yml
+  bitkits:
+    file: bitshop/bitkits.yml
+  bitboosters:
+    file: bitshop/bitboosters.yml
+  bitdisguises:
+    file: bitshop/bitdisguises.yml
+  bitdisguises2:
+    file: bitshop/bitdisguises2.yml
+  bitdisguises3:
+    file: bitshop/bitdisguises3.yml
+  # playtime:
+  # file: playtime.yml
+  delivery:
+    file: delivery.yml
+  monthly:
+    file: monthly.yml
+  lifetime:
+    file: lifetime.yml
+  lifetime2:
+    file: lifetime2.yml
+  lifetime3:
+    file: lifetime3.yml
+  resource:
+    file: resource.yml
+  vote:
+    file: vote.yml
+  supporters:
+    file: supporters.yml
+  #  join-messages:
+  #    file: joinmessages.yml
+  #  quit-messages:
+  #    file: quitmessages.yml
+  #  panel:
+  #    file: panel.yml
+  # vaults:
+  # file: vaults.yml
+  dailyreward:
+    file: dailyreward.yml
+#  helpmenu:
+#    file: helpmenu/main.yml
+#  storage:
+#    file: helpmenu/storage.yml
+#  battlepass:
+#    file: helpmenu/battlepass.yml
+#  server_shop:
+#    file: helpmenu/server_shop.yml
+# blackmarket:
+# file: blackmarket.yml
+# upgrades:
+#   file: upgrades.yml
+#  unbreakable:
+#    file: unbreakable.yml
+# cuienchants:
+#  file: cui/cuienchants.yml
+#  customgear:
+#    file: cui/customgear.yml
+#  milestones:
+#    file: milestones/milestones.yml
+#  milestones_fishing:
+#    file: milestones/fishing/fishing.yml
+#  milestones_farming:
+#    file: milestones/farming/farming.yml
+#  milestones_farming_wheat:
+#    file: milestones/farming/wheat.yml
+#  milestones_farming_potatoes:
+#    file: milestones/farming/potatoes.yml
+#  milestones_farming_carrot:
+#    file: milestones/farming/carrot.yml
+#  milestones_farming_melon:
+#    file: milestones/farming/melon.yml
+#  milestones_farming_pumpkin:
+#    file: milestones/farming/pumpkin.yml
+#  milestones_farming_cocoa:
+#    file: milestones/farming/cocoa.yml
+#  milestones_farming_sugar_cane:
+#    file: milestones/farming/sugar_cane.yml
+#  milestones_farming_beetroot:
+#    file: milestones/farming/beetroot.yml
+#  milestones_farming_nether_wart:
+#    file: milestones/farming/nether_wart.yml
+#  milestones_mining:
+#    file: milestones/mining/mining.yml
+#  milestones_mining_stone:
+#    file: milestones/mining/stone.yml
+#  milestones_mining_dirt:
+#    file: milestones/mining/dirt.yml
+#  milestones_mining_deepslate:
+#    file: milestones/mining/deepslate.yml
+#  milestones_mining_netherrack:
+#    file: milestones/mining/netherrack.yml
+#  milestones_mining_sand:
+#    file: milestones/mining/sand.yml
+#  milestones_mining_diorite:
+#    file: milestones/mining/diorite.yml
+#  milestones_mining_andesite:
+#    file: milestones/mining/andesite.yml
+#  milestones_mining_sandstone:
+#    file: milestones/mining/sandstone.yml
+#  milestones_mining_tuff:
+#    file: milestones/mining/tuff.yml
+#  milestones_mining_granite:
+#    file: milestones/mining/granite.yml
+#  milestones_mining_blackstone:
+#    file: milestones/mining/blackstone.yml
+#  milestones_mining_basalt:
+#    file: milestones/mining/basalt.yml
+#  milestones_mining_clay:
+#    file: milestones/mining/clay.yml
+#  milestones_mining_gravel:
+#    file: milestones/mining/gravel.yml
+#  milestones_mining_red_sand:
+#    file: milestones/mining/red_sand.yml
+#  milestones_mining_end_stone:
+#    file: milestones/mining/end_stone.yml
+#  milestones_woodcutting:
+#    file: milestones/woodcutting/woodcutting.yml
+#  milestones_woodcutting_oak_log:
+#    file: milestones/woodcutting/oak_log.yml
+#  milestones_woodcutting_jungle_log:
+#    file: milestones/woodcutting/jungle_log.yml
+#  milestones_woodcutting_spruce_log:
+#    file: milestones/woodcutting/spruce_log.yml
+#  milestones_woodcutting_dark_oak_log:
+#    file: milestones/woodcutting/dark_oak_log.yml
+#  milestones_woodcutting_acacia_log:
+#    file: milestones/woodcutting/acacia_log.yml
+#  milestones_woodcutting_birch_log:
+#    file: milestones/woodcutting/birch_log.yml

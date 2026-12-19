@@ -1,0 +1,345 @@
+menu_title: '      &8&m-(*)-&8 Voting Menu &m-(*)-'
+open_command:
+- vote
+- votet
+size: 54
+items:
+  'glass':
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 13
+    - 16
+    - 17
+    - 18
+    - 19
+    - 22
+    - 25
+    - 26
+    - 27
+    - 28
+    - 31
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 50
+    - 51
+    - 52
+    - 53
+    display_name: '&r '
+  'profile':
+    material: head-%player_name%
+    slot: 14
+    display_name: '&7[&b&l*&7] &eProfile &7[&b&l*&7]'
+    lore:
+    - '&r'
+    - '&3&l* &7Lifetime Votes. &f%VotingPlugin_Total_AllTime%'
+    - '&3&l* &7Monthly Votes. &f%VotingPlugin_Total_Monthly%'
+    - '&3&l* &7Vote Tokens. &f%VotingPlugin_Points%'
+    - ''
+    left_click_commands:
+    - '[message] &f'
+  'top':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTM0YTU5MmE3OTM5N2E4ZGYzOTk3YzQzMDkxNjk0ZmMyZmI3NmM4ODNhNzZjY2U4OWYwMjI3ZTVjOWYxZGZlIn19fQ==
+    slot: 15
+    display_name: '&aTop Voters &7[&b&l*&7] &eMonthly &7[&b&l*&7]'
+    lore:
+    - '&r'
+    - '&7Top voters every month,'
+    - '&7gets bits upto 50...'
+    - ''
+    - '&3&l*&a1. &7%VotingPlugin_Top_Month_1% &6%VotingPlugin_Top_MonthVotes_1%'
+    - '&3&l*&a2. &7%VotingPlugin_Top_Month_2% &6%VotingPlugin_Top_MonthVotes_2%'
+    - '&3&l*&a3. &7%VotingPlugin_Top_Month_3% &6%VotingPlugin_Top_MonthVotes_3%'
+    - '&3&l*&a4. &7%VotingPlugin_Top_Month_4% &6%VotingPlugin_Top_MonthVotes_4%'
+    - '&3&l*&a5. &7%VotingPlugin_Top_Month_5% &6%VotingPlugin_Top_MonthVotes_5%'
+    - '&3&l*&a6. &7%VotingPlugin_Top_Month_6% &6%VotingPlugin_Top_MonthVotes_6%'
+    - '&3&l*&a7. &7%VotingPlugin_Top_Month_7% &6%VotingPlugin_Top_MonthVotes_7%'
+    - '&3&l*&a8. &7%VotingPlugin_Top_Month_8% &6%VotingPlugin_Top_MonthVotes_8%'
+    - '&3&l*&a9. &7%VotingPlugin_Top_Month_9% &6%VotingPlugin_Top_MonthVotes_9%'
+    - '&3&l*&a10. &7%VotingPlugin_Top_Month_10% &6%VotingPlugin_Top_MonthVotes_10%'
+    - ''
+    left_click_commands:
+    - '[message] &f'
+  'monthly':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDVjNmRjMmJiZjUxYzM2Y2ZjNzcxNDU4NWE2YTU2ODNlZjJiMTRkNDdkOGZmNzE0NjU0YTg5M2Y1ZGE2MjIifX19
+    slot: 23
+    display_name: '&aVoting Levels &7[&b&l*&7] &eMonthly&7[&b&l*&7]'
+    lore:
+    - '&r'
+    - '&7Vote everyday and get awesome,'
+    - '&7rewards in Monthly voting levels'
+    - ''
+    - '&eClick to open rewards menu'
+    left_click_commands:
+    - '[openguimenu] monthly'
+  'lifetime':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzY3N2U2NWRmMjk5OWQwMzE5ZmRiY2JhM2MwOTJmMTYwYjk5YjRiNDY3OTgzYWY4MWZjZmExZWI0NWQzOWEzIn19fQ==
+    slot: 24
+    display_name: '&aVoting Levels &7'
+    lore:
+    - '&r'
+    - '&7Vote everyday and get awesome,'
+    - '&7rewards in Lifetime voting levels'
+    - ''
+    - '&eClick to open rewards menu'
+    left_click_commands:
+    - '[openguimenu] lifetime'
+  Crates:
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzc0ZWUxNTQyYzQ1NjNmZDZlN2Q3MmRlMjZlNzM3Y2YxOGZiZDA0Y2NhYjFiOGIyODM1M2RhODczNDhlY2ZiIn19fQ==
+    slot: 32
+    display_name: '&7[&b&l*&7] &eCrates &7[&b&l*&7]'
+    lore:
+    - ''
+    - '&eInfo:'
+    - '&b➥ &7Use the keys you earn through /rankup'
+    - '&7/donation store and Easter Eggs to unlock'
+    - '&7crates for awesome in-game rewards!'
+    - ''
+    - '&eCommands:'
+    - '&b➥ &7/Crates'
+    - '&b➥ &7/Warp Crates'
+    - '&b➥ &7/Keys'
+    left_click_commands:
+    - '[sound] BLOCK_COMPARATOR_CLICK'
+    - '[player] warp crates'    
+  'tokens':
+    material: EMERALD 
+    slot: 33
+    display_name: '&7[&b&l*&7] &eTokens Shop &7[&b&l*&7]'
+    lore:
+    - '&r'
+    - '&7Spend tokens to buy Crates keys,'
+    - '&7Spawn eggs, Spawners & More items!'
+    - ''
+    left_click_commands:
+    - '[player] tshop'     
+  '1':
+    material: CHEST_MINECART
+    slot: 11
+    display_name: '&7[&b&l*&7] &aPlanet Minecraft &7[&b&l*&7]'
+    lore:
+    - '&r'
+    - '&7Vote now and win, awesome cool rewards'
+    - ''
+    - '&3&l*&a Next Vote: &7%VotingPlugin_Next_PMC%'
+    - '&3&l*&a Rewards: &71x Vote Key, 50 Claim Blocks'
+    - '&7$1000 Money, 5x Exp Bottles, 10 Tokens'
+    - '&760x Flight Charge'
+    - ''
+    - '&eClick to vote'
+    left_click_commands:
+    - '[message] &f'
+    - '[message] &8&l+------------------------------------+'
+    - '[message] &6&l*  &eLink #1 PMC: &7https://tinyurl.com/rkpmc'
+    - '[message] &8&l+------------------------------------+'
+    - '[message] &f'
+    - '[close]'
+  '2':
+    material: CHEST_MINECART
+    amount: 2
+    slot: 12
+    display_name: '&7[&b&l*&7] &aMinecraft Server List &7[&b&l*&7]'
+    lore:
+    - '&r'
+    - '&7Vote now and win, awesome cool rewards'
+    - ''
+    - '&3&l*&a Next Vote: &7%VotingPlugin_Next_MCSL%'
+    - '&3&l*&a Rewards: &71x Vote Key, 50 Claim Blocks'
+    - '&7$1000 Money, 5x Exp Bottles, 10 Tokens,'
+    - '&760x Flight Charge'
+    - ''
+    - '&eClick to vote'
+    left_click_commands:
+    - '[message] &f'
+    - '[message] &8&l+------------------------------------+'
+    - '[message] &6&l*  &eLink #2 MCSL: &7https://tinyurl.com/rkmcsl'
+    - '[message] &8&l+------------------------------------+'
+    - '[message] &f'
+    - '[close]' 
+  '3':
+    material: CHEST_MINECART
+    amount: 3
+    slot: 20
+    display_name: '&7[&b&l*&7] &aMinecraft MP &7[&b&l*&7]'
+    lore:
+    - '&r'
+    - '&7Vote now and win, awesome cool rewards'
+    - ''
+    - '&3&l*&a Next Vote: &7%VotingPlugin_Next_MCMP%'
+    - '&3&l*&a Rewards: &71x Vote Key, 50 Claim Blocks'
+    - '&7$1000 Money, 5x Exp Bottles, 10 Tokens'
+    - '&760x Flight Charge'
+    - ''
+    - '&eClick to vote'
+    left_click_commands:
+    - '[message] &f'
+    - '[message] &8&l+------------------------------------+'
+    - '[message] &6&l*  &eLink #3 MCMP: &7https://tinyurl.com/rkmcmp'
+    - '[message] &8&l+------------------------------------+'
+    - '[message] &f'
+    - '[close]'  
+  '4':
+    material: CHEST_MINECART
+    amount: 4
+    slot: 21
+    display_name: '&7[&b&l*&7] &aMinecraft Servers Org &7[&b&l*&7]'
+    lore:
+    - '&r'
+    - '&7Vote now and win, awesome cool rewards'
+    - ''
+    - '&3&l*&a Next Vote: &7%VotingPlugin_Next_MSO%'
+    - '&3&l*&a Rewards: &71x Vote Key, 50 Claim Blocks'
+    - '&7$1000 Money, 5x Exp Bottles, 10 Tokens'
+    - '&760x Flight Charge'
+    - ''
+    - '&eClick to vote'
+    left_click_commands:
+    - '[message] &f'
+    - '[message] &8&l+------------------------------------+'
+    - '[message] &6&l*  &eLink #4 MSO: &7https://tinyurl.com/rkmsog'
+    - '[message] &8&l+------------------------------------+'
+    - '[message] &f'
+    - '[close]'  
+#  '5':
+#    material: CHEST_MINECART
+#    amount: 5
+#    slot: 29
+#    display_name: '&7[&b&l*&7] &aMinecraft Server Net &7[&b&l*&7]'
+#    lore:
+#    - '&r'
+#    - '&7Vote now and win, awesome cool rewards'
+#    - ''
+#    - '&3&l*&a Next Vote: &7%VotingPlugin_Next_MSN%'
+#    - '&3&l*&a Rewards: &71x Vote Key, 50 Claim Blocks'
+#    - '&7$1000 Money, 5x Exp Bottles, 10 Tokens'
+#    - '&760x Flight Charge'
+#    - ''
+#    - '&eClick to vote'
+#    left_click_commands:
+#    - '[message] &f'
+#    - '[message] &8&l+------------------------------------+'
+#    - '[message] &6&l*  &eLink #5 MSN: &7https://tinyurl.com/rkmcsn'
+#    - '[message] &8&l+------------------------------------+'
+#    - '[message] &f'
+#    - '[close]'
+  '6':
+    material: CHEST_MINECART
+    amount: 6
+    slot: 29
+    display_name: '&7[&b&l*&7] &aTOPG &7[&b&l*&7]'
+    lore:
+    - '&r'
+    - '&7Vote now and win, awesome cool rewards'
+    - ''
+    - '&3&l*&a Next Vote: &7%VotingPlugin_Next_TOPG%'
+    - '&3&l*&a Rewards: &71x Vote Key, 50 Claim Blocks'
+    - '&7$1000 Money, 5x Exp Bottles, 10 Tokens'
+    - '&760x Flight Charge'
+    - ''
+    - '&eClick to vote'
+    left_click_commands:
+    - '[message] &f'
+    - '[message] &8&l+------------------------------------+'
+    - '[message] &6&l*  &eLink #5 TOPG: &7https://tinyurl.com/rktopg'
+    - '[message] &8&l+------------------------------------+'
+    - '[message] &f'
+    - '[close]' 
+  '7':
+    material: CHEST_MINECART
+    amount: 7
+    slot: 30
+    display_name: '&7[&b&l*&7] &aTMCS &7[&b&l*&7]'
+    lore:
+    - '&r'
+    - '&7Vote now and win, awesome cool rewards'
+    - ''
+    - '&3&l*&a Next Vote: &7%VotingPlugin_Next_TMCS%'
+    - '&3&l*&a Rewards: &71x Vote Key, 50 Claim Blocks'
+    - '&7$1000 Money, 5x Exp Bottles, 10 Tokens'
+    - '&760x Flight Charge'
+    - ''
+    - '&eClick to vote'
+    left_click_commands:
+    - '[message] &f'
+    - '[message] &8&l+------------------------------------+'
+    - '[message] &6&l*  &eLink #6 TMCS: &7https://tinyurl.com/rktmcs'
+    - '[message] &8&l+------------------------------------+'
+    - '[message] &f'
+    - '[close]'
+  '8':
+    material: CHEST_MINECART
+    amount: 7
+    slot: 38
+    display_name: '&7[&b&l*&7] &aMCSME &7[&b&l*&7]'
+    lore:
+    - '&r'
+    - '&7Vote now and win, awesome cool rewards'
+    - ''
+    - '&3&l*&a Next Vote: &7%VotingPlugin_Next_MCSME%'
+    - '&3&l*&a Rewards: &71x Vote Key, 50 Claim Blocks'
+    - '&7$1000 Money, 5x Exp Bottles, 10 Tokens'
+    - '&760x Flight Charge'
+    - ''
+    - '&eClick to vote'
+    left_click_commands:
+    - '[message] &f'
+    - '[message] &8&l+------------------------------------+'
+    - '[message] &6&l*  &eLink #7 TMCS: &7https://tinyurl.com/rkmcsme'
+    - '[message] &8&l+------------------------------------+'
+    - '[message] &f'
+    - '[close]'        
+  '9':
+    material: WRITABLE_BOOK
+    amount: 1
+    slot: 49
+    display_name: '&7[&b&l*&7] &aAll Voting Links &7[&b&l*&7]'
+    lore:
+    - '&r'
+    - '&7Vote now and win, awesome cool rewards'
+    - ''
+    - '&3&l*&a Rewards: &71x Vote Key, 50 Claim Blocks'
+    - '&7$1000 Money, 5x Exp Bottles, 10 Tokens'
+    - '&760x Flight Charge'
+    - ''
+    - '&eClick to vote'
+    left_click_commands:
+    - '[message] &8&l+------------------------------------+'
+    - '[message] &8&l                  [&f&l!&8&l] &e&l▼ Vote Links ▼'
+    - '[message] &e                     Voting Gives You:'
+    - '[message] &61x Vote Key, &a$250 Money, &2250x Claimblocks, &d10 Tokens'
+    - '[message] &c           60 Flight Charge, &95x Exp Bottles'
+    - '[message] &6&l         *  &eLink 1: &7https://tinyurl.com/rkpmc'
+    - '[message] &6&l         *  &eLink 2: &7https://tinyurl.com/rkmcsl'
+    - '[message] &6&l         *  &eLink 3: &7https://tinyurl.com/rkmcmp'
+    - '[message] &6&l         *  &eLink 4: &7https://tinyurl.com/rkmsog'
+    #- '[message] &6&l         *  &eLink 5: &7https://tinyurl.com/rkmcsn'
+    - '[message] &6&l         *  &eLink 5: &7https://tinyurl.com/rktopg'
+    - '[message] &6&l         *  &eLink 6: &7https://tinyurl.com/rktmcs'
+    - '[message] &6&l         *  &eLink 7: &7https://tinyurl.com/rkmcsme'
+    - '[message] &8&l+------------------------------------+'
+    - ''
+    #- '[message] &COffline voting is bugged so please avoid it until fixed'
+    - '[close]'

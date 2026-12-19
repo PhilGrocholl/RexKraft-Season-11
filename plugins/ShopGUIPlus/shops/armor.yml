@@ -1,0 +1,216 @@
+armor:
+  name: "&4&lArmor (page %page%)"
+  fillItem:
+    material: BLACK_STAINED_GLASS_PANE
+    name: " "
+  items:
+    1:
+      type: item
+      item:
+        material: LEATHER_HELMET
+        quantity: 1
+      sellPrice: 1.25
+      slot: 10
+    2:
+      type: item
+      item:
+        material: GOLDEN_HELMET
+        quantity: 1
+      sellPrice: 15
+      slot: 11
+    3:
+      type: item
+      item:
+        material: IRON_HELMET
+        quantity: 1
+      sellPrice: 10
+      slot: 12
+    4:
+      type: item
+      item:
+        material: DIAMOND_HELMET
+        quantity: 1
+      sellPrice: 250
+      slot: 13
+    26:
+      type: item
+      item:
+        material: COPPER_HELMET
+        quantity: 1
+      sellPrice: 4
+      slot: 14
+    5:
+      type: item
+      item:
+        material: LEATHER_CHESTPLATE
+        quantity: 1
+      sellPrice: 2
+      slot: 19
+    6:
+      type: item
+      item:
+        material: GOLDEN_CHESTPLATE
+        quantity: 1
+      sellPrice: 24
+      slot: 20
+    7:
+      type: item
+      item:
+        material: IRON_CHESTPLATE
+        quantity: 1
+      sellPrice: 16
+      slot: 21
+    8:
+      type: item
+      item:
+        material: DIAMOND_CHESTPLATE
+        quantity: 1
+      sellPrice: 400
+      slot: 22
+    27:
+      type: item
+      item:
+        material: COPPER_CHESTPLATE
+        quantity: 1
+      sellPrice: 6.4
+      slot: 23
+    9:
+      type: item
+      item:
+        material: LEATHER_LEGGINGS
+        quantity: 1
+      sellPrice: 1.75
+      slot: 28
+    10:
+      type: item
+      item:
+        material: GOLDEN_LEGGINGS
+        quantity: 1
+      sellPrice: 21
+      slot: 29
+    11:
+      type: item
+      item:
+        material: IRON_LEGGINGS
+        quantity: 1
+      sellPrice: 14
+      slot: 30
+    12:
+      type: item
+      item:
+        material: DIAMOND_LEGGINGS
+        quantity: 1
+      sellPrice: 350
+      slot: 31
+    28:
+      type: item
+      item:
+        material: COPPER_LEGGINGS
+        quantity: 1
+      sellPrice: 5.6
+      slot: 32
+    13:
+      type: item
+      item:
+        material: LEATHER_BOOTS
+        quantity: 1
+      sellPrice: 1
+      slot: 37
+    14:
+      type: item
+      item:
+        material: GOLDEN_BOOTS
+        quantity: 1
+      sellPrice: 12
+      slot: 38
+    15:
+      type: item
+      item:
+        material: IRON_BOOTS
+        quantity: 1
+      sellPrice: 8
+      slot: 39
+    16:
+      type: item
+      item:
+        material: DIAMOND_BOOTS
+        quantity: 1
+      sellPrice: 200
+      slot: 40
+    29:
+      type: item
+      item:
+        material: COPPER_BOOTS
+        quantity: 1
+      sellPrice: 3.2
+      slot: 41
+    17:
+      type: item
+      item:
+        material: WOODEN_SWORD
+        quantity: 1
+      sellPrice: 3
+      slot: 15
+    18:
+      type: item
+      item:
+        material: GOLDEN_SWORD
+        quantity: 1
+      sellPrice: 6
+      slot: 24
+    19:
+      type: item
+      item:
+        material: IRON_SWORD
+        quantity: 1
+      sellPrice: 4
+      slot: 33
+    20:
+      type: item
+      item:
+        material: DIAMOND_SWORD
+        quantity: 1
+      sellPrice: 100
+      slot: 42
+    30:
+      type: item
+      item:
+        material: COPPER_SWORD
+        quantity: 1
+      sellPrice: 1.6
+      slot: 26
+    21:
+      type: item
+      item:
+        material: BOW
+        quantity: 1
+      sellPrice: 2
+      slot: 16
+    22:
+      type: item
+      item:
+        material: SADDLE
+        quantity: 1
+      sellPrice: 3
+      slot: 4    
+    23:
+      type: item
+      item:
+        material: TIPPED_ARROW
+        quantity: 1
+      sellPrice: 0.40
+      slot: 25
+    24:
+      type: item
+      item:
+        material: SPECTRAL_ARROW
+        quantity: 1
+      sellPrice: 0.40
+      slot: 34
+    25:
+      type: item
+      item:
+        material: SPYGLASS
+        quantity: 1
+      sellPrice: 8.75
+      slot: 43      

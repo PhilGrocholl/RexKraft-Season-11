@@ -1,0 +1,112 @@
+autosave:
+  enabled: true
+  # In minutes
+  # Updated for Minecraft 1.21.11 compatibility
+  interval: 60
+
+logging:
+  # Toggle console logging for shard give messages
+  log-shard-give: false
+  # Toggle console logging for autosave messages
+  log-autosave: false
+
+messages:
+  help:
+  - "&b&m                                                &r"
+  - "&d EnchantmentsShards &7Commands:"
+  - "&b ➥ &7/shard help &8- &fShows this help message"
+  - "&b ➥ &7/shard info &8- &fShows shard upgrade costs"
+  - "&b ➥ &7/shard give <player> <enchantment> [amount] &8- &fGives shards"
+  - "&b ➥ &7/shard upgrade &8- &fOpens upgrade menu"
+  - "&b ➥ &7/shard storage &8- &fOpens shard storage"
+  - "&b ➥ &7/shard reload &8- &fReloads the plugin"
+  - "&b&m                                                &r"
+  give:
+    noplayer: "&7(&b/Shards&7) &4Could not find player &e%PLAYER%"
+    invalid-amount: "&7(&b/Shards&7) &4Invalid amount: &e%AMOUNT%"
+    invalid-enchantment: "&7(&b/Shards&7) &4Invalid enchantment: &e%ENCH%"
+    no-enchantment: "&7(&b/Shards&7) &4Could not find any possible enchantment."
+    earn: "&7(&b/Shards&7) &aYou earned &9%AMOUNT%x &b%ENCH% &ashard."
+    give: "&7(&b/Shards&7) &aSuccessfully gave &e%PLAYER% &9%AMOUNT%x &b%ENCH%&a shard."
+
+storage-gui:
+  title: "Shard Storage"
+  info:
+    name: "&bEnchantment Shards"
+    lore:
+      - "&f/shards help> shows help msg"  
+      - "&f/shards storage> opens this menu" 
+      - "&f/shards upgrade> opens upgrade menu" 
+  shard:
+    name: "&d%ENCH% &7Shard &9x%AMOUNT%"
+    lore:
+    - "&eLeft Click &7to Withdraw 1"
+    - "&eShift Left Click &7to Withdraw 64"
+    - "&eRight Click &7to Deposit All"
+    - "&7Earned: &a%EARNED%"
+  upgrades-button:
+    name: "&d&lUpgrades Menu"
+    lore:
+    - "&7Click to open the"
+    - "&7shard upgrade menu"
+upgrade-gui:
+  title: "Shard Upgrade"
+
+tutorial:
+- "&b➥ &7Lvl 1. = &f5"
+- "&b➥ &7Lvl 2. = &f10"
+- "&b➥ &7Lvl 3. = &f15"
+- "&b➥ &7Lvl 4. = &f20"
+- "&b➥ &7Lvl 5. = &f25"
+- "&b➥ &7Lvl 6. = &f30"
+- "&b➥ &7Lvl 7. = &f35"
+- "&b➥ &7Lvl 8. = &f40"
+- "&b➥ &7Lvl 9. = &f45"
+- "&b➥ &7Lvl 10. = &f50"
+- "&7((Collect enchantment shards by mining ores))"
+
+items:
+  shard:
+    material: PRISMARINE_SHARD
+    name: "&d%ENCH% &7Shard"
+    lore:
+    - "&d&l* &7Use this inside the upgrade gui"
+    - "&7typing &d&n/shard upgrade&7."
+    glow: true
+
+blacklist:
+- minecraft:binding_curse
+- minecraft:channeling
+- minecraft:depth_strider
+- minecraft:flame
+- minecraft:frost_walker
+- minecraft:infinity
+- minecraft:mending
+- minecraft:multishot
+- minecraft:punch
+- minecraft:silk_touch
+- minecraft:vanishing_curse
+
+upgrades:
+  1: 5
+  2: 10
+  3: 15
+  4: 20
+  5: 25
+  6: 30
+  7: 35
+  8: 40
+  9: 45
+  10: 50
+
+levels:
+  minecraft:thorns:
+    max-level: 7
+  minecraft:fire_aspect:
+    max-level: 5
+  minecraft:quick_charge:
+    max-level: 5
+  minecraft:lure:
+    max-level: 5
+  minecraft:depth_strider:
+    max-level: 3

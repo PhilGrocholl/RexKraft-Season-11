@@ -1,0 +1,3953 @@
+quests:
+  '1':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Sheep &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Sheep Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Sheep
+  '10':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Zombie &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Zombie Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Zombie
+  '11':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Drowned &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Drowned Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Drowned
+  '12':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Witch &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Witch Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Witch
+  '13':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Horse &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Horse Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Horse
+  '18':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Cat &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Cat Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Cat
+  '19':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Zombie &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Zombie Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Zombie
+  '2':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Cow &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Cow Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Cow
+  '20':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &316 Polar_bear &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Polar_bear Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 16
+    type: kill-mob
+    variable: Polar_bear
+  '21':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Llama &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Llama Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Llama
+  '22':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &38 Panda &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Panda Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 8
+    type: kill-mob
+    variable: Panda
+  '23':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &38 Wolf &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Wolf Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 8
+    type: kill-mob
+    variable: Wolf
+  '24':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &310 Bee &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Bee Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 10
+    type: kill-mob
+    variable: Bee
+  '25':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Goat &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Goat Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Goat
+  '26':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Husk &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Husk Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Husk
+  '27':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Blaze &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Blaze Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Blaze
+  '28':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Creeper &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Creeper Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Creeper
+  '29':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Skeleton &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Skeleton Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Skeleton
+  '3':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Chicken &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Chicken Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Chicken
+  '30':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Wither_Skeleton &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Wither_Skeleton Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Wither_Skeleton
+  '31':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Zombified_Piglin &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Zombified_Piglin Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Zombified_Piglin
+  '4':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Pig &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Pig Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Pig
+  '5':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Sheep &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Sheep Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: sheep
+  '6':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Squid &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Squid Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Squid
+  '7':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Spider &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Spider Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Spider
+  '8':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Cave_Spider &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Cave_Spider Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Cave_Spider
+  '9':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &332 Enderman &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Enderman Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 32
+    type: kill-mob
+    variable: Enderman
+  '32':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Zombie_Villager &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Zombie_Villager Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Zombie_Villager
+  '33':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &316 Stray &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Stray Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 16
+    type: kill-mob
+    variable: Stray
+  '34':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &316 Parrot &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Parrot Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 16
+    type: kill-mob
+    variable: Parrot
+  '35':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &316 Mooshroom &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Mooshroom Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 16
+    type: kill-mob
+    variable: MOOSHROOM
+  '36':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &316 Ocelot &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Ocelot Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 16
+    type: kill-mob
+    variable: Ocelot
+  '37':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &316 Turtle &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Turtle Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 16
+    type: kill-mob
+    variable: Turtle
+  '38':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &36 Villager &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Villager Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 6
+    type: kill-mob
+    variable: Villager
+  '39':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &316 Iron_Golem &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Iron_Golem Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 16
+    type: kill-mob
+    variable: Iron_Golem
+  '40':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &316 Pillager &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Pillager Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 16
+    type: kill-mob
+    variable: Pillager
+  '41':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &32 Ravager &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Ravager Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 2
+    type: kill-mob
+    variable: Ravager
+  '42':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &316 Phantom &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Phantom Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 16
+    type: kill-mob
+    variable: Phantom
+  '43':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Ghast &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Ghast Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Ghast
+  '44':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &316 Silverfish &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Silverfish Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 16
+    type: kill-mob
+    variable: Silverfish
+  '45':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &316 Magma_Cube &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Magma_Cube Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 16
+    type: kill-mob
+    variable: Magma_Cube
+  '46':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &316 Slime &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Slime Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 16
+    type: kill-mob
+    variable: Slime
+  '47':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Zombie_Villager &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Zombie_Villager Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Zombie_Villager
+  '48':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Endermite &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Endermite Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Endermite
+  '49':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Guardian &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Guardian Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Guardian
+  '50':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &31 Elder_Guardian &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Elder_Guardian Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 1
+    type: kill-mob
+    variable: Elder_Guardian
+  '51':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Shulker &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Shulker Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Shulker
+  '53':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Axolotl &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Axolotl Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Axolotl
+  '54':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Glow_Squid &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Glow_Squid Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Glow_Squid
+  '55':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Frog &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Frog Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Frog
+  '56':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Donkey &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Donkey Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Donkey
+  '57':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Mule &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Mule Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Mule
+  '58':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Strider &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Strider Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Strider
+  '59':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Piglin &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Piglin Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Piglin
+  '60':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 polar_bear &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f polar_bear Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: polar_bear
+  '61':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Iron_golem &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Iron_golem Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Iron_Golem
+  '62':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Fox &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Fox Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Fox
+  '63':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Bat &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Bat Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Bat
+  '64':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &31 Wandering_trader &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Wandering_trader Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 1
+    type: kill-mob
+    variable: Wandering_trader
+  '65':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Allay &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Allay Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Allay
+  '66':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Trader_llama &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Trader_llama Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Trader_llama
+  '67':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Piglin &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Piglin Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Piglin
+  '68':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Zombified_Piglin &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Zombified_Piglin Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Zombified_Piglin
+  '69':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Evoker &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Evoker Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Evoker
+  '70':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Vindicator &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Vindicator Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Vindicator
+  '71':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &32 Ravager &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Ravager Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 2
+    type: kill-mob
+    variable: Ravager
+  '72':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Vex &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Vex Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Vex
+  '74':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Hoglin &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Hoglin Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Hoglin
+  '75':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Zoglin &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Zoglin Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Zoglin
+  '76':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &34 Piglin_Brute &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Piglin_Brute Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 4
+    type: kill-mob
+    variable: Piglin_Brute
+  '77':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7kill &31 Warden &7Mobs.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone_Sword:0
+      name: '&e&lQUEST:&f Warden Slayer'
+    name: Hunter
+    points: 5
+    required-progress: 1
+    type: kill-mob
+    variable: Warden
+  
+  '101':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Stone &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Stone:0
+      name: '&e&lQUEST:&f Stone Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Stone
+  '102':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 deepslate &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: deepslate:0
+      name: '&e&lQUEST:&f deepslate Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: deepslate
+  '103':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Granite &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Granite:0
+      name: '&e&lQUEST:&f Granite Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Granite
+  '104':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Diorite &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Diorite:0
+      name: '&e&lQUEST:&f Diorite Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Diorite
+  '105':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Andesite &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Andesite:0
+      name: '&e&lQUEST:&f Andesite Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Andesite
+  '106':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Gravel &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Gravel:0
+      name: '&e&lQUEST:&f Gravel Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Gravel
+  '107':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Sand &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Sand:0
+      name: '&e&lQUEST:&f Sand Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Sand
+  '108':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Red_Sand &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Red_Sand:0
+      name: '&e&lQUEST:&f Red_Sand Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Red_Sand
+  '109':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Clay &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Clay:0
+      name: '&e&lQUEST:&f Clay Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Clay
+  '110':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Dirt &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Dirt:0
+      name: '&e&lQUEST:&f Dirt Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Dirt
+  '111':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Grass_Block &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Grass_Block:0
+      name: '&e&lQUEST:&f Grass_Block Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Grass_Block
+  '112':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Mycelium &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Mycelium:0
+      name: '&e&lQUEST:&f Mycelium Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Mycelium
+  '113':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Podzol &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Podzol:0
+      name: '&e&lQUEST:&f Podzol Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Podzol
+  '114':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &364 Coarse_Dirt &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Coarse_Dirt:0
+      name: '&e&lQUEST:&f Coarse_Dirt Miner'
+    name: Miner
+    points: 4
+    required-progress: 64
+    type: block-break
+    variable: Coarse_Dirt
+  '115':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Snow_Block &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Snow_Block:0
+      name: '&e&lQUEST:&f Snow_Block Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Snow_Block
+  '116':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Ice &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Ice:0
+      name: '&e&lQUEST:&f Ice Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Ice
+  '117':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Packed_Ice &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Packed_Ice:0
+      name: '&e&lQUEST:&f Packed_Ice Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Packed_Ice
+  '118':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine 64 Blue_Ice &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Blue_Ice:0
+      name: '&e&lQUEST:&f Blue_Ice Miner'
+    name: Miner
+    points: 4
+    required-progress: 64
+    type: block-break
+    variable: Blue_Ice
+  '119':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Netherrack &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Netherrack:0
+      name: '&e&lQUEST:&f Netherrack Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Netherrack
+  '120':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Soul_Sand &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Soul_Sand:0
+      name: '&e&lQUEST:&f Soul_Sand Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Soul_Sand
+  '121':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Soul_Soil &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Soul_Soil:0
+      name: '&e&lQUEST:&f Soul_Soil Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Soul_Soil
+  '122':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 End_Stone &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: End_Stone:0
+      name: '&e&lQUEST:&f End_Stone Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: End_Stone
+  '123':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Prismarine &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Prismarine:0
+      name: '&e&lQUEST:&f Prismarine Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Prismarine
+  '124':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &364 Dark_Prismarine &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Dark_Prismarine:0
+      name: '&e&lQUEST:&f Dark_Prismarine Miner'
+    name: Miner
+    points: 4
+    required-progress: 64
+    type: block-break
+    variable: Dark_Prismarine
+  '125':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Prismarine_Bricks &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Prismarine_Bricks:0
+      name: '&e&lQUEST:&f Prismarine_Bricks Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Prismarine_Bricks
+  '126':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Basalt &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Basalt:0
+      name: '&e&lQUEST:&f Basalt Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Basalt
+  '127':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &3512 Blackstone &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Blackstone:0
+      name: '&e&lQUEST:&f Blackstone Miner'
+    name: Miner
+    points: 4
+    required-progress: 512
+    type: block-break
+    variable: Blackstone
+  
+  '131':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &364 Coal_Ore &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Coal_Ore:0
+      name: '&e&lQUEST:&f Coal_Ore Miner'
+    name: Miner
+    points: 4
+    required-progress: 64
+    type: block-break
+    variable: Coal_Ore
+  '132':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &364 Iron_Ore &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Iron_Ore:0
+      name: '&e&lQUEST:&f Iron_Ore Miner'
+    name: Miner
+    points: 4
+    required-progress: 64
+    type: block-break
+    variable: Iron_Ore
+  '133':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &364 Redstone_Ore &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Redstone_Ore:0
+      name: '&e&lQUEST:&f Redstone_Ore Miner'
+    name: Miner
+    points: 4
+    required-progress: 64
+    type: block-break
+    variable: Redstone_Ore
+  '134':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &364 Gold_Ore &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Gold_Ore:0
+      name: '&e&lQUEST:&f Gold_Ore Miner'
+    name: Miner
+    points: 4
+    required-progress: 64
+    type: block-break
+    variable: Gold_Ore
+  '135':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &316 Lapis_Lazuli_Ore &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: LAPIS_ORE:0
+      name: '&e&lQUEST:&f Lapis_Lazuli_Ore Miner'
+    name: Miner
+    points: 4
+    required-progress: 16
+    type: block-break
+    variable: LAPIS_ORE
+  '136':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &364 Nether_Quartz_ore &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Nether_Quartz_ore:0
+      name: '&e&lQUEST:&f Nether_Quartz_ore Miner'
+    name: Miner
+    points: 4
+    required-progress: 64
+    type: block-break
+    variable: Nether_Quartz_ore
+  '137':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &364 Deepslate_Iron_Ore &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Deepslate_Iron_Ore:0
+      name: '&e&lQUEST:&f Deepslate_Iron_Ore Miner'
+    name: Miner
+    points: 4
+    required-progress: 64
+    type: block-break
+    variable: Deepslate_Iron_Ore
+  '138':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &364 Deepslate_Redstone_Ore &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Deepslate_Redstone_Ore:0
+      name: '&e&lQUEST:&f Deepslate_Redstone_Ore Miner'
+    name: Miner
+    points: 4
+    required-progress: 64
+    type: block-break
+    variable: Deepslate_Redstone_Ore
+  '139':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &364 Deepslate_Gold_Ore &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Deepslate_Gold_Ore:0
+      name: '&e&lQUEST:&f Deepslate_Gold_Ore Miner'
+    name: Miner
+    points: 4
+    required-progress: 64
+    type: block-break
+    variable: Deepslate_Gold_Ore
+  '140':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &38 Deepslate Lapis Ore &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Deepslate_Lapis_Ore:0
+      name: '&e&lQUEST:&f Deepslate Lapis Ore Miner'
+    name: Miner
+    points: 4
+    required-progress: 8
+    type: block-break
+    variable: Deepslate_Lapis_Ore
+  '141':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &364 Obsidian &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Obsidian:0
+      name: '&e&lQUEST:&f Obsidian Miner'
+    name: Miner
+    points: 4
+    required-progress: 64
+    type: block-break
+    variable: Obsidian
+  
+  '151':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &38 Deepslate_Diamond_Ore &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Deepslate_Diamond_Ore:0
+      name: '&e&lQUEST:&f Deepslate_Diamond_Ore Miner'
+    name: Miner
+    points: 4
+    required-progress: 8
+    type: block-break
+    variable: Deepslate_Diamond_Ore
+  '152':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &38 Deepslate_Diamond_ore &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Deepslate_Diamond_ore:0
+      name: '&e&lQUEST:&f Deepslate_Diamond_ore Miner'
+    name: Miner
+    points: 4
+    required-progress: 8
+    type: block-break
+    variable: Deepslate_Diamond_ore
+  '153':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &38 Crying_Obsidian &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Crying_Obsidian:0
+      name: '&e&lQUEST:&f Crying_Obsidian Miner'
+    name: Miner
+    points: 4
+    required-progress: 8
+    type: block-break
+    variable: Crying_Obsidian
+  '156':
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &38 Sea_Lantern &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Sea_Lantern:0
+      name: '&e&lQUEST:&f Sea_Lantern Miner'
+    name: Miner
+    points: 4
+    required-progress: 8
+    type: block-break
+    variable: Sea_Lantern
+  '157':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &34 Emerald_Ore &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Emerald_Ore:0
+      name: '&e&lQUEST:&f Emerald_Ore Miner'
+    name: Miner
+    points: 4
+    required-progress: 4
+    type: block-break
+    variable: Emerald_Ore
+  '158':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &35 Emerald_Ore &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Emerald_Ore:0
+      name: '&e&lQUEST:&f Emerald_Ore Miner'
+    name: Miner
+    points: 4
+    required-progress: 5
+    type: block-break
+    variable: Emerald_Ore
+  '159':
+    anti-abuse: true
+    item:
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine &38 Ancient_Debris &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+      material: Ancient_Debris:0
+      name: '&e&lQUEST:&f Ancient_Debris Miner'
+    name: Miner
+    points: 4
+    required-progress: 8
+    type: block-break
+    variable: Ancient_Debris
+  '160':
+    type: block-break
+    name: Miner
+    variable: Oak_Leaves
+    required-progress: 64
+    points: 4
+    anti-abuse: true
+    item:
+      material: Oak_Leaves
+      name: '&e&lQUEST:&f Oak Leaves Miner'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine&3 64 Oak Leaves &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '161':
+    type: block-break
+    name: Miner
+    variable: Spruce_Leaves
+    required-progress: 64
+    points: 5
+    anti-abuse: true
+    item:
+      material: Spruce_Leaves:1
+      name: '&e&lQUEST:&f Spruce Leaves Miner'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine&3 64 Spruce Leaves &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '162':
+    type: block-break
+    name: Miner
+    variable: Birch_Leaves
+    required-progress: 64
+    points: 4
+    anti-abuse: true
+    item:
+      material: Birch_Leaves:2
+      name: '&e&lQUEST:&f Birch Leaves Miner'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine&3 64 Birch Leaves &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '163':
+    type: block-break
+    name: Miner
+    variable: Jungle_Leaves
+    required-progress: 64
+    points: 4
+    anti-abuse: true
+    item:
+      material: Jungle_Leaves:3
+      name: '&e&lQUEST:&f Jungle Leaves Miner'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine&3 64 Jungle Leaves &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '164':
+    type: block-break
+    name: Miner
+    variable: Acacia_Leaves
+    required-progress: 64
+    points: 4
+    anti-abuse: true
+    item:
+      material: Acacia_Leaves:0
+      name: '&e&lQUEST:&f Acacia Leaves Miner'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine&3 64 Acacia Leaves &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '165':
+    type: block-break
+    name: Miner
+    variable: Dark_Oak_Leaves
+    required-progress: 64
+    points: 4
+    anti-abuse: true
+    item:
+      material: Dark_Oak_Leaves:1
+      name: '&e&lQUEST:&f Dark Oak Leaves Miner'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine&3 64 Dark Oak Leaves &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '166':
+    type: block-break
+    name: Miner
+    variable: Oak_Log
+    required-progress: 128
+    points: 4
+    anti-abuse: true
+    item:
+      material: Oak_Log:3
+      name: '&e&lQUEST:&f Oak Log Miner'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine&3 128 Oak Log &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '167':
+    type: block-break
+    name: Miner
+    variable: Spruce_Log
+    required-progress: 128
+    points: 4
+    anti-abuse: true
+    item:
+      material: Spruce_Log:1
+      name: '&e&lQUEST:&f Spruce Log Miner'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine&3 128 Spruce Log &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '168':
+    type: block-break
+    name: Miner
+    variable: Birch_Log
+    required-progress: 128
+    points: 4
+    anti-abuse: true
+    item:
+      material: Birch_Log:2
+      name: '&e&lQUEST:&f Birch Log Miner'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine&3 128 Birch Log &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '169':
+    type: block-break
+    name: Miner
+    variable: Jungle_Log
+    required-progress: 128
+    points: 5
+    anti-abuse: true
+    item:
+      material: Jungle_Log:3
+      name: '&e&lQUEST:&f Jungle Log Miner'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine&3 128 Jungle Log &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '170':
+    type: block-break
+    name: Miner
+    variable: Acacia_Log
+    required-progress: 128
+    points: 4
+    anti-abuse: true
+    item:
+      material: Acacia_Log:0
+      name: '&e&lQUEST:&f Acacia Log Miner'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine&3 128 Acacia Log &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '171':
+    type: block-break
+    name: Miner
+    variable: Dark_Oak_Log
+    required-progress: 128
+    points: 4
+    anti-abuse: true
+    item:
+      material: Dark_Oak_Log:1
+      name: '&e&lQUEST:&f Dark Oak Log Miner'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Mine&3 128 Dark Oak Log &7Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  
+  
+  '201':
+    type: consume
+    name: Foody
+    variable: Golden_Apple
+    required-progress: 2
+    points: 4
+    item:
+      material: Golden_Apple:0
+      name: '&e&lQUEST:&f Golden Apple Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 2 Golden Apple &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '202':
+    type: consume
+    name: Foody
+    variable: Golden_Carrot
+    required-progress: 4
+    points: 5
+    item:
+      material: Golden_Carrot:0
+      name: '&e&lQUEST:&f Golden Carrot Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 4 Golden Carrot &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '203':
+    type: consume
+    name: Foody
+    variable: Cooked_Mutton
+    required-progress: 8
+    points: 4
+    item:
+      material: Cooked_Mutton:0
+      name: '&e&lQUEST:&f Cooked Mutton Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Cooked Mutton &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '204':
+    type: consume
+    name: Foody
+    variable: Cooked_Porkchop
+    required-progress: 8
+    points: 4
+    item:
+      material: Cooked_Porkchop:0
+      name: '&e&lQUEST:&f Cooked Porkchop Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Cooked Porkchop &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '205':
+    type: consume
+    name: Foody
+    variable: Cooked_Salmon
+    required-progress: 8
+    points: 4
+    item:
+      material: Cooked_Salmon:0
+      name: '&e&lQUEST:&f Cooked Salmon Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Cooked Salmon &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '206':
+    type: consume
+    name: Foody
+    variable: Cooked_Beef
+    required-progress: 8
+    points: 5
+    item:
+      material: Cooked_Beef:0
+      name: '&e&lQUEST:&f Cooked Beef Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Cooked Beef &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '207':
+    type: consume
+    name: Foody
+    variable: Baked_Potato
+    required-progress: 8
+    points: 4
+    item:
+      material: Baked_Potato:0
+      name: '&e&lQUEST:&f Baked Potato Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Baked Potato &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '208':
+    type: consume
+    name: Foody
+    variable: Beetroot
+    required-progress: 8
+    points: 4
+    item:
+      material: Beetroot:0
+      name: '&e&lQUEST:&f Beetroot Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Beetroot &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '209':
+    type: consume
+    name: Foody
+    variable: Beetroot_Soup
+    required-progress: 2
+    points: 5
+    item:
+      material: Beetroot_Soup:0
+      name: '&e&lQUEST:&f Beetroot Soup Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 2 Beetroot Soup &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '210':
+    type: consume
+    name: Foody
+    variable: Bread
+    required-progress: 8
+    points: 4
+    item:
+      material: Bread:0
+      name: '&e&lQUEST:&f Bread Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Bread &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '211':
+    type: consume
+    name: Foody
+    variable: Carrot
+    required-progress: 8
+    points: 4
+    item:
+      material: Carrot:0
+      name: '&e&lQUEST:&f Carrot Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Carrot &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '212':
+    type: consume
+    name: Foody
+    variable: Cooked_Chicken
+    required-progress: 8
+    points: 4
+    item:
+      material: Cooked_Chicken:0
+      name: '&e&lQUEST:&f Cooked Chicken Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Cooked Chicken &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '213':
+    type: consume
+    name: Foody
+    variable: Cooked_Cod
+    required-progress: 8
+    points: 4
+    item:
+      material: Cooked_Cod:0
+      name: '&e&lQUEST:&f Cooked Cod Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Cooked Cod &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '214':
+    type: consume
+    name: Foody
+    variable: Cooked_Rabbit
+    required-progress: 8
+    points: 4
+    item:
+      material: Cooked_Rabbit:0
+      name: '&e&lQUEST:&f Cooked Rabbit Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Cooked Rabbit &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '215':
+    type: consume
+    name: Foody
+    variable: Mushroom_Stew
+    required-progress: 2
+    points: 5
+    item:
+      material: Mushroom_Stew:0
+      name: '&e&lQUEST:&f Mushroom Stew Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 2 Mushroom Stew &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '216':
+    type: consume
+    name: Foody
+    variable: Rabbit_Stew
+    required-progress: 2
+    points: 5
+    item:
+      material: Rabbit_Stew:0
+      name: '&e&lQUEST:&f Rabbit Stew Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 2 Rabbit Stew &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '217':
+    type: consume
+    name: Foody
+    variable: Apple
+    required-progress: 8
+    points: 5
+    item:
+      material: Apple:0
+      name: '&e&lQUEST:&f Apple Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Apple &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '218':
+    type: consume
+    name: Foody
+    variable: Melon_Slice
+    required-progress: 8
+    points: 4
+    item:
+      material: Melon_Slice:0
+      name: '&e&lQUEST:&f Melon Slice Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Melon Slice &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '219':
+    type: consume
+    name: Foody
+    variable: Poisonous_Potato
+    required-progress: 2
+    points: 4
+    item:
+      material: Poisonous_Potato:0
+      name: '&e&lQUEST:&f Poisonous Potato Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 2 Poisonous Potato &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '220':
+    type: consume
+    name: Foody
+    variable: Potato
+    required-progress: 8
+    points: 5
+    item:
+      material: Potato:0
+      name: '&e&lQUEST:&f Potato Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Potato &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '221':
+    type: consume
+    name: Foody
+    variable: Pumpkin_Pie
+    required-progress: 2
+    points: 4
+    item:
+      material: Pumpkin_Pie:0
+      name: '&e&lQUEST:&f Pumpkin Pie Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 2 Pumpkin Pie &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '222':
+    type: consume
+    name: Foody
+    variable: Beef
+    required-progress: 8
+    points: 4
+    item:
+      material: Beef:0
+      name: '&e&lQUEST:&f Raw Beef Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Raw Beef &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '223':
+    type: consume
+    name: Foody
+    variable: Chicken
+    required-progress: 8
+    points: 4
+    item:
+      material: Chicken:0
+      name: '&e&lQUEST:&f Raw Chicken Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Raw Chicken &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '224':
+    type: consume
+    name: Foody
+    variable: Mutton
+    required-progress: 8
+    points: 4
+    item:
+      material: Mutton:0
+      name: '&e&lQUEST:&f Raw Mutton Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Raw Mutton &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '225':
+    type: consume
+    name: Foody
+    variable: Porkchop
+    required-progress: 8
+    points: 4
+    item:
+      material: Porkchop:0
+      name: '&e&lQUEST:&f Raw Porkchop Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Raw Porkchop &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '226':
+    type: consume
+    name: Foody
+    variable: Rabbit
+    required-progress: 8
+    points: 4
+    item:
+      material: Rabbit:0
+      name: '&e&lQUEST:&f Raw Rabbit Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Raw Rabbit &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '227':
+    type: consume
+    name: Foody
+    variable: Cookie
+    required-progress: 8
+    points: 4
+    item:
+      material: Cookie:0
+      name: '&e&lQUEST:&f Cookie Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Cookie &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '228':
+    type: consume
+    name: Foody
+    variable: Pufferfish
+    required-progress: 2
+    points: 5
+    item:
+      material: Pufferfish:0
+      name: '&e&lQUEST:&f Pufferfish Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 2 Pufferfish &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '229':
+    type: consume
+    name: Foody
+    variable: Cod
+    required-progress: 8
+    points: 4
+    item:
+      material: Cod:0
+      name: '&e&lQUEST:&f Raw Cod Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Raw Cod &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '230':
+    type: consume
+    name: Foody
+    variable: Salmon
+    required-progress: 8
+    points: 4
+    item:
+      material: Salmon:0
+      name: '&e&lQUEST:&f Raw Salmon Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Raw Salmon &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '231':
+    type: consume
+    name: Foody
+    variable: Rotten_Flesh
+    required-progress: 8
+    points: 5
+    item:
+      material: Rotten_Flesh:0
+      name: '&e&lQUEST:&f Rotten Flesh Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Rotten Flesh &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '232':
+    type: consume
+    name: Foody
+    variable: Spider_Eye
+    required-progress: 8
+    points: 4
+    item:
+      material: Spider_Eye:0
+      name: '&e&lQUEST:&f Spider Eye Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Spider Eye &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '233':
+    type: consume
+    name: Foody
+    variable: Sweet_Berries
+    required-progress: 8
+    points: 4
+    item:
+      material: Sweet_Berries:0
+      name: '&e&lQUEST:&f Sweet Berries Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 8 Sweet Berries &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '234':
+    type: consume
+    name: Foody
+    variable: tropical_fish
+    required-progress: 1
+    points: 4
+    item:
+      material: Tropical_Fish:0
+      name: '&e&lQUEST:&f Tropical Fish Consumer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Eat&3 1 Tropical Fish &7Food.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '301':
+    type: craft
+    name: Crafter
+    variable: Stone_Bricks
+    required-progress: 32
+    points: 4
+    item:
+      material: Stone_Bricks:0
+      name: '&e&lQUEST:&f Stone Brick Crafter'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Craft&3 32 Stone Bricks&7.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '302':
+    type: craft
+    name: Crafter
+    variable: Golden_Carrot
+    required-progress: 16
+    points: 5
+    item:
+      material: Golden_Carrot:0
+      name: '&e&lQUEST:&f Golden Carrot Crafter'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Craft&3 16 Golden Carrots&7.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '303':
+    type: craft
+    name: Crafter
+    variable: Golden_Apple
+    required-progress: 8
+    points: 4
+    item:
+      material: Golden_Apple:0
+      name: '&e&lQUEST:&f Golden Apple Crafter'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Craft&3 8 Golden Apples&7.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '304':
+    type: craft
+    name: Crafter
+    variable: Cookie
+    required-progress: 16
+    points: 4
+    item:
+      material: Cookie:0
+      name: '&e&lQUEST:&f Cookie Crafter'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Craft&3 16 Cookies&7.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '305':
+    type: craft
+    name: Crafter
+    variable: Cake
+    required-progress: 2
+    points: 4
+    item:
+      material: Cake:0
+      name: '&e&lQUEST:&f Cake Crafter'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Craft&3 2 Cakes&7.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '306':
+    type: craft
+    name: Crafter
+    variable: Mushroom_Stew
+    required-progress: 4
+    points: 4
+    item:
+      material: Mushroom_Stew:0
+      name: '&e&lQUEST:&f Mushroom Stew Crafter'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Craft&3 4 Mushroom Stews&7.'
+      - '&8 » &7You have to craft these one at a time for it to count.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '307':
+    type: craft
+    name: Crafter
+    variable: Rabbit_Stew
+    required-progress: 4
+    points: 4
+    item:
+      material: Rabbit_Stew:0
+      name: '&e&lQUEST:&f Rabbit Stew Crafter'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Craft&3 4 Rabbit Stews&7.'
+      - '&8 » &7You have to craft these one at a time for it to count.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '308':
+    type: craft
+    name: Crafter
+    variable: Book
+    required-progress: 32
+    points: 4
+    item:
+      material: Book:0
+      name: '&e&lQUEST:&f Book Crafter'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Craft&3 32 Books&7.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '309':
+    type: craft
+    name: Crafter
+    variable: Tnt
+    required-progress: 4
+    points: 5
+    item:
+      material: Tnt:0
+      name: '&e&lQUEST:&f Tnt Crafter'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Craft&3 4 Tnt &7blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '310':
+    type: craft
+    name: Crafter
+    variable: Shears
+    required-progress: 4
+    points: 4
+    item:
+      material: Shears:0
+      name: '&e&lQUEST:&f Shears Crafter'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Craft&3 4 Shears&7.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '311':
+    type: craft
+    name: Crafter
+    variable: Compass
+    required-progress: 1
+    points: 4
+    item:
+      material: Compass:0
+      name: '&e&lQUEST:&f Compass Crafter'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Craft&3 1 Compass&7.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '312':
+    type: craft
+    name: Crafter
+    variable: Clock
+    required-progress: 1
+    points: 4
+    item:
+      material: Clock:0
+      name: '&e&lQUEST:&f Clock Crafter'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Craft&3 1 Clock&7.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '313':
+    type: craft
+    name: Crafter
+    variable: Rail
+    required-progress: 16
+    points: 5
+    item:
+      material: Rail:0
+      name: '&e&lQUEST:&f Rail Crafter'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Craft&3 16 Rails&7.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '314':
+    type: craft
+    name: Crafter
+    variable: Activator_Rail
+    required-progress: 4
+    points: 4
+    item:
+      material: Activator_Rail:0
+      name: '&e&lQUEST:&f Activator Rail Crafter'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Craft&3 4 Activator Rails&7.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '315':
+    type: craft
+    name: Crafter
+    variable: Detector_Rail
+    required-progress: 4
+    points: 4
+    item:
+      material: Detector_Rail:0
+      name: '&e&lQUEST:&f Detector Rail Crafter'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Craft&3 4 Detector Rails&7.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '316':
+    type: craft
+    name: Crafter
+    variable: Powered_Rail
+    required-progress: 2
+    points: 4
+    item:
+      material: powered_rail:0
+      name: '&e&lQUEST:&f Powered Rail Crafter'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Craft&3 2 Powered Rails&7.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '317':
+    type: craft
+    name: Crafter
+    variable: Lead
+    required-progress: 4
+    points: 4
+    item:
+      material: Lead:0
+      name: '&e&lQUEST:&f Lead Crafter'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Craft&3 4 Leads&7.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '318':
+    type: craft
+    name: Crafter
+    variable: Hopper
+    required-progress: 2
+    points: 4
+    item:
+      material: Hopper:0
+      name: '&e&lQUEST:&f Hopper Crafter'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Craft&3 2 Hoppers&7.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '351':
+    type: craft
+    name: Crafter
+    variable: Flower_Pot
+    required-progress: 4
+    points: 4
+    item:
+      material: Flower_Pot:0
+      name: '&e&lQUEST:&f Flower Pot Crafter'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Craft&3 4 Flower Pots&7.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '352':
+    type: smelt
+    variable: Cooked_Porkchop
+    name: Smelting
+    required-progress: 16
+    points: 4
+    item:
+      material: Porkchop:0
+      name: '&e&lQUEST:&f Porkchop Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 16 Porkchop.'
+      - '&8 » &eThis only counts with a furnace.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '353':
+    type: smelt
+    variable: Cooked_Beef
+    name: Smelting
+    required-progress: 16
+    points: 4
+    item:
+      material: Beef:0
+      name: '&e&lQUEST:&f Beef Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 16 Beef.'
+      - '&8 » &eThis only counts with a furnace.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '354':
+    type: smelt
+    variable: Cooked_Chicken
+    name: Smelting
+    required-progress: 16
+    points: 4
+    item:
+      material: Chicken:0
+      name: '&e&lQUEST:&f Chicken Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 16 Chicken.'
+      - '&8 » &eThis only counts with a furnace.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '355':
+    type: smelt
+    variable: Cooked_Cod
+    name: Smelting
+    required-progress: 16
+    points: 4
+    item:
+      material: Cod:0
+      name: '&e&lQUEST:&f Cod Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 16 Cod.'
+      - '&8 » &eThis only counts with a furnace.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '356':
+    type: smelt
+    variable: Baked_Potato
+    name: Smelting
+    required-progress: 32
+    points: 4
+    item:
+      material: Potato:0
+      name: '&e&lQUEST:&f Potato Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 32 Potato.'
+      - '&8 » &eThis only counts with a furnace.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '357':
+    type: smelt
+    variable: Cooked_Mutton
+    name: Smelting
+    required-progress: 16
+    points: 4
+    item:
+      material: Mutton:0
+      name: '&e&lQUEST:&f Mutton Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 16 Mutton.'
+      - '&8 » &eThis only counts with a furnace.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '358':
+    type: smelt
+    variable: Cooked_Rabbit
+    name: Smelting
+    required-progress: 16
+    points: 4
+    item:
+      material: Rabbit:0
+      name: '&e&lQUEST:&f Rabbit Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 16 Rabbit.'
+      - '&8 » &eThis only counts with a furnace.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '359':
+    type: smelt
+    variable: Dried_Kelp
+    name: Smelting
+    required-progress: 16
+    points: 5
+    item:
+      material: Kelp:0
+      name: '&e&lQUEST:&f Kelp Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 16 Kelp.'
+      - '&8 » &eThis only counts with a furnace.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '360':
+    type: smelt
+    variable: Iron_Ingot
+    name: Smelting
+    required-progress: 16
+    points: 4
+    item:
+      material: Iron_Ore:0
+      name: '&e&lQUEST:&f Iron Ore Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 16 Iron Ore Blocks.'
+      - '&8 » &eThis only counts with a furnace.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '361':
+    type: smelt
+    variable: Glass
+    name: Smelting
+    required-progress: 64
+    points: 4
+    item:
+      material: Sand:0
+      name: '&e&lQUEST:&f Sand Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 64 Sand Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '362':
+    type: smelt
+    variable: Stone
+    name: Smelting
+    required-progress: 64
+    points: 5
+    item:
+      material: Cobblestone:0
+      name: '&e&lQUEST:&f Cobblestone Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 64 Cobblestone Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '363':
+    type: smelt
+    variable: Diamond
+    name: Smelting
+    required-progress: 2
+    points: 4
+    item:
+      material: Diamond_Ore:0
+      name: '&e&lQUEST:&f Diamond Ore Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 2 Diamond Ore Blocks.'
+      - '&8 » &eThis only counts with a furnace.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '364':
+    type: smelt
+    variable: Redstone
+    name: Smelting
+    required-progress: 8
+    points: 4
+    item:
+      material: Redstone_Ore:0
+      name: '&e&lQUEST:&f Redstone Ore Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 8 Redstone Ore Blocks.'
+      - '&8 » &eThis only counts with a furnace.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '365':
+    type: smelt
+    variable: Coal
+    name: Smelting
+    required-progress: 8
+    points: 4
+    item:
+      material: Coal_Ore:0
+      name: '&e&lQUEST:&f Coal Ore Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 8 Coal Ore Blocks.'
+      - '&8 » &eThis only counts with a furnace.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '366':
+    type: smelt
+    variable: Emerald
+    name: Smelting
+    required-progress: 1
+    points: 5
+    item:
+      material: Emerald_Ore:0
+      name: '&e&lQUEST:&f Emerald Ore Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 1 Emerald Ore Block.'
+      - '&8 » &eThis only counts with a furnace.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '367':
+    type: smelt
+    variable: Gold_Ingot
+    name: Smelting
+    required-progress: 16
+    points: 4
+    item:
+      material: Nether_Gold_Ore:0
+      name: '&e&lQUEST:&f Nether Gold Ore Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 16 Nether Gold Ore Blocks.'
+      - '&8 » &eThis only counts with a furnace.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '368':
+    type: smelt
+    variable: Iron_Nugget
+    name: Smelting
+    required-progress: 4
+    points: 4
+    item:
+      material: Iron_Boots:0
+      name: '&e&lQUEST:&f Iron Boots Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 4 Iron Boots.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '369':
+    type: smelt
+    variable: Gold_Nugget
+    name: Smelting
+    required-progress: 4
+    points: 4
+    item:
+      material: Golden_Helmet:0
+      name: '&e&lQUEST:&f Gold Helmet Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 4 Gold Helmets.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '142':
+    type: smelt
+    variable: Green_Dye
+    name: Smelting
+    required-progress: 32
+    points: 4
+    item:
+      material: Cactus:0
+      name: '&e&lQUEST:&f Cactus Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 32 Cactus Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '401':
+    type: smelt
+    variable: Cooked_Salmon
+    name: Smelting
+    required-progress: 32
+    points: 4
+    item:
+      material: Salmon:0
+      name: '&e&lQUEST:&f Salmon Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 32 Salmon.'
+      - '&8 » &eThis only counts with a furnace.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '402':
+    type: smelt
+    variable: Lapis_Lazuli
+    name: Smelting
+    required-progress: 4
+    points: 4
+    item:
+      material: Lapis_Ore:0
+      name: '&e&lQUEST:&f Lapis Ore Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 4 Lapis Ore Blocks.'
+      - '&8 » &eThis only counts with a furnace.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '403':
+    type: smelt
+    variable: Charcoal
+    name: Smelting
+    required-progress: 32
+    points: 4
+    item:
+      material: Oak_Log:0
+      name: '&e&lQUEST:&f Oak Log Smelting'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Smelt&3 32 Oak Log Blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '404':
+    name: Social
+    type: chat
+    variable: none
+    required-progress: 32
+    points: 4
+    item:
+      material: paper:0
+      name: '&e&lQUEST:&f Social'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Talk in chat &e32 times.'
+      - '&8 » &6&lThis does not mean spamming is allowed.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '405':
+    name: Fishing
+    type: fish
+    variable: Cod
+    required-progress: 16
+    points: 4
+    item:
+      material: Cod:0
+      name: '&e&lQUEST:&f Fisherman'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Catch &e16 Cod fish.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '406':
+    name: Fishing
+    type: fish
+    variable: Salmon
+    required-progress: 4
+    points: 4
+    item:
+      material: Salmon:0
+      name: '&e&lQUEST:&f Fisherman'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Catch &e4 Salmon fish.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '407':
+    name: Fishing
+    type: fish
+    variable: Pufferfish
+    required-progress: 1
+    points: 4
+    item:
+      material: Pufferfish:0
+      name: '&e&lQUEST:&f Fisherman'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Catch &e1 Pufferfish fish.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '411':
+    name: Milk Collector
+    type: milk
+    variable: none
+    required-progress: 16
+    points: 5
+    item:
+      material: Milk_Bucket:0
+      name: '&e&lQUEST:&f Milk Collector'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7milk a Cow &e16 times.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '412':
+    name: Shearing
+    type: shear
+    variable: none
+    required-progress: 16
+    points: 4
+    item:
+      material: Shears:0
+      name: '&e&lQUEST:&f Shearing'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7shear Sheeps &e16 times.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '413':
+    name: Swimmer
+    type: swim
+    variable: none
+    required-progress: 1024
+    points: 4
+    item:
+      material: Diamond_Boots:0
+      name: '&e&lQUEST:&f Swimmer'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Swim &e1,024 blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '414':
+    name: Rider
+    type: ride-mob
+    variable: Pig
+    required-progress: 256
+    points: 4
+    item:
+      material: Saddle:0
+      name: '&e&lQUEST:&f Pig Rider'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7ride Pig for &e256 blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '415':
+    name: Rider
+    type: ride-mob
+    variable: Horse
+    required-progress: 512
+    points: 4
+    item:
+      material: Saddle:0
+      name: '&e&lQUEST:&f Horse Rider'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Ride Horse for &e512 blocks.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f5x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '416':
+    name: Regen
+    type: regenerate
+    variable: none
+    required-progress: 50
+    points: 4
+    item:
+      material: Golden_Apple:0
+      name: '&e&lQUEST:&f Regen'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Regenrate health by &e50 HP.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '417':
+    type: block-break
+    variable: Coal_ore
+    name: Riddler
+    required-progress: 4
+    points: 4
+    item:
+      material: ECHO_SHARD:0
+      name: '&e&lQUEST:&f Riddler'
+      lore:
+      - '&8 » &7To solve this riddle, you must mine deep'
+      - '&8 » &7and bring to the surface, an item that is black.'
+      - '&8 » &7as night and used to light up the darkest of caves.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+  '418':
+    type: chat
+    variable: Hello
+    name: Social
+    required-progress: 1
+    points: 4
+    item:
+      material: paper:0
+      name: '&e&lQUEST:&f Social'
+      lore:
+      - '&8 » &7To complete this quest, you must'
+      - '&8 » &7Say &3''hello'' &7in the chat.'
+      - ''
+      - '&e&lINFORMATION'
+      - '&8 » &7EXP: &f4x'
+      - '&8 » &7%total_progress%&7/&e%required_progress%'
+      - ''
+      - '%progress_bar% &7(&a%percentage_progress%&7)'
+actions-version: 2

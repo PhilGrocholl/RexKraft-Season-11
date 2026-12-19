@@ -1,0 +1,166 @@
+concrete:
+    name: '&a&nStained Glass&r &8(&f%page%&7/&f1&8)'
+    fillItem:
+        material: BLACK_STAINED_GLASS_PANE
+        name: ' '
+    items:
+        '1':
+            type: item
+            item: {material: WHITE_CONCRETE, quantity: 1}
+            sellPrice: 10
+            slot: 1
+        '2':
+            type: item
+            item: {material: ORANGE_CONCRETE, quantity: 1}
+            sellPrice: 10
+            slot: 2
+        '3':
+            type: item
+            item: {material: MAGENTA_CONCRETE, quantity: 1}
+            sellPrice: 10
+            slot: 3
+        '4':
+            type: item
+            item: {material: LIGHT_BLUE_CONCRETE, quantity: 1}
+            sellPrice: 10
+            slot: 4
+        '5':
+            type: item
+            item: {material: YELLOW_CONCRETE, quantity: 1}
+            sellPrice: 10
+            slot: 5
+        '6':
+            type: item
+            item: {material: LIME_CONCRETE, quantity: 1}
+            sellPrice: 10
+            slot: 6
+        '7':
+            type: item
+            item: {material: PINK_CONCRETE, quantity: 1}
+            sellPrice: 10
+            slot: 7
+        '8':
+            type: item
+            item: {material: GRAY_CONCRETE, quantity: 1}
+            sellPrice: 10
+            slot: 10
+        '9':
+            type: item
+            item: {material: LIGHT_GRAY_CONCRETE, quantity: 1}
+            sellPrice: 10
+            slot: 11
+        '10':
+            type: item
+            item: {material: CYAN_CONCRETE, quantity: 1}
+            sellPrice: 10
+            slot: 12
+        '11':
+            type: item
+            item: {material: PURPLE_CONCRETE, quantity: 1}
+            sellPrice: 10
+            slot: 13
+        '12':
+            type: item
+            item: {material: BLUE_CONCRETE, quantity: 1}
+            sellPrice: 10
+            slot: 14
+        '13':
+            type: item
+            item: {material: BROWN_CONCRETE, quantity: 1}
+            sellPrice: 10
+            slot: 15
+        '14':
+            type: item
+            item: {material: GREEN_CONCRETE, quantity: 1}
+            sellPrice: 10
+            slot: 16
+        '15':
+            type: item
+            item: {material: RED_CONCRETE, quantity: 1}
+            sellPrice: 10
+            slot: 20
+        '16':
+            type: item
+            item: {material: BLACK_CONCRETE, quantity: 1}
+            sellPrice: 10
+            slot: 24
+        '17':
+            type: item
+            item: {material: WHITE_CONCRETE_POWDER, quantity: 1}
+            sellPrice: 10
+            slot: 28
+        '18':
+            type: item
+            item: {material: ORANGE_CONCRETE_POWDER, quantity: 1}
+            sellPrice: 10
+            slot: 29
+        '19':
+            type: item
+            item: {material: MAGENTA_CONCRETE_POWDER, quantity: 1}
+            sellPrice: 10
+            slot: 30
+        '20':
+            type: item
+            item: {material: LIGHT_BLUE_CONCRETE_POWDER, quantity: 1}
+            sellPrice: 10
+            slot: 31
+        '21':
+            type: item
+            item: {material: YELLOW_CONCRETE_POWDER, quantity: 1}
+            sellPrice: 10
+            slot: 32
+        '22':
+            type: item
+            item: {material: LIME_CONCRETE_POWDER, quantity: 1}
+            sellPrice: 10
+            slot: 33
+        '23':
+            type: item
+            item: {material: PINK_CONCRETE_POWDER, quantity: 1}
+            sellPrice: 10
+            slot: 34
+        '24':
+            type: item
+            item: {material: GRAY_CONCRETE_POWDER, quantity: 1}
+            sellPrice: 10
+            slot: 37
+        '25':
+            type: item
+            item: {material: LIGHT_GRAY_CONCRETE_POWDER, quantity: 1}
+            sellPrice: 10
+            slot: 38
+        '26':
+            type: item
+            item: {material: CYAN_CONCRETE_POWDER, quantity: 1}
+            sellPrice: 10
+            slot: 39
+        '27':
+            type: item
+            item: {material: PURPLE_CONCRETE_POWDER, quantity: 1}
+            sellPrice: 10
+            slot: 40
+        '28':
+            type: item
+            item: {material: BLUE_CONCRETE_POWDER, quantity: 1}
+            sellPrice: 10
+            slot: 41
+        '29':
+            type: item
+            item: {material: BROWN_CONCRETE_POWDER, quantity: 1}
+            sellPrice: 10
+            slot: 42
+        '30':
+            type: item
+            item: {material: GREEN_CONCRETE_POWDER, quantity: 1}
+            sellPrice: 10
+            slot: 43
+        '31':
+            type: item
+            item: {material: RED_CONCRETE_POWDER, quantity: 1}
+            sellPrice: 10
+            slot: 47
+        '32':
+            type: item
+            item: {material: BLACK_CONCRETE_POWDER, quantity: 1}
+            sellPrice: 10
+            slot: 51

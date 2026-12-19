@@ -1,0 +1,339 @@
+menu_title: '       &8&m-(*)-&8 Spawn Eggs &m-(*)-'
+open_command:
+- ts
+- tshop
+- tokenshop
+size: 54
+update_interval: 1
+items:
+  'glass_tabs':
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    display_name: '&r '
+  'inactive_tabs':
+    material: GRAY_STAINED_GLASS_PANE
+    slots:
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    display_name: '&r '
+  'active_tab':
+    material: LIME_STAINED_GLASS_PANE
+    slot: 12
+    display_name: '&r '
+  'bitcrates':
+    material: TRIPWIRE_HOOK
+    slot: 1
+    display_name: '&fCrates Keys'
+    left_click_commands:
+    - '[openguimenu] tokenscrates'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'spawners':
+    material: SPAWNER
+    slot: 2
+    display_name: '&fSpawners'
+    left_click_commands:
+    - '[openguimenu] tokensspawners'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'spawneggs':
+    material: WARDEN_SPAWN_EGG
+    slot: 3
+    display_name: '&fSpawn Eggs'
+    left_click_commands:
+    - '[openguimenu] tokensspawneggs'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'shards':
+    material: PRISMARINE_SHARD
+    slot: 5
+    display_name: '&fEnchantment Shards'
+    left_click_commands:
+    - '[openguimenu] tokensshards'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'enchanter':
+    material: ENCHANTED_BOOK
+    slot: 6
+    display_name: '&fEnchanter'
+    left_click_commands:
+    - '[openguimenu] tokensenchanter'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'others':
+    material: BARRIER
+    slot: 7
+    display_name: '&fOthers'
+    left_click_commands:
+    - '[openguimenu] tokensothers'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+
+  'frog_spawn_egg':
+    material: FROG_SPAWN_EGG
+    amount: 1
+    slot: 19
+    display_name: '&2Frog Spawn Egg'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2500 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2500'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2500 Tokens &fto buy &2Frog Spawn Egg&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2500'
+    - '[console] cmi give %cmi_user_name% frog_spawn_egg 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &2Frog Spawn Egg &ffor &a2500 Tokens&f.'
+  'warden_spawn_egg':
+    material: WARDEN_SPAWN_EGG
+    amount: 1
+    slot: 20
+    display_name: '&cWarden Spawn Egg'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f8000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '8000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c8000 Tokens &fto buy &cWarden Spawn Egg&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 8000'
+    - '[console] cmi give %cmi_user_name% warden_spawn_egg 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aWarden Spawn Egg &ffor &a8000 Tokens&f.'
+
+  'elder_guardian_spawn_egg':
+    material: ELDER_GUARDIAN_SPAWN_EGG
+    amount: 1
+    slot: 21
+    display_name: '&cElder Guardian Spawn Egg'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f5000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '5000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c5000 Tokens &fto buy &cElder Guardian Spawn Egg&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 5000'
+    - '[console] cmi give %cmi_user_name% elder_guardian_spawn_egg 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aElder Guardian Spawn Egg &ffor &a5000 Tokens&f.'
+
+  'ghast_spawn_egg':
+    material: GHAST_SPAWN_EGG
+    amount: 1
+    slot: 22
+    display_name: '&cGhast Spawn Egg'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f4500 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '4500'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c4500 Tokens &fto buy &cGhast Spawn Egg&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 4500'
+    - '[console] cmi give %cmi_user_name% ghast_spawn_egg 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aGhast Spawn Egg &ffor &a4500 Tokens&f.'
+
+  'wandering_trader_spawn_egg':
+    material: WANDERING_TRADER_SPAWN_EGG
+    amount: 1
+    slot: 23
+    display_name: '&aWandering Trader Spawn Egg'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f3500 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '3500'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c3500 Tokens &fto buy &aWandering Trader Spawn Egg&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 3500'
+    - '[console] cmi give %cmi_user_name% wandering_trader_spawn_egg 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aWandering Trader Spawn Egg &ffor &a3500 Tokens&f.'
+
+  'trader_llama_spawn_egg':
+    material: TRADER_LLAMA_SPAWN_EGG
+    amount: 1
+    slot: 24
+    display_name: '&aTrader Llama Spawn Egg'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f3000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '3000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c3000 Tokens &fto buy &aTrader Llama Spawn Egg&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 3000'
+    - '[console] cmi give %cmi_user_name% trader_llama_spawn_egg 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aTrader Llama Spawn Egg &ffor &a3000 Tokens&f.'
+
+  # Bottom row: Slots 30-33 (4 more spawn eggs - centered)
+  'skeleton_horse_spawn_egg':
+    material: SKELETON_HORSE_SPAWN_EGG
+    amount: 1
+    slot: 25
+    display_name: '&6Skeleton Horse Spawn Egg'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f4000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '4000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c4000 Tokens &fto buy &6Skeleton Horse Spawn Egg&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 4000'
+    - '[console] cmi give %cmi_user_name% skeleton_horse_spawn_egg 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &6Skeleton Horse Spawn Egg &ffor &a4000 Tokens&f.'
+  'allay_spawn_egg':
+    material: ALLAY_SPAWN_EGG
+    amount: 1
+    slot: 29
+    display_name: '&6Allay Spawn Egg'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &6Allay Spawn Egg&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] cmi give %cmi_user_name% allay_spawn_egg 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &6Allay Spawn Egg &ffor &a2000 Tokens&f.'
+
+  'mule_spawn_egg':
+    material: MULE_SPAWN_EGG
+    amount: 1
+    slot: 30
+    display_name: '&6Mule Spawn Egg'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f3500 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '3500'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c3500 Tokens &fto buy &6Mule Spawn Egg&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 3500'
+    - '[console] cmi give %cmi_user_name% mule_spawn_egg 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &6Mule Spawn Egg &ffor &a3500 Tokens&f.'
+
+  'ocelot_spawn_egg':
+    material: OCELOT_SPAWN_EGG
+    amount: 1
+    slot: 32
+    display_name: '&eOcelot Spawn Egg'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &eOcelot Spawn Egg&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] cmi give %cmi_user_name% ocelot_spawn_egg 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &eOcelot Spawn Egg &ffor &a2000 Tokens&f.'

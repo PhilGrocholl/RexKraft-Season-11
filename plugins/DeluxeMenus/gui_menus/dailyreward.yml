@@ -1,0 +1,194 @@
+menu_title: '    &8&m-(*)-&8 Daily Reward &m-(*)-'
+update_interval: 1
+open_command:
+- daily
+- dr
+debug: false
+register_command: true
+size: 27
+items:
+  'glass':
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 12
+    - 14
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    display_name: '&r '
+  'daily':
+    material: FURNACE_MINECART
+    slot: 11
+    priority: 1
+    display_name: '&a&lDAILY REWARD    '
+    lore:
+    - " "
+    - "&7Reward Contains:"
+    - "&f&l➥  &e1x Common Mystery Box"
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: daily.reward   
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp daily.reward true 1d'
+    - '[console] voucher give randomcommon 1 %player_name%'
+    - '[refresh]'
+  'dailyclaimed':
+    material: MINECART
+    slot: 11
+    priority: 2
+    update: true
+    display_name: '&c&lDAILY REWARD    '
+    lore:
+    - " "
+    - "&7Reward Contains:"
+    - "&f&l➥  &e1x Common Mystery Box"
+    - " "
+    - "&cCooldown: %luckperms_expiry_time_daily.reward%"
+    left_click_commands:
+    - '[none]'
+  'linkeddaily':
+    material: CHEST_MINECART
+    slot: 13
+    priority: 1
+    display_name: '&a&lDISCORD LINKED REWARD    '
+    lore:
+    - " "
+    - "&7Reward Contains:"
+    - "&f&l➥ &e1x Common Mystery Box"
+    - "&f&l➥ &e1x Bits [/Bitshop]"
+    view_requirement:
+      requirements:
+        perms1:
+          type: "!has permission"
+          permission: daily.reward.discordlinked
+        perms2:
+          type: "has permission"
+          permission: discordlinked.daily.reward            
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp daily.reward.discordlinked true 1d'
+    - '[console] voucher give randomcommon 1 %player_name%'
+    - '[console] bits give %player_name% 1'
+    - '[refresh]'
+  'linkeddailyclaimed':
+    material: MINECART
+    slot: 13
+    priority: 3
+    update: true
+    display_name: '&c&lDISCORD LINKED REWARD    '
+    lore:
+    - " "
+    - "&7Reward Contains:"
+    - "&f&l➥ &e1x Common Mystery Box"
+    - "&f&l➥ &e1x Bits [/Bitshop]"
+    - " "
+    - "&cCooldown: %luckperms_expiry_time_daily.reward.discordlinked%"
+    left_click_commands:
+    - '[none]'
+  'linkeddailynoaccess':
+    material: TNT_MINECART
+    slot: 13
+    priority: 2
+    display_name: '&a&lDISCORD LINKED REWARD    '
+    lore:
+    - " "
+    - "&7Reward Contains:"
+    - "&f&l➥ &e1x Common Mystery Box"
+    - "&f&l➥ &e1x Bits [/Bitshop]"
+    - ''
+    - '&7(&cYou don''t have access for this reward&7)'
+    view_requirement:
+      requirements:
+        perms1:
+          type: "!has permission"
+          permission: daily.reward.discordlinked
+        perms2:
+          type: "!has permission"
+          permission: discordlinked.daily.reward            
+    left_click_commands:
+    - '[none]'  
+  'nitrodaily':
+    material: TNT_MINECART
+    slot: 15
+    priority: 1
+    display_name: '&a&lNITRO REWARD    '
+    lore:
+    - " "
+    - "&7Reward Contains:"
+    - "&f&l➥ &e1x Rare Mystery Box"
+    - "&f&l➥ &e1x Lucky Box"
+    - "&f&l➥ &e1x Bits [/Bitshop]"
+    view_requirement:
+      requirements:
+        perms1:
+          type: "!has permission"
+          permission: nitro.daily.reward
+        perms2:
+          type: "has permission"
+          permission: nitroboosted.daily.reward
+    left_click_commands:
+    - '[console] lp user %player_name% permission settemp nitro.daily.reward true 1d'
+    - '[console] voucher give randomrare 1 %player_name%'
+    - '[console] voucher give luckyblock 1 %player_name%'
+    - '[console] bits give %player_name% 1'
+    - '[refresh]'
+  'nitrodailynoaccess':
+    material: TNT_MINECART
+    slot: 15
+    priority: 2
+    update: true
+    display_name: '&c&lNITRO REWARD    '
+    lore:
+    - " "
+    - "&7Reward Contains:"
+    - "&f&l➥ &e1x Rare Mystery Box"
+    - "&f&l➥ &e1x Lucky Box"
+    - "&f&l➥ &e1x Bits [/Bitshop]"
+    - ''
+    - '&7(&cYou don''t have access for this reward&7)'    
+    view_requirement:
+      requirements:
+        perms1:
+          type: "!has permission"
+          permission: nitro.daily.reward
+        perms2:
+          type: "!has permission"
+          permission: nitroboosted.daily.reward    
+    left_click_commands:
+    - '[none]'     
+  'nitrodailyclaimed':
+    material: MINECART
+    slot: 15
+    priority: 3
+    update: true
+    display_name: '&c&lNITRO REWARD    '
+    lore:
+    - " "
+    - "&7Reward Contains:"
+    - "&f&l➥ &e1x Rare Mystery Box"
+    - "&f&l➥ &e1x Lucky Box"
+    - "&f&l➥ &e1x Bits [/Bitshop]"
+    - " "
+    - "&cCooldown: %luckperms_expiry_time_nitro.daily.reward%"
+    left_click_commands:
+    - '[none]'     

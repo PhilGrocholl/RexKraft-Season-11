@@ -1,0 +1,72 @@
+name: marauder
+permissions:
+- cmi.colors.books.*
+- cmi.colors.nickname.*
+- cmi.colors.privatemessage.*
+- cmi.colors.publicmessage.*
+- cmi.colors.signs.*
+- auction.listings.amount.marauder
+- auction.listings.amount.seven
+- cmi.colors.nickname.red
+- cmi.colors.publicmessage.aqua
+- cmi.colors.publicmessage.blue
+- cmi.colors.publicmessage.bold
+- cmi.colors.publicmessage.darkaqua
+- cmi.colors.publicmessage.darkblue
+- cmi.colors.publicmessage.darkgold
+- cmi.colors.publicmessage.darkgray
+- cmi.colors.publicmessage.darkgreen
+- cmi.colors.publicmessage.darkpurple
+- cmi.colors.publicmessage.darkred
+- cmi.colors.publicmessage.gray
+- cmi.colors.publicmessage.green
+- cmi.colors.publicmessage.lightpurple
+- cmi.colors.publicmessage.red
+- cmi.colors.publicmessage.reset
+- cmi.colors.publicmessage.white
+- cmi.colors.publicmessage.yellow
+- cmi.command.afk
+- cmi.command.condense
+- cmi.command.ender
+- cmi.command.head
+- cmi.command.head.othersource
+- cmi.command.sethome.7
+- cmi.command.uncondense
+- cmi.customalias.cmihead
+- cmi.customalias.head
+- cmi.dropspawner
+- cmi.dropspawner.blaze
+- cmi.dropspawner.cave_spider
+- cmi.dropspawner.magma_cube
+- cmi.dropspawner.silverfish
+- cmi.dropspawner.skeleton
+- cmi.dropspawner.spider
+- cmi.dropspawner.zombie
+- cmi.kit.Marauder
+- cmi.kit.buccaneer:
+    value: false
+- cmi.kit.marauder
+- crazyauctions.bid.7
+- discordsrv.sync.589671625465790475
+- displayname.Marauder
+- rkupgrades.skip.pro_commands.2
+- rkupgrades.skip.pro_commands.3
+- rkupgrades.skip.useful_commands.3
+- rkupgrades.skip.useful_commands.5
+- rkupgrades.skip.virtual_gui_commands.3
+- upgrades.auctionhouse.extra.second.claimed
+- upgrades.cosmetics.commands.fifth.claimed
+- upgrades.cosmetics.commands.second.claimed
+- upgrades.cosmetics.commands.third.claimed
+- upgrades.gui.commands.third.claimed
+- upgrades.pro.commands.second.claimed
+- upgrades.pro.commands.third.claimed
+- upgrades.useful.commands.third.claimed
+- weight.320
+- zauctionhouse.max.7
+- zauctionhouse.max.9
+parents:
+- buccaneer
+prefixes:
+- ? '&r&x&f&b&2&4&7&2M&x&f&c&3&8&9&5a&x&f&c&4&b&b&9r&x&f&d&5&f&d&ca&x&f&7&7&2&e&8u&x&e&b&8&4&d&cd&x&d&e&9&5&c&fe&x&d&2&a&7&c&3r&r'
+  : priority: 320

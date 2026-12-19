@@ -1,0 +1,139 @@
+Woodcutter:
+  fullname: Woodcutter
+  shortname: W
+  FullDescription:
+  - "Earns money felling and planting trees"
+  ChatColour: GREEN
+  chat-display: full
+  max-level: 100
+  leveling-progression-equation: 250*(joblevel*(2+(joblevel/2)))
+  income-progression-equation: baseincome*(1+((1.01^joblevel)-1))
+  points-progression-equation: basepoints+(basepoints*(joblevel-1)*0.01)
+  experience-progression-equation: baseexperience
+  rejoinCooldown: 3600
+  Gui:
+    Item: netherite_axe
+  Break:
+    oak_log:
+      income: 4.0
+      experience: 0.50
+    spruce_log:
+      income: 4.0
+      experience: 0.50
+    birch_log:
+      income: 4.0
+      experience: 0.50
+    jungle_log:
+      income: 4.0
+      experience: 0.50
+    acacia_log:
+      income: 4.0
+      experience: 0.50
+    cherry_log:
+      income: 4.0
+      experience: 0.50
+    cherry_wood:
+      income: 4.0
+      experience: 0.50
+    pale_oak_wood:
+      income: 4.0
+      experience: 0.50
+    pale_oak_log:
+      income: 4.0
+      experience: 0.50
+    dark_oak_log:
+      income: 4.0
+      experience: 0.50
+    mangrove_log:
+      income: 4.0
+      experience: 0.50
+    stripped_pale_oak_log:
+      income: 4.0
+      experience: 0.50
+    stripped_oak_log:
+      income: 4.0
+      experience: 0.50
+    stripped_spruce_log:
+      income: 4.0
+      experience: 0.50
+    stripped_birch_log:
+      income: 4.0
+      experience: 0.50
+    stripped_jungle_log:
+      income: 4.0
+      experience: 0.50
+    stripped_acacia_log:
+      income: 4.0
+      experience: 0.50
+    stripped_dark_oak_log:
+      income: 4.0
+      experience: 0.50
+    stripped_cherry_log:
+      income: 4.0
+      experience: 0.50
+    stripped_warped_hyphae:
+      income: 3.5
+      experience: 0.30
+    stripped_mangrove_log:
+      income: 4.0
+      experience: 0.50
+    warped_hyphae:
+      income: 3.5
+      experience: 0.40
+    stripped_crimson_hyphae:
+      income: 3.5
+      experience: 0.40
+    crimson_hyphae:
+      income: 3.5
+      experience: 0.40
+    stripped_crimson_stem:
+      income: 3.5
+      experience: 0.40
+    crimson_stem:
+      income: 3.5
+      experience: 0.40
+    stripped_warped_stem:
+      income: 3.5
+      experience: 0.40
+    warped_stem:
+      income: 3.5
+      experience: 0.40
+    oak_leaves:
+      income: 2.5
+      experience: 0.25
+    spruce_leaves:
+      income: 2.5
+      experience: 0.25
+    birch_leaves:
+      income: 2.5
+      experience: 0.25
+    jungle_leaves:
+      income: 2.5
+      experience: 0.25
+    acacia_leaves:
+      income: 2.5
+      experience: 0.25
+    cherry_leaves:
+      income: 2.5
+      experience: 0.25
+    dark_oak_leaves:
+      income: 2.5
+      experience: 0.25
+    mangrove_leaves:
+      income: 2.5
+      experience: 0.25   
+    pale_oak_leaves:
+      income: 2.5
+      experience: 0.25         
+    mushroom_stem:
+      income: 5.0
+      experience: 0.30
+    brown_mushroom_block:
+      income: 5.0
+      experience: 0.30
+    mangrove_roots:
+      income: 2.5
+      experience: 0.15
+    red_mushroom_block:
+      income: 5.0
+      experience: 0.30

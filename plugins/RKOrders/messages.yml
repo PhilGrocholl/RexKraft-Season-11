@@ -1,0 +1,56 @@
+# RKOrders — Player Messages (MiniMessage format)
+
+prefix: "<dark_gray>[<gold>/Order</gold>]</dark_gray> "
+
+general:
+  no-permission: "<prefix><red>You do not have permission to do that.</red>"
+  players-only: "<prefix><red>This command can only be used by players.</red>"
+  reload-success: "<green>Reloaded configuration.</green>"
+  economy-unavailable: "<prefix><red>Economy is not available. Contact an administrator.</red>"
+  invalid-material: "<prefix><red>Unknown item type: <white><material></white></red>"
+  invalid-number: "<prefix><red>Invalid number: <white><value></white></red>"
+
+order:
+  created: "<prefix><green>Order created for <white><quantity>x <item></white> at <gold><price></gold> each (<gray>Total:</gray> <gold><total></gold>).</green>"
+  create-failed-balance: "<prefix><red>Insufficient balance. You need <gold><total></gold> to create this order.</red>"
+  create-failed-limit: "<prefix><red>You have reached the maximum of <white><limit></white> active orders.</red>"
+  create-failed-invalid: "<prefix><red>Invalid order: <white><reason></white></red>"
+  no-item-in-hand: "<prefix><red>Hold the item you want to order in your main hand.</red>"
+  cancelled: "<prefix><yellow>Order cancelled. <gold><refund></gold> refunded to your account.</yellow>"
+  expired: "<prefix><gray>Your order for <white><quantity>x <item></white> has expired. <gold><refund></gold> refunded.</gray>"
+  not-found: "<prefix><red>That order no longer exists.</red>"
+  not-owner: "<prefix><red>You can only manage your own orders.</red>"
+  already-complete: "<prefix><yellow>This order is already complete.</yellow>"
+  cannot-deliver-own: "<prefix><red>You cannot deliver items to your own order.</red>"
+  deliver-success: "<prefix><green>Delivered <white><amount>x <item></white> and received <gold><payment></gold>!</green>"
+  deliver-no-items: "<prefix><red>You do not have enough <white><item></white> in your inventory.</red>"
+  deliver-failed: "<prefix><red>Could not deliver items: <white><reason></white></red>"
+  claim-success: "<prefix><green>Claimed <white><amount>x <item></white> from your order.</green>"
+  claim-nothing: "<prefix><yellow>There are no items ready to claim on this order.</yellow>"
+  claim-inventory-full: "<prefix><red>Your inventory is full. Make room and try again.</red>"
+  announce-created: "<dark_gray>[<gold>Orders</gold>]</dark_gray> <gold><player></gold> <gray>posted a new order:</gray> <white><quantity>x <item></white> <gray>at</gray> <gold><price></gold> <gray>each</gray> <dark_gray>(Total: <total>)</dark_gray>"
+  filled-notify: "<prefix><green>Your order for <white><quantity>x <item></white> has been fully filled!</green>"
+  claimable-on-login: "<prefix><yellow>You have <white><items></white> item(s) ready to claim across <white><count></white> order(s). Open <white>/order</white> → Your Orders.</yellow>"
+
+help:
+  header: "<prefix><gold>--- RKOrders Help ---</gold>"
+  menu: "<gray>/order</gray> — Open the order marketplace"
+  create: "<gray>/order create <item> <quantity> <price></gray> — Create a new order"
+  create-hand: "<gray>/order create hand <quantity> <price></gray> — Order the custom item in your main hand"
+  create-item: "<dark_gray>  <item></dark_gray> — Material name <white>(DIAMOND, hand, ...)</white>"
+  create-quantity: "<dark_gray>  <quantity></dark_gray> — How many items you want <white>(e.g. 64, 10000)</white>"
+  create-price: "<dark_gray>  <price></dark_gray> — Pay per item delivered <white>(e.g. 10.5)</white>"
+  example: "<dark_gray>Example: /order create DIAMOND 64 10.5</dark_gray>"
+  example-hand: "<dark_gray>Example: /order create hand 1 500</dark_gray> — enchanted book, shards, etc."
+
+gui:
+  order:
+    by: "<gray>By: <white><player></white></gray>"
+    progress: "<gray>Progress: <aqua><delivered></aqua><gray>/</gray><white><requested></white> <dark_gray>(<percent>%)</dark_gray></gray>"
+    price: "<gray>Price: <gold><price></gold> each</gray>"
+    status-partial: "<gray>Status: <green>Partially filled</green></gray>"
+    claimable: "<gray>Filled: <white><amount></white></gray>"
+    expires: "<gray>Expires: <white><date></white></gray>"
+    deliver-hint: "<yellow>Click to deliver items</yellow>"
+    claim-hint: "<yellow>Click to claim items</yellow>"
+    cancel-hint: "<yellow>Shift-click to cancel</yellow>"

@@ -1,0 +1,156 @@
+menu_title: '    &8&m-(*)-&c Infinity Stones &8&m-(*)-'
+open_command:
+- stones
+- infinity
+update_interval: 1
+register_command: true
+size: 36
+items:
+  'glass':
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 0-35
+    display_name: '&r '
+  'soul_stone':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjk2ZmVlNWU4YzJkMGVmMTVlYTE1NmNmNzA5MzAxYmQzMmFjYjhhZTlhMjk4MzUxNWE5YzlkM2ZmNzE1NzUxNSJ9fX0=
+    slot: 10
+    priority: 1
+    update: true
+    display_name: '&b&lSoul Stones'
+    lore:
+    - " "
+    - "&fActivity: Killing"
+    - "&fChance: &70.05%"
+    - "&6Total stones mined: &e%servervariables_globalvalue_soul_stone%" 
+  'time_stone':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjg0MzgwYWQ0ZGMzODhmNTYxMjU0Yzg0MDlmYTcwNGQ0NDc0N2ViNmU1ZmVhY2JhMzQzZTdjMjQzY2ZhYzZhMSJ9fX0=
+    slot: 11
+    priority: 1
+    update: true
+    display_name: '&b&lTime Stones'
+    lore:
+    - " "
+    - "&fActivity: Fishing"
+    - "&fChance: &70.20%"
+    - "&6Total stones mined: &e%servervariables_globalvalue_time_stone%"
+  'space_stone':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzA2NTAyY2Q2NGY3ZTIyYjZmYzBmZTZmNjI0YjZkNzM4ZTgyMTA0ZmNiMTYzZTJlNDQzZDA5MTZkMTMyYTIxZSJ9fX0=
+    slot: 12
+    priority: 1
+    update: true
+    display_name: '&b&lSpace Stones'
+    lore:
+    - " "
+    - "&fActivity: Digging"
+    - "&fChance: &70.0044%"
+    #- "&fCooldown: &71 Hour"
+    - "&6Total stones mined: &e%servervariables_globalvalue_space_stone%"
+  'mind_stone':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjY2NDYzMjFkOWUyMjk5Mzc3NTgwNjU4MGMwNTRiYWNlOTZmNmI5NmY3Y2E1ZTQ0MDk1Yjg1OTRlNWZkMDBhMCJ9fX0=
+    slot: 14
+    priority: 1
+    update: true
+    display_name: '&b&lMind Stones'
+    lore:
+    - " "
+    - "&fActivity: Farming"
+    - "&fChance: &70.006%"
+    #- "&fCooldown: &71 Hour"
+    - "&6Total stones mined: &e%servervariables_globalvalue_mind_stone%" 
+  'reality_stone':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWE5MDIxZWEyYzM1OGI4N2FhNzYyMmVmMTU0YzVlNmQ1ZTJkNmRkMzk0YzAzYTVjMDgwYzdhYzgzYzhmMWZkOSJ9fX0=
+    slot: 15
+    priority: 1
+    update: true
+    display_name: '&b&lReality Stones'
+    lore:
+    - " "
+    - "&fActivity: Mining"
+    - "&fChance: &70.006%"
+    #- "&fCooldown: &72 Hours"
+    - "&6Total stones mined: &e%servervariables_globalvalue_reality_stone%"
+  'power_stone':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRiMzJiMTVkN2YzMjcwNGVkNjI2ZmE1MmQwNmZiMmI0MDcxZDMzNmZkYmZlNjFlNmU0MWM2NjlkNmUzN2Y0NyJ9fX0=
+    slot: 16
+    priority: 1
+    update: true
+    display_name: '&b&lPower Stones'
+    lore:
+    - " "
+    - "&fActivity: Woodcutting"
+    - "&fChance: &70.01%"
+    #- "&fCooldown: &71 Hour"
+    - "&6Total stones mined: &e%servervariables_globalvalue_power_stone%"      
+  '31':
+    material: WARDEN_SPAWN_EGG
+    amount: 1
+    slot: 31
+    display_name: '&c&lTHANOS BOSS EGG'
+    lore:
+      - ""
+      - "&7To craft you need all 6 stones."
+      - "&f&l➥  &e1x Time Stone"
+      - "&f&l➥  &e1x Reality Stone"
+      - "&f&l➥  &e1x Mind Stone"
+      - "&f&l➥  &e1x Power Stone"
+      - "&f&l➥  &e1x Soul Stone"
+      - "&f&l➥  &e1x Space Stone"
+    hide_attributes: true
+    hide_encaantments: true
+    hide_effects: true
+    hide_unbreakable: true
+    left_click_requirement:
+      requirements:
+        mind:
+          type: string contains
+          input: "%checkitem_mat:player_head,namecontains:Mind Stone,lorecontains:Stone was one,amt:1%"
+          output: "yes"
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - "[message] &7(&b/Customitems&7) &fYou don't have Mind Stone in your inventory."
+        time:
+          type: string contains
+          input: "%checkitem_mat:player_head,namecontains:Time Stone,lorecontains:Stone was one,amt:1%"
+          output: "yes"
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - "[message] &7(&b/Customitems&7) &fYou don't have Time Stone in your inventory."
+        Space:
+          type: string contains
+          input: "%checkitem_mat:player_head,namecontains:Space Stone,lorecontains:Stone was one,amt:1%"
+          output: "yes"
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - "[message] &7(&b/Customitems&7) &fYou don't have Space Stone in your inventory." 
+        Reality:
+          type: string contains
+          input: "%checkitem_mat:player_head,namecontains:Reality Stone,lorecontains:Stone was one,amt:1%"
+          output: "yes"
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - "[message] &7(&b/Customitems&7) &fYou don't have Reality Stone in your inventory." 
+        Soul:
+          type: string contains
+          input: "%checkitem_mat:player_head,namecontains:Soul Stone,lorecontains:Stone was one,amt:1%"
+          output: "yes"
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - "[message] &7(&b/Customitems&7) &fYou don't have Soul Stone in your inventory." 
+        Power:
+          type: string contains
+          input: "%checkitem_mat:player_head,namecontains:Power Stone,lorecontains:Stone was one,amt:1%"
+          output: "yes"
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - "[message] &7(&b/Customitems&7) &fYou don't have Power Stone in your inventory."           
+    left_click_commands:
+    - '[console] mm egg give %player_name% thanos 1'
+    - '[console] svar add thanos_egg 1'
+    - '[console] svar add personal_thanos_egg 1 %player_name%'
+    - '[placeholder] %checkitem_remove_mat:player_head,namecontains:Mind Stone,lorecontains:Stone was one,amt:1%'
+    - '[placeholder] %checkitem_remove_mat:player_head,namecontains:Time Stone,lorecontains:Stone was one,amt:1%'
+    - '[placeholder] %checkitem_remove_mat:player_head,namecontains:Space Stone,lorecontains:Stone was one,amt:1%'
+    - '[placeholder] %checkitem_remove_mat:player_head,namecontains:Power Stone,lorecontains:Stone was one,amt:1%'
+    - '[placeholder] %checkitem_remove_mat:player_head,namecontains:Soul Stone,lorecontains:Stone was one,amt:1%'
+    - '[placeholder] %checkitem_remove_mat:player_head,namecontains:Reality Stone,lorecontains:Stone was one,amt:1%'    
+    - "[message] &7(&b/Customitems&7) &fGave you 1x Thanos boss egg in your inventory."        

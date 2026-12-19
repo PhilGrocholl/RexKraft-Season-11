@@ -1,0 +1,17 @@
+name: sailor
+permissions:
+- cmi.command.dispose
+- cmi.command.seen
+- cmi.command.tpahere
+- cmi.teleport.with.cat
+- cmi.teleport.with.ocelot
+- cmi.teleport.with.wolf
+- displayname.Sailor
+- playervaults.amount.1
+- pvptoggle.allow
+- weight.300
+parents:
+- default
+prefixes:
+- '&r&x&f&b&f&0&e&aS&x&d&d&f&3&d&fa&x&b&f&f&5&d&5i&x&a&2&f&8&c&al&x&8&4&f&a&c&0o&x&6&6&f&d&b&5r&r':
+    priority: 301

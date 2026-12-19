@@ -1,0 +1,102 @@
+# RKUpgrades - Menu Configuration
+# All GUI-related settings go here
+
+# Main upgrades menu
+main-menu:
+  title: '  <dark_gray><st>-(*)-</st> Account Upgrades <st>-(*)-</st>'
+  size: 54  # Must be multiple of 9, max 54
+  
+  # Auto-refresh interval for upgrade progress (in ticks, 20 = 1 second)
+  refresh-interval: 20
+  
+  # Filler item (background)
+  filler:
+    material: GRAY_STAINED_GLASS_PANE
+    name: ' '
+  # Cosmetic items (non-functional, for display only)
+  cosmetic-items:
+    nav-1:
+      material: EXPERIENCE_BOTTLE
+      name: 'Account Upgrades'
+      lore:
+        - ''
+        - '<gray>Upgrades take time to unlock,'
+        - '<gray>but are permanent when finished.'
+        - '<gray>Up to 3 can be unlocking at once,'
+        - '<gray>but there''s no limit on finished upgrades!'
+      slot: 4
+    nav-border:
+      material: LIME_STAINED_GLASS_PANE
+      name: ''
+      slot: '0,10,11,12,13,14,15,16,8'
+  # Progress bar settings
+  progress-bar:
+    total-bars: 7
+    filled-color: 'green'
+    empty-color: 'gray'
+    bar-character: '█'
+  
+  # Upgrade item display
+  upgrade-item:
+    # Name format (placeholders: %upgrade_name%, %current_level%, %max_level%)
+    name-format: '%upgrade_name% <gray>- Level %current_level%/%max_level%</gray>'
+    
+    # Lore templates for different states
+    lore:
+      # Default/Not started state
+      default:
+        - '<gray>━━━━━━━━━━━━━━━━</gray>'
+        - '<white>Status: %status%</white>'
+        - ''
+        - '<gray>Progression:</gray>'
+        - '%progression%'
+        - ''
+        - '<white>Cost: %cost%</white>'
+        - '<white>Time: %time%</white>'
+        - '<gray>━━━━━━━━━━━━━━━━</gray>'
+        - '%action_text%'
+      
+      # In-progress state (unlocking)
+      in-progress:
+        - '<gray>━━━━━━━━━━━━━━━━</gray>'
+        - '<white>Status: %status%</white>'
+        - ''
+        - '<gray>Progression:</gray>'
+        - '%progression%'
+        - ''
+        - '<white>Time: <yellow>%time%</yellow></white>'
+        - '<white>Progress: %progress_bar%</white>'
+        - '<gray>━━━━━━━━━━━━━━━━</gray>'
+        - '%action_text%'
+        - '%hint_lore%'  # Placeholder for time reduction hint (only shown when enabled)
+      
+      # Ready to claim state
+      ready:
+        - '<gray>━━━━━━━━━━━━━━━━</gray>'
+        - '<white>Status: %status%</white>'
+        - ''
+        - '<gray>Progression:</gray>'
+        - '%progression%'
+        - ''
+        - '<green>Ready to claim!</green>'
+        - '<gray>━━━━━━━━━━━━━━━━</gray>'
+        - '%action_text%'
+      
+      # Max level state
+      maxed:
+        - '<gray>━━━━━━━━━━━━━━━━</gray>'
+        - '<white>Status: %status%</white>'
+        - ''
+        - '<gray>Progression:</gray>'
+        - '%progression%'
+        - ''
+        - '<aqua>Maximum level reached!</aqua>'
+        - '<gray>━━━━━━━━━━━━━━━━</gray>'
+        - '%action_text%'
+    
+    # Cost display format
+    cost:
+      format: '%amount%'
+    
+    # Time reduction hint lore (only shown when time-reduction.enabled=true in config.yml)
+    hint-lore: '<gray>Right-click to reduce 1 hour with 4 Bits!</gray>'

@@ -1,0 +1,740 @@
+# https://hub.spigotmc.org/javadocs/spigot/org/bukkit/boss/BarColor.html
+# These are the only valid colors for Experience Bars, use the exact name found here
+# BLUE, GREEN, PINK, PURPLE, RED, WHITE, YELLOW (As of the time of this update these are the only Bar colors available, this could change in the future so check the BarColor enum to see if it has)
+# BarStyle Settings (USE THE EXACT NAME) :
+# SEGMENTED_10
+#   Splits the boss bar into 10 segments
+# SEGMENTED_12
+#   Splits the boss bar into 12 segments
+# SEGMENTED_20
+#   Splits the boss bar into 20 segments
+# SEGMENTED_6
+#   Splits the boss bar into 6 segments
+# SOLID
+#   The bar is one solid piece
+EarlyGameBoost:
+    Enabled: false
+ExploitFix:
+    Combat:
+        XPCeiling:
+            Enabled: true
+            Damage_Limit: 100
+    COTWBreeding: true
+    UnsafeEnchantments: false
+    # Prevent many exploits related to fishing
+    Fishing: true
+    EndermanEndermiteFarms: true
+    Acrobatics: true
+    LavaStoneAndCobbleFarming: true
+    TreeFellerReducedXP: true
+    PistonCheating: true
+    SnowGolemExcavation: true
+    PreventArmorStandInteraction: true
+    PreventMannequinInteraction: true
+    # This include NPCs from stuff like Citizens, this is not a setting for Vanilla Minecraft Villagers (Which can be considered NPCs)
+    # mcMMO normally doesn't process attacks against an Entity if it is an NPC from another plugin
+    # Of course, mcMMO doesn't know for sure whether something is an NPC, it checks a few known things, see our source code to see how
+    PreventPluginNPCInteraction: true
+    # This will limit XP gained from unnaturally tall plants, like those created by Bone Meal
+    LimitTallPlantFarming: true
+    AcrobaticsDodgeXpFarming: true
+Fishing_ExploitFix_Options:
+    MoveRange: 3
+    OverFishLimit: 10
+Experience_Bars:
+    # Turn this to false if you want to disable XP bars
+    Enable: true
+    Update:
+        # XP that you gained from your party but not yourself
+        Party: true
+        # Passive is stuff like smelting, brewing
+        Passive: true
+    # If you want to use a fancy edited title from the locale, then you'll probably want to turn this on, but it will make your server do a lot more work!
+    # I recommend leaving this off!
+    ThisMayCauseLag:
+        AlwaysUpdateTitlesWhenXPIsGained:
+            Enable: false
+            # You can make your own custom details in the locale file without having to use the ExtraDetails setting!
+            ExtraDetails: false
+    Acrobatics:
+        Enable: true
+        Color: PINK
+        BarStyle: SEGMENTED_6
+    Alchemy:
+        Enable: true
+        Color: PURPLE
+        BarStyle: SEGMENTED_6
+    Archery:
+        Enable: true
+        Color: BLUE
+        BarStyle: SEGMENTED_6
+    Axes:
+        Enable: true
+        Color: BLUE
+        BarStyle: SEGMENTED_6
+    Crossbows:
+        Enable: true
+        Color: BLUE
+        BarStyle: SEGMENTED_6
+    Excavation:
+        Enable: true
+        Color: YELLOW
+        BarStyle: SEGMENTED_6
+    Fishing:
+        Enable: true
+        Color: PURPLE
+        BarStyle: SEGMENTED_6
+    Herbalism:
+        Enable: true
+        Color: GREEN
+        BarStyle: SEGMENTED_6
+    Mining:
+        Enable: true
+        Color: YELLOW
+        BarStyle: SEGMENTED_6
+    Maces:
+        Enable: true
+        Color: BLUE
+        BarStyle: SEGMENTED_6
+    Spears:
+        Enable: true
+        Color: BLUE
+        BarStyle: SEGMENTED_6
+    Repair:
+        Enable: true
+        Color: PURPLE
+        BarStyle: SEGMENTED_6
+    Salvage:
+        Enable: true
+        Color: PURPLE
+        BarStyle: SEGMENTED_6
+    Smelting:
+        Enable: true
+        Color: PURPLE
+        BarStyle: SEGMENTED_6
+    Swords:
+        Enable: true
+        Color: BLUE
+        BarStyle: SEGMENTED_6
+    Taming:
+        Enable: true
+        Color: RED
+        BarStyle: SEGMENTED_6
+    Tridents:
+        Enable: true
+        Color: BLUE
+        BarStyle: SEGMENTED_6
+    Unarmed:
+        Enable: true
+        Color: BLUE
+        BarStyle: SEGMENTED_6
+    Woodcutting:
+        Enable: true
+        Color: GREEN
+        BarStyle: SEGMENTED_6
+#
+#  Settings for XP formula
+# ##
+Experience_Formula:
+    # Valid values are: LINEAR and EXPONENTIAL
+    # If an invalid value is entered, this will reset to the default setting, which is LINEAR
+    # LINEAR:      base + (level * multiplier)
+    # EXPONENTIAL: multiplier * level ^ exponent + base
+    Curve: LINEAR
+    
+    # If invalid values are entered mcMMO will not start and print an error in the console
+    Linear_Values:
+        base: 1020
+        multiplier: 20
+    Exponential_Values:
+        multiplier: 0.1
+        exponent: 1.8
+        base: 2000
+    
+    # Cumulative experience curves will use a players power level instead of their skill level,
+    # players with high power levels will have to gain a lot more experience to reach the next level in every skill.
+    Cumulative_Curve: false
+    
+    # Experience gained in every skill will get multiplied by this value. 1.0 by default, 2.0 means two times as much
+    Multiplier:
+        Global: 1.0
+        PVP: 1.0
+    
+    # Experience gained from mobs not naturally spawned will get multiplied by this value. 0 by default.
+    Eggs:
+        Multiplier: 0
+    Mobspawners:
+        Multiplier: 0
+    Nether_Portal:
+        Multiplier: 0
+    Breeding:
+        Multiplier: 1.0
+    
+    # Experience gained will get multiplied by these values. 1.0 by default, 0.5 means half XP gained. This happens right before multiplying the XP by the global multiplier.
+    Skill_Multiplier:
+        Spears: 1.0
+        Maces: 1.0
+        Crossbows: 1.0
+        Tridents: 1.0
+        Swords: 1.0
+        Taming: 1.0
+        Acrobatics: 1.0
+        Excavation: 1.0
+        Herbalism: 1.0
+        Unarmed: 1.0
+        Woodcutting: 1.0
+        Mining: 1.0
+        Archery: 1.0
+        Axes: 1.0
+        Repair: 1.0
+        Fishing: 1.0
+        Alchemy: 1.0
+    
+    # XP earned by players with the permission mcmmo.perks.xp.customboost.<skillname> will get multiplied
+    # with 1.25 by default, resulting in a 25% XP boost
+    Custom_XP_Perk:
+        Boost: 1.25
+    Player_Tamed:
+        Multiplier: 0.0
+
+#
+# Settings for Diminished Returns
+# ##
+Diminished_Returns:
+    # This is the minimum amount of XP a player will earn after reaching the timed threshold (this is to prevent punishing a player too hard for earning XP)
+    # # A value of 1 would mean that a player gets FULL XP, which defeats the purpose of diminished returns, the default value is 0.05 (5% minimum XP)
+    # ## Set this value to 0 to turn it off
+    Guaranteed_Minimum_Percentage: 0.05
+    Enabled: false
+    
+    # Limit the amount of experience a player can earn:
+    # Threshold (amount of experience) per Time_Interval (in minutes)
+    Threshold:
+        Swords: 20000
+        Taming: 20000
+        Acrobatics: 20000
+        Excavation: 20000
+        Herbalism: 20000
+        Unarmed: 20000
+        Woodcutting: 20000
+        Mining: 20000
+        Archery: 20000
+        Axes: 20000
+        Repair: 20000
+        Fishing: 20000
+        Alchemy: 20000
+        Crossbows: 20000
+        Tridents: 20000
+        Maces: 20000
+        Spears: 20000
+    
+    Time_Interval: 10
+
+#
+#  Settings for XP conversion with '/mcconvert experience'
+# ##
+Conversion:
+    # Old experience will get divided by this modifier
+    Exp_Modifier: 1
+
+#
+#  Settings for XP distribution
+# ##
+Experience_Values:
+    PVP:
+        Rewards: true
+    Acrobatics:
+        Dodge: 400
+        Roll: 200
+        Fall: 200
+        
+        # FeatherFall_Multiplier: Multiply Acrobatics XP by this value when wearing boots with the Feather Fall enchant
+        FeatherFall_Multiplier: 1.0
+    Alchemy:
+        Potion_Brewing:
+            # Alchemy potion stages are based on the number of ingredients added
+            # Stage_1 represents a base potion
+            # Stage_2 represents a base potion with one ingredient
+            # Stage_3 represents a base potion with one ingredient and one amplifier
+            # Stage_4 represents a base potion with one ingredient and two amplifiers
+            # Stage_5 represents a base potion with one ingredient where the amplifiers are swapped
+            Stage_1: 111
+            Stage_2: 222
+            Stage_3: 333
+            Stage_4: 444
+            Stage_5: 555
+    Archery:
+        Distance_Multiplier: 0.025
+    Fishing:
+        Cod: 50
+        Salmon: 250
+        Tropical_Fish: 5000
+        Pufferfish: 1000
+        Shake: 10
+    Excavation:
+        Clay: 5
+        Dirt: 5
+        Rooted_Dirt: 7.5
+        Coarse_Dirt: 7.5
+        Podzol: 5
+        Grass_Block: 7.5
+        Gravel: 7.5
+        Mycelium: 5
+        Sand: 5
+        Red_Sand: 5
+        Snow: 5
+        Snow_Block: 5
+        Soul_Sand: 5
+        Soul_Soil: 5
+        Mud: 10
+        Muddy_Mangrove_Roots: 15
+    Woodcutting:
+        Crimson_Hyphae: 5
+        Stripped_Crimson_Hyphae: 5
+        Warped_Hyphae: 5
+        Stripped_Warped_Hyphae: 5
+        Nether_Wart_Block: 1
+        Warped_Wart_Block: 1
+        Shroomlight: 40
+        Crimson_Stem: 20
+        Warped_Stem: 20
+        Oak_Log: 25
+        Cherry_Log: 25
+        Spruce_Log: 25
+        Birch_Log: 25
+        Jungle_Log: 25
+        Acacia_Log: 25
+        Dark_Oak_Log: 25
+        Pale_Oak_Log: 25
+        Stripped_Oak_Log: 25
+        Stripped_Cherry_Log: 40
+        Stripped_Spruce_Log: 25
+        Stripped_Birch_Log: 40
+        Stripped_Jungle_Log: 40
+        Stripped_Acacia_Log: 40
+        Stripped_Dark_Oak_Log: 40
+        Stripped_Pale_Oak_Log: 40
+        Stripped_Oak_Wood: 25
+        Stripped_Cherry_Wood: 40
+        Stripped_Spruce_Wood: 40
+        Stripped_Birch_Wood: 40
+        Stripped_Jungle_Wood: 40
+        Stripped_Acacia_Wood: 40
+        Stripped_Dark_Oak_Wood: 40
+        Stripped_Pale_Oak_Wood: 40
+        Stripped_Mangrove_Log: 40
+        Stripped_Crimson_Stem: 25
+        Stripped_Warped_Stem: 25
+        Oak_Wood: 40
+        Cherry_Wood: 40
+        Spruce_Wood: 40
+        Birch_Wood: 40
+        Jungle_Wood: 40
+        Acacia_Wood: 40
+        Dark_Oak_Wood: 40
+        Pale_Oak_Wood: 40
+        Mangrove_Wood: 40
+        Mangrove_Log: 40
+        Mangrove_Roots: 2.5
+        Red_Mushroom_Block: 25
+        Brown_Mushroom_Block: 25
+        Mushroom_Stem: 25
+        Poplar_Log: 95
+        Stripped_Poplar_Log: 95
+        Stripped_Poplar_Wood: 85
+        Poplar_Wood: 85
+    Herbalism:
+        Bush: 2.5
+        Cactus_Flower: 10
+        Firefly_Bush: 3
+        Leaf_Litter: 2
+        Short_Dry_Grass: 2
+        Tall_Dry_Grass: 3
+        Wildflowers: 3
+        Eyeblossom: 1.0
+        Open_Eyeblossom: 1.0
+        Closed_Eyeblossom: 1.0
+        Pitcher_Plant: 10
+        Pink_Petals: 2.5
+        Small_Dripleaf: 15
+        Big_Dripleaf: 10
+        Cave_Vines: 0.25
+        Cave_Vines_Plant: 1
+        Pale_Hanging_Moss: 1.0
+        Pale_Moss_Block: 1.0
+        Pale_Moss_Carpet: 1.0
+        Glow_Lichen: 1
+        Moss_Block: 25
+        Crimson_Roots: 2
+        Warped_Roots: 2
+        Nether_Wart_Block: 1
+        Warped_Wart_Block: 1
+        Nether_Sprouts: 2.5
+        Crimson_Fungus: 10
+        Warped_Fungus: 10
+        Shroomlight: 20
+        Bee_Nest: 50
+        Sweet_Berry_Bush: 1.0
+        Seagrass: 2.5
+        Tall_Seagrass: 2.5
+        Kelp: 1
+        Kelp_Plant: 1
+        Tube_Coral: 20
+        Brain_Coral: 20
+        Bubble_Coral: 20
+        Fire_Coral: 20
+        Horn_Coral: 20
+        Tube_Coral_Fan: 15
+        Brain_Coral_Fan: 15
+        Bubble_Coral_Fan: 15
+        Fire_Coral_Fan: 15
+        Horn_Coral_Fan: 15
+        Tube_Coral_Wall_Fan: 25
+        Brain_Coral_Wall_Fan: 25
+        Bubble_Coral_Wall_Fan: 25
+        Fire_Coral_Wall_Fan: 25
+        Horn_Coral_Wall_Fan: 25
+        Dead_Tube_Coral: 2.5
+        Dead_Brain_Coral: 2.5
+        Dead_Bubble_Coral: 2.5
+        Dead_Fire_Coral: 2.5
+        Dead_Horn_Coral: 2.5
+        Dead_Tube_Coral_Fan: 2.5
+        Dead_Brain_Coral_Fan: 2.5
+        Dead_Bubble_Coral_Fan: 2.5
+        Dead_Fire_Coral_Fan: 2.5
+        Dead_Horn_Coral_Fan: 2.5
+        Dead_Tube_Coral_Wall_Fan: 2.5
+        Dead_Brain_Coral_Wall_Fan: 2.5
+        Dead_Bubble_Coral_Wall_Fan: 2.5
+        Dead_Fire_Coral_Wall_Fan: 2.5
+        Dead_Horn_Coral_Wall_Fan: 2.5
+        Allium: 10
+        Azure_Bluet: 10
+        Blue_Orchid: 10
+        Brown_Mushroom: 30
+        Cactus: 5
+        Chorus_Flower: 5
+        Chorus_Plant: 1
+        Carrots: 10
+        Cocoa: 10
+        Potatoes: 10
+        Wheat: 10
+        Beetroots: 10
+        Nether_Wart: 10
+        Dead_Bush: 2.5
+        Lilac: 10
+        Melon: 5
+        Orange_Tulip: 10
+        Oxeye_Daisy: 10
+        Peony: 5
+        Pink_Tulip: 10
+        Poppy: 25
+        Pumpkin: 5
+        Red_Mushroom: 25
+        Red_Tulip: 10
+        Rose_Bush: 10
+        Fern: 10
+        Grass: 5
+        Short_Grass: 10
+        Sugar_Cane: 5
+        Sunflower: 10
+        Tall_Grass: 10
+        Large_Fern: 10
+        Vine: 5
+        Weeping_Vines_Plant: 5
+        Twisting_Vines_Plant: 5
+        Lily_Pad: 25
+        White_Tulip: 10
+        Dandelion: 10
+        Bamboo: 2.5
+        Cornflower: 10
+        Lily_Of_The_Valley: 10
+        Wither_Rose: 10
+        Torchflower: 10
+        Beetroot: 50
+        Red_Shrub: 11
+        Shelf_Mushroom: 50
+        Golden_Dandelion: 150
+    Mining:
+        Sculk: 2
+        Sculk_Vein: 1
+        Sculk_Sensor: 3
+        Sculk_Catalyst: 5
+        Sculk_Shrieker: 6
+        Reinforced_Deepslate: 50
+        Tuff: 2.5
+        Copper_Ore: 25
+        Deepslate_Copper_Ore: 31.25
+        Deepslate: 2.0
+        Cobbled_Deepslate: 2
+        Calcite: 10
+        Smooth_Basalt: 25
+        Amethyst_Block: 1
+        Budding_Amethyst: 1
+        Small_Amethyst_Bud: 1
+        Medium_Amethyst_Bud: 1
+        Large_Amethyst_Bud: 1
+        Amethyst_Cluster: 1
+        Bone_Block: 20
+        Crying_Obsidian: 40
+        Chain: 20
+        Blackstone: 5
+        Warped_Nylium: 1
+        Crimson_Nylium: 1
+        Ancient_Debris: 1000
+        Magma_Block: 5
+        Basalt: 5
+        Tube_Coral_Block: 10
+        Brain_Coral_Block: 10
+        Bubble_Coral_Block: 10
+        Fire_Coral_Block: 10
+        Horn_Coral_Block: 10
+        Coal_Ore: 30
+        Deepslate_Coal_Ore: 37.5
+        Diamond_Ore: 100
+        Deepslate_Diamond_Ore: 125
+        Emerald_Ore: 250
+        Deepslate_Emerald_Ore: 312.5
+        End_Bricks: 10
+        Chiseled_Nether_Bricks: 10
+        Cracked_Nether_Bricks: 10
+        Nether_Bricks: 10
+        Red_Nether_Bricks: 10
+        End_Stone: 2
+        Glowstone: 3
+        Gold_Ore: 40
+        Deepslate_Gold_Ore: 50
+        Nether_Gold_Ore: 35
+        Gilded_Blackstone: 20
+        Terracotta: 5
+        Iron_Ore: 40
+        Deepslate_Iron_Ore: 40
+        Lapis_Ore: 50
+        Lapis_Lazuli_Ore: 50
+        Deepslate_Lapis_Ore: 62.5
+        Mossy_Cobblestone: 5
+        Netherrack: 1
+        Obsidian: 10
+        Packed_Ice: 2.5
+        Blue_Ice: 3
+        Nether_Quartz_Ore: 25
+        Redstone_Ore: 62.5
+        Deepslate_Redstone_Ore: 62.5
+        Sandstone: 5
+        Black_Terracotta: 5
+        Blue_Terracotta: 5
+        Brown_Terracotta: 5
+        Cyan_Terracotta: 5
+        Gray_Terracotta: 5
+        Green_Terracotta: 5
+        Light_Blue_Terracotta: 5
+        Light_Gray_Terracotta: 5
+        Lime_Terracotta: 5
+        Magenta_Terracotta: 5
+        Orange_Terracotta: 5
+        Pink_Terracotta: 5
+        Purple_Terracotta: 5
+        Red_Terracotta: 5
+        White_Terracotta: 5
+        Yellow_Terracotta: 5
+        Stone: 1.5
+        Granite: 5
+        Andesite: 5
+        Diorite: 5
+        Stone_Bricks: 10
+        Cracked_Stone_Bricks: 10
+        Mossy_Stone_Bricks: 10
+        Chiseled_Stone_Bricks: 10
+        Red_Sandstone: 25
+        Prismarine: 10
+        Prismarine_Bricks: 10
+        Dark_Prismarine: 10
+        Sea_Lantern: 25
+        Purpur_Block: 25
+        Purpur_Pillar: 25
+        Purpur_Slab: 25
+        Purpur_Stairs: 25
+        Packed_Mud: 25
+        Mud_Bricks: 25
+        Dripstone_Block: 25
+        Cinnabar: 40
+        Cinnabar_Stairs: 40
+        Cinnabar_Slab: 40
+        Cinnabar_Wall: 40
+        Polished_Cinnabar: 40
+        Polished_Cinnabar_Stairs: 40
+        Polished_Cinnabar_Slab: 40
+        Polished_Cinnabar_Wall: 40
+        Cinnabar_Bricks: 40
+        Cinnabar_Brick_Stairs: 40
+        Cinnabar_Brick_Slab: 40
+        Cinnabar_Brick_Wall: 40
+        Chiseled_Cinnabar: 40
+        Sulfur: 40
+        Sulfur_Stairs: 40
+        Sulfur_Slab: 40
+        Sulfur_Wall: 40
+        Polished_Sulfur: 40
+        Polished_Sulfur_Stairs: 40
+        Polished_Sulfur_Slab: 40
+        Polished_Sulfur_Wall: 40
+        Sulfur_Bricks: 40
+        Sulfur_Brick_Stairs: 40
+        Sulfur_Brick_Slab: 40
+        Sulfur_Brick_Wall: 40
+        Chiseled_Sulfur: 40
+        Potent_Sulfur: 60
+        Sulfur_Spike: 30
+    Repair:
+        Base: 1000.0
+        Wood: 0.6
+        Stone: 1.3
+        Copper: 2.0
+        Iron: 2.5
+        Gold: 0.3
+        Diamond: 5.0
+        Netherite: 10.0
+        Leather: 1.6
+        String: 1.8
+        Other: 1.5
+    Smelting:
+        Copper_Nugget: 5
+        Raw_Copper: 5
+        Deepslate_Redstone_Ore: 10
+        Deepslate_Copper_Ore: 6.25
+        Deepslate_Coal_Ore: 12.5
+        Deepslate_Diamond_Ore: 62.5
+        Deepslate_Emerald_Ore: 125.0
+        Deepslate_Iron_Ore: 7.5
+        Deepslate_Gold_Ore: 9.375
+        Deepslate_Lapis_Lazuli_Ore: 62.5
+        Copper_Ore: 5
+        Ancient_Debris: 250
+        Coal_Ore: 10
+        Diamond_Ore: 50
+        Emerald_Ore: 100
+        Gold_Ore: 7.5
+        Raw_Gold: 7.5
+        Iron_Ore: 7.5
+        Raw_Iron: 7.5
+        Lapis_Lazuli_Ore: 40
+        Lapis_Ore: 40
+        Nether_Quartz_Ore: 10
+        Redstone_Ore: 15
+        Nether_Gold_Ore: 10
+        Cobbled_Deepslate: 2
+    Taming:
+        Animal_Taming:
+            Camel: 1300
+            Camel_Husk: 1300
+            Sniffer: 1500
+            Snifflet: 900
+            Llama: 1200
+            Wolf: 250
+            Ocelot: 500
+            Horse: 1000
+            Donkey: 1000
+            Mule: 1000
+            Skeleton_Horse: 1000
+            Zombie_Horse: 1000
+            Parrot: 1100
+            Cat: 500
+            Fox: 1000
+            Panda: 1000
+            Bee: 100
+            Goat: 250
+            Axolotl: 600
+            Frog: 900
+            Nautilus: 1700
+            Zombie_Nautilus: 1700
+    Combat:
+        Multiplier:
+            Animals: 1.0
+            Armadillo: 1.0
+            Creeper: 1.0
+            Skeleton: 1.0
+            Parched: 1.0
+            Spider: 1.0
+            Giant: 1.0
+            Zombie: 1.0
+            Slime: 1.0
+            Ghast: 1.0
+            Happy_Ghast: 1.0
+            Ghastling: 0.5
+            Pig_Zombie: 1.0
+            Enderman: 1.0
+            Cave_Spider: 1.0
+            Silverfish: 1.0
+            Blaze: 1.0
+            Magma_Cube: 1.0
+            Ender_Dragon: 1.0
+            Wither: 1.0
+            Witch: 0.1
+            Iron_Golem: 1.0
+            Copper_Golem: 1.0
+            Wither_Skeleton: 1.0
+            Endermite: 1.0
+            Guardian: 1.0
+            Elder_Guardian: 1.0
+            Shulker: 1.0
+            Donkey: 1.0
+            Mule: 1.0
+            Horse: 1.0
+            Zombie_Villager: 1.0
+            Skeleton_Horse: 1.0
+            Zombie_Horse: 1.0
+            Husk: 1.0
+            Evoker: 1.0
+            Polar_Bear: 1.0
+            Llama: 1.0
+            Vindicator: 1.0
+            Stray: 1.0
+            Rabbit: 1.0
+            Chicken: 1.0
+            Bat: 1.0
+            Mushroom_Cow: 1.0
+            Cow: 1.0
+            Turtle: 1.0
+            Sheep: 1.0
+            Pig: 1.0
+            Squid: 1.0
+            Ocelot: 1.0
+            Villager: 1.0
+            Snowman: 0.0
+            Parrot: 1.0
+            Illusioner: 1.0
+            Drowned: 1.0
+            Dolphin: 1.0
+            Phantom: 1.0
+            Cat: 1.0
+            Fox: 1.0
+            Panda: 1.0
+            Pillager: 1.0
+            Ravager: 1.0
+            Trader_Llama: 1.0
+            Wandering_trader: 1.0
+            Bee: 1.0
+            Piglin: 1.0
+            Piglin_Brute: 1.0
+            Hoglin: 1.0
+            Zombie_Pigman: 1.0
+            Zombified_Piglin: 1.0
+            Strider: 1.0
+            Zoglin: 1.0
+            Goat: 1.0
+            Axolotl: 1.0
+            Glow_Squid: 1.0
+            Allay: 0.2
+            Frog: 1.0
+            Warden: 1.0
+            Tadpole: 0.2
+            Sniffer: 1.0
+            Snifflet: 1.0
+            Camel: 1.0
+            Camel_Husk: 1.0
+            Bogged: 1.0
+            Breeze: 1.0
+            Armor_Stand: 0.0
+            Mannequin: 0.0
+            Sulfur_Cube: 2.0

@@ -1,0 +1,51 @@
+prefix: "<gray>[<gold>/Collection</gold>]</gray> "
+
+no-permission: "<prefix><red>You don't have permission."
+player-only: "<prefix><red>Players only."
+reload-success: "<prefix><green>Configuration reloaded."
+reload-fail: "<prefix><red>Reload failed: <error>"
+
+# ─────────────────────────────────────────────────────────────
+# Unlock notification — shown to the player when they unlock a
+# new entry. Players can silence it via the bell icon in the
+# /collections menu, or with /collections toggle.
+# Placeholders:
+#   <name>     → entry name  (e.g. "Ocean", "Diamond Sword")
+#   <category> → category    (e.g. "Biomes", "Weapons")
+#   <prefix>   → the plugin prefix defined above
+# ─────────────────────────────────────────────────────────────
+unlock:
+  player: "<prefix><green>You unlocked <gold><name></gold> in the <aqua><category></aqua> collection and earned $250-$1000!"
+
+toggle:
+  enabled: "<prefix><green>Unlock notifications enabled."
+  disabled: "<prefix><yellow>Unlock notifications disabled."
+
+gui:
+  main-title: "<dark_gray>Your Collections"
+  category-title: "<dark_gray><category> <gray>(<yellow><unlocked></yellow>/<total>)"
+  prev-page: "<yellow>« Previous"
+  next-page: "<yellow>Next »"
+  back: "<yellow>Back to menu"
+  category-entry-lore:
+    - "<gray>Unlocked: <green><unlocked></green>/<total>"
+    - ""
+    - "<yellow>Click to view entries"
+  unlocked-lore:
+    - "<green>✔ Unlocked"
+  locked-lore:
+    - "<red>✖ Locked"
+  toggle:
+    on-name: "<green>Notifications: ON"
+    on-lore:
+      - "<gray>You receive a message + sound"
+      - "<gray>for every new unlock."
+      - ""
+      - "<yellow>Click to disable"
+    off-name: "<red>Notifications: OFF"
+    off-lore:
+      - "<gray>You won't see unlock messages"
+      - "<gray>or hear unlock sounds."
+      - "<gray>Rewards still fire silently."
+      - ""
+      - "<yellow>Click to enable"

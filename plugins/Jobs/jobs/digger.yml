@@ -1,0 +1,58 @@
+Digger:
+  fullname: Digger
+  shortname: D
+  FullDescription:
+  - "Earns money for terraforming the world."
+  ChatColour: GOLD
+  chat-display: full
+  max-level: 100
+  leveling-progression-equation: 250*(joblevel*(2+(joblevel/2)))
+  income-progression-equation: baseincome*(1+((1.01^joblevel)-1))
+  points-progression-equation: basepoints+(basepoints*(joblevel-1)*0.01)
+  experience-progression-equation: baseexperience
+  rejoinCooldown: 3600
+  Gui:
+    Item: netherite_shovel
+  Break:
+    mud:
+      income: 5.0
+      experience: 0.50
+    red_sand:
+      income: 3.0
+      experience: 0.50
+    coarse_dirt:
+      income: 7.0
+      experience: 0.50
+    dirt:
+      income: 3.0
+      experience: 0.50
+    mycelium:
+      income: 7.0
+      experience: 1
+    grass_block:
+      income: 3.0
+      experience: 1
+    gravel:
+      income: 5.0
+      experience: 1
+    sand:
+      income: 3.0
+      experience: 0.50
+    clay:
+      income: 5.0
+      experience: 1
+    soul_sand:
+      income: 3.0
+      experience: 0.60
+    soul_soil:
+      income: 3.0
+      experience: 0.60
+    snow_block:
+      income: 2.5
+      experience: 0.50
+    podzol:
+      income: 6.0
+      experience: 0.50
+    rooted_dirt:
+      income: 5.0
+      experience: 0.50

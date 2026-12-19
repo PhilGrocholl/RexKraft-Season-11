@@ -1,0 +1,10 @@
+name: supporter
+permissions:
+- displayname.Supporter
+- tab.group.supporter
+- weight.390
+parents:
+- captain
+prefixes:
+- ? '&x&F&F&A&A&0&0S&x&F&F&B&4&2&0u&x&F&F&B&F&3&Fp&x&F&E&C&9&5&Fp&x&F&E&D&4&7&Fo&x&F&E&D&E&9&Er&x&F&E&E&8&B&Et&x&F&D&F&3&D&De&x&F&D&F&D&F&Dr'
+  : priority: 390

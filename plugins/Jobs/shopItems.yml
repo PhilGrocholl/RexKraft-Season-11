@@ -1,0 +1,14 @@
+Items:
+  WoodenShovel:
+    pointPrice: 1222200.0
+    Icon:
+      Id: wooden_shovel
+      Name: "&eWooden shovel"
+      HideWithoutPermission: true
+    RequiredPermission:
+    - jobs.item.shovel
+    RequiredJobLevels:
+    - Digger-5
+    PerformCommands:
+    - "msg &eThanks [player] for buying this shovel!"
+    - "give [player] wooden_shovel 1"

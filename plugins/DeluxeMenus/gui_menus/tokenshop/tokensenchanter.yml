@@ -1,0 +1,449 @@
+menu_title: '        &8&m-(*)-&8 Enchanter &m-(*)-'
+open_command:
+- tokensenchanter
+size: 54
+update_interval: 1
+items:
+  'glass_tabs':
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    display_name: '&r '
+  'inactive_tabs':
+    material: GRAY_STAINED_GLASS_PANE
+    slots:
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    display_name: '&r '
+  'active_tab':
+    material: LIME_STAINED_GLASS_PANE
+    slot: 15
+    display_name: '&r '
+  'bitcrates':
+    material: TRIPWIRE_HOOK
+    slot: 1
+    display_name: '&fCrates Keys'
+    left_click_commands:
+    - '[openguimenu] tokenscrates'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'spawners':
+    material: SPAWNER
+    slot: 2
+    display_name: '&fSpawners'
+    left_click_commands:
+    - '[openguimenu] tokensspawners'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'spawneggs':
+    material: WARDEN_SPAWN_EGG
+    slot: 3
+    display_name: '&fSpawn Eggs'
+    left_click_commands:
+    - '[openguimenu] tokensspawneggs'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'shards':
+    material: PRISMARINE_SHARD
+    slot: 5
+    display_name: '&fEnchantment Shards'
+    left_click_commands:
+    - '[openguimenu] tokensshards'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'enchanter':
+    material: ENCHANTED_BOOK
+    slot: 6
+    display_name: '&fEnchanter'
+    left_click_commands:
+    - '[openguimenu] tokensenchanter'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'others':
+    material: BARRIER
+    slot: 7
+    display_name: '&fOthers'
+    left_click_commands:
+    - '[openguimenu] tokensothers'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+
+  'common_book':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 20
+    display_name: '&e&lCommon Enchanted Book'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f1000 Tokens'
+    - '&e&l'
+    - '&6&lDescription:'
+    - '&7Right-click while holding to receive a'
+    - '&7random &7&nCommon&r&7 custom enchantment book!'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        token_check:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '1000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c1000 Tokens &fto buy &eCommon Random Book&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 1000'
+    - '[console] ae givercbook COMMON %player_name% 1'
+    - '[console] svar add tokens_commonae 1'
+    - '[console] svar add personal_tokens_commonae 1 %player_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &e1x Common Random Book &ffor &a1000 Tokens&f.'
+
+  'rare_book':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 22
+    display_name: '&b&lRare Enchanted Book'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f4000 Tokens'
+    - '&e&l'
+    - '&6&lDescription:'
+    - '&7Right-click while holding to receive a'
+    - '&7random &b&nRare&r&7 custom enchantment book!'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        token_check:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '4000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c4000 Tokens &fto buy &bRare Random Book&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 4000'
+    - '[console] ae givercbook RARE %player_name% 1'
+    - '[console] svar add tokens_rareae 1'
+    - '[console] svar add personal_tokens_rareae 1 %player_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &b1x Rare Random Book &ffor &a4000 Tokens&f.'
+
+  'legendary_book':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 24
+    display_name: '&6&lLegendary Enchanted Book'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f8000 Tokens'
+    - '&e&l'
+    - '&6&lDescription:'
+    - '&7Right-click while holding to receive a'
+    - '&7random &6&nLegendary&r&7 custom enchantment book!'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        token_check:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '8000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c8000 Tokens &fto buy &6Legendary Random Book&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 8000'
+    - '[console] ae givercbook LEGENDARY %player_name% 1'
+    - '[console] svar add tokens_legendaryae 1'
+    - '[console] svar add personal_tokens_legendaryae 1 %player_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &61x Legendary Random Book &ffor &a8000 Tokens&f.'
+
+  'black_scroll':
+    material: INK_SAC
+    amount: 1
+    slot: 37
+    display_name: '&eBlack Scroll'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f1000 Tokens'
+    - '&e&l'
+    - '&6&lDescription:'
+    - '&7Removes a random custom enchantment'
+    - '&7from an item and converts it into'
+    - '&7a &f100%&7 success book.'
+    - '&e&oDrag and drop onto item to apply.'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        token_check:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '1000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c1000 Tokens &fto buy &eBlack Scroll&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 1000'
+    - '[console] ae giveitem %player_name% blackscroll 1 100 0'
+    - '[console] svar add tokens_blackscroll 1'
+    - '[console] svar add personal_tokens_blackscroll 1 %player_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &e1x Black Scroll &ffor &a1000 Tokens&f.'
+
+  'block_tracker':
+    material: SLIME_BALL
+    amount: 1
+    slot: 38
+    display_name: '&eBlock Tracker'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f1000 Tokens'
+    - '&e&l'
+    - '&6&lDescription:'
+    - '&7Tracks blocks broken with a tool.'
+    - '&e&oDrag and drop onto a tool to apply.'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        token_check:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '1000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c1000 Tokens &fto buy &eBlock Tracker&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 1000'
+    - '[console] ae giveitem %player_name% blocktrak 1'
+    - '[console] svar add tokens_blocktracker 1'
+    - '[console] svar add personal_tokens_blocktracker 1 %player_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &e1x Block Tracker &ffor &a1000 Tokens&f.'
+
+  'mob_tracker':
+    material: SLIME_BALL
+    amount: 1
+    slot: 39
+    display_name: '&eMob Tracker'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f1000 Tokens'
+    - '&e&l'
+    - '&6&lDescription:'
+    - '&7Tracks mob kills with a weapon.'
+    - '&e&oDrag and drop onto a weapon to apply.'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        token_check:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '5000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c1000 Tokens &fto buy &eMob Tracker&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 1000'
+    - '[console] ae giveitem %player_name% mobtrak 1'
+    - '[console] svar add tokens_mobtracker 1'
+    - '[console] svar add personal_tokens_mobtracker 1 %player_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &e1x Mob Tracker &ffor &a1000 Tokens&f.'
+
+  'fish_tracker':
+    material: FIREWORK_STAR
+    amount: 1
+    slot: 41
+    display_name: '&eFish Tracker'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f1000 Tokens'
+    - '&e&l'
+    - '&6&lDescription:'
+    - '&7Tracks fish caught with a fishing rod.'
+    - '&e&oDrag and drop onto fishing rod to apply.'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        token_check:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '1000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c1000 Tokens &fto buy &eFish Tracker&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 1000'
+    - '[console] ae giveitem %player_name% fishtrak 1'
+    - '[console] svar add tokens_fishtracker 1'
+    - '[console] svar add personal_tokens_fishtracker 1 %player_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &e1x Fish Tracker &ffor &a1000 Tokens&f.'
+
+  'slot_increaser':
+    material: ENDER_EYE
+    amount: 1
+    slot: 42
+    display_name: '&eSlot Increaser'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2500 Tokens'
+    - '&e&l'
+    - '&6&lDescription:'
+    - '&7Increases custom enchantment slot limit'
+    - '&7on any piece of equipment by &a+1&7.'
+    - '&e&oDrag and drop onto equipment to apply.'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        token_check:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2500'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2500 Tokens &fto buy &eSlot Increaser&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2500'
+    - '[console] ae giveitem %player_name% slotincreaser 1'
+    - '[console] svar add tokens_slotincreaser 1'
+    - '[console] svar add personal_tokens_slotincreaser 1 %player_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &e1x Slot Increaser &ffor &a2500 Tokens&f.'
+
+  'magic_dust':
+    material: SUGAR
+    amount: 1
+    slot: 43
+    display_name: '&eMagic Dust'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f1000 Tokens'
+    - '&e&l'
+    - '&6&lDescription:'
+    - '&7Increases success rate of all'
+    - '&7types enchantment books'
+    - '&7[Common/Rare/Legendary] by &a+25%&7.'
+    - '&e&oDrag and drop onto any book to apply.'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        token_check:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '1000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c1000 Tokens &fto buy &eMagic Dust&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 1000'
+    - '[console] ae magicdust COMMON 25 %player_name%'
+    - '[console] svar add tokens_magicdust 1'
+    - '[console] svar add personal_tokens_magicdust 1 %player_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &e1x Magic Dust &ffor &a1000 Tokens&f.'
+
+  # 'common_magic_dust':
+  #   material: SUGAR
+  #   amount: 1
+  #   slot: 42
+  #   display_name: '&eCommon Magic Dust 25%'
+  #   lore:
+  #   - '&e&l'
+  #   - '&3&l*&a Cost: &f1500 Tokens'
+  #   - '&e&l'
+  #   - '&3&l*&7 Left click to buy!'
+  #   - '&e&l'
+  #   - '&7&o(( Collect Tokens through doing activities ! ))'
+  #   left_click_requirement:
+  #     requirements:
+  #       token_check:
+  #         type: '>='
+  #         input: '%excellenteconomy_balance_raw_token%'
+  #         output: '1500'
+  #         deny_commands:
+  #         - '[message] &4Tokens Shop &8> &fYou need &c1500 Tokens &fto buy &eCommon Magic Dust 25%&f.'
+  #         - '[sound] ENTITY_VILLAGER_NO 1 1'
+  #   left_click_commands:
+  #   - '[console] tokens take %cmi_user_name% 1500'
+  #   - '[console] ae magicdust COMMON 25 %player_name%'
+  #   - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &e1x Common Magic Dust 25% &ffor &a1500 Tokens&f.'
+
+  # 'rare_magic_dust':
+  #   material: SUGAR
+  #   amount: 1
+  #   slot: 43
+  #   display_name: '&eRare Magic Dust 25%'
+  #   lore:
+  #   - '&e&l'
+  #   - '&3&l*&a Cost: &f3000 Tokens'
+  #   - '&e&l'
+  #   - '&3&l*&7 Left click to buy!'
+  #   - '&e&l'
+  #   - '&7&o(( Collect Tokens through doing activities ! ))'
+  #   left_click_requirement:
+  #     requirements:
+  #       token_check:
+  #         type: '>='
+  #         input: '%excellenteconomy_balance_raw_token%'
+  #         output: '3000'
+  #         deny_commands:
+  #         - '[message] &4Tokens Shop &8> &fYou need &c3000 Tokens &fto buy &eRare Magic Dust 25%&f.'
+  #         - '[sound] ENTITY_VILLAGER_NO 1 1'
+  #   left_click_commands:
+  #   - '[console] tokens take %cmi_user_name% 3000'
+  #   - '[console] ae magicdust RARE 25 %player_name%'
+  #   - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &e1x Rare Magic Dust 25% &ffor &a3000 Tokens&f.'
+
+  # 'legendary_magic_dust':
+  #   material: SUGAR
+  #   amount: 1
+  #   slot: 44
+  #   display_name: '&eLegendary Magic Dust 25%'
+  #   lore:
+  #   - '&e&l'
+  #   - '&3&l*&a Cost: &f6000 Tokens'
+  #   - '&e&l'
+  #   - '&3&l*&7 Left click to buy!'
+  #   - '&e&l'
+  #   - '&7&o(( Collect Tokens through doing activities ! ))'
+  #   left_click_requirement:
+  #     requirements:
+  #       token_check:
+  #         type: '>='
+  #         input: '%excellenteconomy_balance_raw_token%'
+  #         output: '6000'
+  #         deny_commands:
+  #         - '[message] &4Tokens Shop &8> &fYou need &c6000 Tokens &fto buy &eLegendary Magic Dust 25%&f.'
+  #         - '[sound] ENTITY_VILLAGER_NO 1 1'
+  #   left_click_commands:
+  #   - '[console] tokens take %cmi_user_name% 6000'
+  #   - '[console] ae magicdust LEGENDARY 25 %player_name%'
+  #   - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &e1x Legendary Magic Dust 25% &ffor &a6000 Tokens&f.'

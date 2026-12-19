@@ -1,0 +1,653 @@
+menu_title: '    &8&m-(*)-&8 Boosters Shop &m-(*)-'
+open_command:
+- bitboosters
+size: 54
+update_interval: 1
+items:
+  'glass':
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 9    
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    display_name: '&r '
+  'active':
+    material: LIME_STAINED_GLASS_PANE
+    slots:
+    - 11
+    display_name: '&r '
+  'bitdisguises':
+    material: CREEPER_HEAD
+    slot: 8
+    display_name: '&fDisguises'
+    left_click_commands:
+    - '[openguimenu] bitdisguises'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitranks':
+    material: ENCHANTED_BOOK
+    slot: 0
+    display_name: '&fRanks'
+    left_click_commands:
+    - '[openguimenu] bitranks'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'    
+  'bitranksupgrades':
+    material: WRITABLE_BOOK
+    slot: 1
+    display_name: '&fRanks Upgrades'
+    left_click_commands:
+    - '[openguimenu] bitranksupgrades'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1' 
+  'bitboosters':
+    material: POTION
+    slot: 2
+    display_name: '&fBoosters'
+    left_click_commands:
+    - '[openguimenu] bitboosters'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'       
+  'bitcrates':
+    material: TRIPWIRE_HOOK
+    slot: 3
+    display_name: '&fCrates Keys'
+    left_click_commands:
+    - '[openguimenu] bitcrates'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'   
+  'bitunbtools':
+    material: DIAMOND_CHESTPLATE
+    slot: 4
+    display_name: '&fUnb Tools'
+    left_click_commands:
+    - '[openguimenu] bitunbtools'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'   
+  'bitothers':
+    material: GOLDEN_SHOVEL
+    slot: 5
+    display_name: '&fOthers'   
+    left_click_commands:
+    - '[openguimenu] bitothers'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitbattlepass':
+    material: CHEST_MINECART
+    slot: 6
+    display_name: '&fBattlepass'   
+    left_click_commands:
+    - '[openguimenu] bitbattlepass'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'    
+  'bitkits':
+    material: ENDER_CHEST
+    slot: 7
+    display_name: '&fKits'   
+    left_click_commands:
+    - '[openguimenu] bitkits'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'     
+  'link':
+    material: GOLD_BLOCK
+    slot: 49
+    display_name: '&fStore Link'
+    lore:
+    - '&e&l'
+    - '&3&l*&7 Click to purchase bits from store!'      
+    left_click_commands:
+    - '[player] storelink'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  '19':
+    material: FEATHER
+    amount: 1
+    slot: 19
+    display_name: '&c1 Day Fly All'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f150 Bits'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '150'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c150 Bits &fto buy &c1 Day Fly All&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 150'
+    - '[console] voucher give flyallone 1 %cmi_user_name%'
+    - '[console] flyboost %cmi_user_name% 1'
+    - '[console] lp group default permission settemp cmi.command.fly true 1d accumulate'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1 Day Fly All &ffor &a150 Bits&f.'
+    - '[console] discord broadcast #1137254133758439454 **🪶 FLY DONATION! 🪶** @Notifications \n Attention everyone, %cmi_user_name% has just donated for 1 Day fly for everyone. \n Everyone can enjoy the fly for next 1 Day. \n A heartfelt thank you to %cmi_user_name% for their generous contribution! Your support makes our adventures even more fantastic!'
+    - '[console] cmi broadcast &6⚡ &eAttention everyone! &6⚡ \n&a%cmi_user_name% &ehas just &adonated &efor &b1 Day of Fly &efor &aeveryone! \n&fEnjoy soaring through the skies for the next &b24 hours&f. \n&6💖 A heartfelt thank you to &a%cmi_user_name%&6 for their generous support! &fYour contribution makes our adventures even better!'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1 day fly for everyone &ffor &a150 Bits&f.'  
+  '20':
+    material: FEATHER
+    amount: 3
+    slot: 20
+    display_name: '&c3 Days Fly All'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f400 Bits'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '400'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c400 Bits &fto buy &c3 Day Fly All&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 400'
+    - '[console] voucher give flyallfive 1 %cmi_user_name%'
+    - '[console] flyboost %cmi_user_name% 3'
+    - '[console] lp group default permission settemp cmi.command.fly true 3d accumulate'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a3 Day Fly All &ffor &a400 Bits&f.'
+    - '[console] discord broadcast #1137254133758439454 **🪶 FLY DONATION! 🪶** @Notifications \n Attention everyone, %cmi_user_name% has just donated for 3 days fly for everyone. \n Everyone can enjoy the fly for next 3 days. \n A heartfelt thank you to %cmi_user_name% for their generous contribution! Your support makes our adventures even more fantastic!'
+    - '[console] cmi broadcast &6⚡ &eAttention everyone! &6⚡ \n&a%cmi_user_name% &ehas just &adonated &efor &b3 Days of Fly &efor &aeveryone! \n&fEnjoy soaring through the skies for the next &b3 days&f. \n&6💖 A heartfelt thank you to &a%cmi_user_name%&6 for their generous support! &fYour contribution makes our adventures even better!'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a3 days fly for everyone &ffor &a400 Bits&f.'  
+  '21':
+    material: FEATHER
+    amount: 7
+    slot: 21
+    display_name: '&c7 Days Fly All'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f600 Bits'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '600'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c600 Bits &fto buy &c7 Day Fly All&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 600'
+    - '[console] voucher give flyallten 1 %cmi_user_name%'
+    - '[console] flyboost %cmi_user_name% 7'
+    - '[console] lp group default permission settemp cmi.command.fly true 7d accumulate'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a7 Day Fly All &ffor &a600 Bits&f.'
+    - '[console] discord broadcast #1137254133758439454 **🪶 FLY DONATION! 🪶** @Notifications \n Attention everyone, %cmi_user_name% has just donated for 7 days fly for everyone. \n Everyone can enjoy the fly for next 7 days. \n A heartfelt thank you to %cmi_user_name% for their generous contribution! Your support makes our adventures even more fantastic!'
+    - '[console] cmi broadcast &6⚡ &eAttention everyone! &6⚡ \n&a%cmi_user_name% &ehas just &adonated &efor &b7 Days of Fly &efor &aeveryone! \n&fEnjoy soaring through the skies for the next &b7 days&f. \n&6💖 A heartfelt thank you to &a%cmi_user_name%&6 for their generous support! &fYour contribution makes our adventures even better!'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a7 days fly for everyone &ffor &a600 Bits&f.'
+  '23':
+    material: GLASS_BOTTLE
+    amount: 1
+    slot: 23
+    display_name: '&eSuper Potion 1 Day (Global)'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f200 Bits'
+    - '&3&l*&a Duration: &f24 Hours'
+    - '&e&l'
+    - '&7A powerful elixir crafted by the most skilled'
+    - '&7alchemists. When consumed it grants everyone on'
+    - '&7the server temporary effects for 24 hours'
+    - '&e&l'
+    - '&8- &fSell items using &d/sell'
+    - '&8- &fExtract enchants with &d/scavenge'
+    - '&8- &fOpen &d/anvil &fanywhere'
+    - '&8- &fAccess &d/echest &fanywhere'
+    - '&8- &fBypass &aafk&f kick timer'
+    - '&8- &e+70% &fboost for selling in &d/shop'
+    - '&8- &e+70% &fboost for &aMcMMO&f gain'
+    - '&8- &e+70% &fboost for &aJobs&f gain'
+    - '&8- &e+70% &fboost for activity'    
+    - ''
+    - '&7Activity boost will affect all rewards'
+    - '&7Shards, Tokens, Spawner Shards, Souls'
+    - '&7Bp Exp [from activity] And Infinity stones.'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '200'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c200 Bits &fto buy &eSuper Potion 1 Day All&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 200'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Super Potion 1 Day All &ffor &a200 Bits&f.'
+    - '[console] lp group default permission settemp superpotion.active true 24h accumulate'
+    - '[console] lp group default permission settemp shopguiplus.sell.hand true 24h accumulate'
+    - '[console] lp group default permission settemp shopguiplus.sell.hand.all true 24h accumulate'
+    - '[console] lp group default permission settemp shopguiplus.sell.all true 24h accumulate'
+    - '[console] lp group default permission settemp shopguiplus.pricemodifiers.super true 24h accumulate'
+    - '[console] lp group default permission settemp activity.boost.chance.super true 24h accumulate'
+    - '[console] lp group default permission settemp mcmmo.perks.xp.double.all true 24h accumulate'
+    - '[console] lp group default permission settemp jobs.boost.all.all.0.7 true 24h accumulate'
+    - '[console] lp group default permission settemp cmi.command.anvil true 24h accumulate'
+    - '[console] lp group default permission settemp cmi.command.scavenge true 24h accumulate'
+    - '[console] lp group default permission settemp cmi.command.ender true 24h accumulate'
+    - '[console] lp group default permission settemp cmi.command.afk.kickbypass true 24h accumulate'
+    - '[console] discord broadcast #1137254133758439454 **🧪 SUPER POTION FOR ALL! 🧪** @Notifications \n Big cheers to %cmi_user_name% who just donated to unlock a Super Potion Boost for **everyone**! \n Starting now, all players will enjoy a **24-hour global boost** in-game. \n Huge thanks to %cmi_user_name% for powering up the entire server — your support means the world!'
+    - '[console]  cmi broadcast &r&#8E2DE2&l🧪 &r&#9B36E2&lS&#A741E2&lU&#B34CE1&lP&#C057E1&lE&#CC62E1&lR &#D96DE1&lP&#E578E0&lO&#F183E0&lT&#FE8EE0&lI&#FF9BEB&lO&#FFA3F2&lN #8E2DE2&lA&#9B36E2&lC&#A741E2&lT&#B34CE1&lI&#C057E1&lV&#CC62E1&lA&#D96DE1&lT&#E578E0&lE&#F183E0&lD!     &r&#FFFFFF %cmi_user_name% &r&#FFD700has activated a &#FF66CCSuper Potion Boost&r&#FFD700 for &r&#ADFF2Feveryone&r&#FFD700!     &r&#7FFFD4Enjoy 24 hours of powerful buffs in-game — thanks to this amazing support!'
+    - '[console] bitssuperpotion'
+  '24':
+    material: GLASS_BOTTLE
+    amount: 3
+    slot: 24
+    display_name: '&eSuper Potion 3 Days (Global)'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f500 Bits'
+    - '&3&l*&a Duration: &f3 Days'
+    - '&e&l'
+    - '&7A powerful elixir crafted by the most skilled'
+    - '&7alchemists. When consumed it grants everyone on'
+    - '&7the server temporary effects for 3 days'
+    - '&e&l'
+    - '&8- &fSell items using &d/sell'
+    - '&8- &fExtract enchants with &d/scavenge'
+    - '&8- &fOpen &d/anvil &fanywhere'
+    - '&8- &fAccess &d/echest &fanywhere'
+    - '&8- &fBypass &aafk&f kick timer'
+    - '&8- &e+70% &fboost for selling in &d/shop'
+    - '&8- &e+70% &fboost for &aMcMMO&f gain'
+    - '&8- &e+70% &fboost for &aJobs&f gain'
+    - '&8- &e+70% &fboost for activity'    
+    - ''
+    - '&7Activity boost will affect all rewards'
+    - '&7Shards, Tokens, Spawner Shards, Souls'
+    - '&7Bp Exp [from activity] And Infinity stones.'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '500'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c500 Bits &fto buy &eSuper Potion 3 Days All&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 500'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Super Potion 3 Days All &ffor &a500 Bits&f.'
+    - '[console] lp group default permission settemp superpotion.active true 3d accumulate'
+    - '[console] lp group default permission settemp shopguiplus.sell.hand true 3d accumulate'
+    - '[console] lp group default permission settemp shopguiplus.sell.hand.all true 3d accumulate'
+    - '[console] lp group default permission settemp shopguiplus.sell.all true 3d accumulate'
+    - '[console] lp group default permission settemp shopguiplus.pricemodifiers.super true 3d accumulate'
+    - '[console] lp group default permission settemp activity.boost.chance.super true 3d accumulate'
+    - '[console] lp group default permission settemp mcmmo.perks.xp.double.all true 3d accumulate'
+    - '[console] lp group default permission settemp jobs.boost.all.all.0.7 true 3d accumulate'
+    - '[console] lp group default permission settemp cmi.command.anvil true 3d accumulate'
+    - '[console] lp group default permission settemp cmi.command.scavenge true 3d accumulate'
+    - '[console] lp group default permission settemp cmi.command.ender true 3d accumulate'
+    - '[console] lp group default permission settemp cmi.command.afk.kickbypass true 3d accumulate'
+    - '[console] discord broadcast #1137254133758439454 **🧪 SUPER POTION FOR ALL! 🧪** @Notifications \n Big cheers to %cmi_user_name% who just donated to unlock a Super Potion Boost for **everyone**! \n Starting now, all players will enjoy a **3-day global boost** in-game. \n Huge thanks to %cmi_user_name% for powering up the entire server — your support means the world!'
+    - '[console]  cmi broadcast &r&#8E2DE2&l🧪 &r&#9B36E2&lS&#A741E2&lU&#B34CE1&lP&#C057E1&lE&#CC62E1&lR &#D96DE1&lP&#E578E0&lO&#F183E0&lT&#FE8EE0&lI&#FF9BEB&lO&#FFA3F2&lN #8E2DE2&lA&#9B36E2&lC&#A741E2&lT&#B34CE1&lI&#C057E1&lV&#CC62E1&lA&#D96DE1&lT&#E578E0&lE&#F183E0&lD!     &r&#FFFFFF %cmi_user_name% &r&#FFD700has activated a &#FF66CCSuper Potion Boost&r&#FFD700 for &r&#ADFF2Feveryone&r&#FFD700!     &r&#7FFFD4Enjoy 3 days of powerful buffs in-game — thanks to this amazing support!'
+    - '[console] bitssuperpotion'
+  '25':
+    material: GLASS_BOTTLE
+    amount: 7
+    slot: 25
+    display_name: '&eSuper Potion 7 Days (Global)'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f1000 Bits'
+    - '&3&l*&a Duration: &f7 Days'
+    - '&e&l'
+    - '&7A powerful elixir crafted by the most skilled'
+    - '&7alchemists. When consumed it grants everyone on'
+    - '&7the server temporary effects for 7 days'
+    - '&e&l'
+    - '&8- &fSell items using &d/sell'
+    - '&8- &fExtract enchants with &d/scavenge'
+    - '&8- &fOpen &d/anvil &fanywhere'
+    - '&8- &fAccess &d/echest &fanywhere'
+    - '&8- &fBypass &aafk&f kick timer'
+    - '&8- &e+70% &fboost for selling in &d/shop'
+    - '&8- &e+70% &fboost for &aMcMMO&f gain'
+    - '&8- &e+70% &fboost for &aJobs&f gain'
+    - '&8- &e+70% &fboost for activity'    
+    - ''
+    - '&7Activity boost will affect all rewards'
+    - '&7Shards, Tokens, Spawner Shards, Souls'
+    - '&7Bp Exp [from activity] And Infinity stones.'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '1000'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c1000 Bits &fto buy &eSuper Potion 7 Days All&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 1000'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Super Potion 7 Days All &ffor &a1000 Bits&f.'
+    - '[console] lp group default permission settemp superpotion.active true 7d accumulate'
+    - '[console] lp group default permission settemp shopguiplus.sell.hand true 7d accumulate'
+    - '[console] lp group default permission settemp shopguiplus.sell.hand.all true 7d accumulate'
+    - '[console] lp group default permission settemp shopguiplus.sell.all true 7d accumulate'
+    - '[console] lp group default permission settemp shopguiplus.pricemodifiers.super true 7d accumulate'
+    - '[console] lp group default permission settemp activity.boost.chance.super true 7d accumulate'
+    - '[console] lp group default permission settemp mcmmo.perks.xp.double.all true 7d accumulate'
+    - '[console] lp group default permission settemp jobs.boost.all.all.0.7 true 7d accumulate'
+    - '[console] lp group default permission settemp cmi.command.anvil true 7d accumulate'
+    - '[console] lp group default permission settemp cmi.command.scavenge true 7d accumulate'
+    - '[console] lp group default permission settemp cmi.command.ender true 7d accumulate'
+    - '[console] lp group default permission settemp cmi.command.afk.kickbypass true 7d accumulate'
+    - '[console] discord broadcast #1137254133758439454 **🧪 SUPER POTION FOR ALL! 🧪** @Notifications \n Big cheers to %cmi_user_name% who just donated to unlock a Super Potion Boost for **everyone**! \n Starting now, all players will enjoy a **7-day global boost** in-game. \n Huge thanks to %cmi_user_name% for powering up the entire server — your support means the world!'
+    - '[console]  cmi broadcast &r&#8E2DE2&l🧪 &r&#9B36E2&lS&#A741E2&lU&#B34CE1&lP&#C057E1&lE&#CC62E1&lR &#D96DE1&lP&#E578E0&lO&#F183E0&lT&#FE8EE0&lI&#FF9BEB&lO&#FFA3F2&lN #8E2DE2&lA&#9B36E2&lC&#A741E2&lT&#B34CE1&lI&#C057E1&lV&#CC62E1&lA&#D96DE1&lT&#E578E0&lE&#F183E0&lD!     &r&#FFFFFF %cmi_user_name% &r&#FFD700has activated a &#FF66CCSuper Potion Boost&r&#FFD700 for &r&#ADFF2Feveryone&r&#FFD700!     &r&#7FFFD4Enjoy 7 days of powerful buffs in-game — thanks to this amazing support!'
+    - '[console] bitssuperpotion'
+# '32':
+#   material: TRIPWIRE_HOOK
+#   amount: 1
+#   slot: 32
+#   display_name: '&c1x Cosmetics Key All'
+#   lore:
+#   - '&e&l'
+#   - '&3&l*&a Cost: &f150 Bits'
+#   - '&e&l'
+#   - '&3&l*&7 Left click to buy!'
+#   - '&e&l'
+#   - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+#   left_click_requirement:
+#     requirements:
+#       anything_here:
+#         type: '>='
+#         input: '%excellenteconomy_balance_raw_bit%'
+#         output: '150'
+#         deny_commands:
+#         - '[message] &4Bits Shop &8> &fYou need &c150 Bits &fto buy &c1x Cosmetics Key All&f.'
+#         - '[sound] ENTITY_VILLAGER_NO 1 1'
+#   left_click_commands:
+#   - '[console] bits take %cmi_user_name% 150'
+#   - '[console] crate give p cosmetics 1 %cmi_user_name%'
+#   - '[console] keyallannounce %cmi_user_name% Cosmetics'
+#   - '[console] discordcosmeticskeyall %cmi_user_name%'
+#   - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Cosmetics Key All &ffor &a150 Bits&f.' 
+#   - '[console] discord broadcast #1137254133758439454 **🔑 COSMETICS KEY ALL DONATION! 🔑** @Notifications \n Attention everyone, %cmi_user_name% has just donated for Cosmetics Key All for everyone. \n Get ready to claim it in-game in next 10 minutes. When the time hits zero, Everyone online will recive the Cosmetics crate key. \n A heartfelt thank you to %cmi_user_name% for their generous contribution! Your support makes our adventures even more fantastic!'
+  '29':
+    material: TRIPWIRE_HOOK
+    amount: 1
+    slot: 30
+    display_name: '&c1x Spawner Key All'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f400 Bits'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '400'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c400 Bits &fto buy &c1x Spawner Key All&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 400'
+    - '[console] cratekey give %cmi_user_name% Spawner 1'
+    - '[console] keyallannounce %cmi_user_name% Spawner'
+    - '[console] discordspawnerkeyall %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Spawner Key All &ffor &a400 Bits&f.'
+    - '[console] discord broadcast #1137254133758439454 **🔑 SPAWNER KEY ALL DONATION! 🔑** @Notifications \n Attention everyone, %cmi_user_name% has just donated for Spawner Key All for everyone. \n Get ready to claim it in-game in next 10 minutes. When the time hits zero, Everyone online will recive the spawner crate key. \n A heartfelt thank you to %cmi_user_name% for their generous contribution! Your support makes our adventures even more fantastic!'
+#  '30':
+#    material: TRIPWIRE_HOOK
+#    amount: 1
+#    slot: 32
+#    display_name: '&c1x Atomic Key All'
+#    lore:
+#    - '&e&l'
+#    - '&3&l*&a Cost: &f300 Bits'
+#    - '&e&l'
+#    - '&3&l*&7 Left click to buy!'
+#    - '&e&l'
+#    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+#    left_click_requirement:
+#      requirements:
+#        anything_here:
+#          type: '>='
+#          input: '%excellenteconomy_balance_raw_bit%'
+#          output: '300'
+#          deny_commands:
+#          - '[message] &4Bits Shop &8> &fYou need &c300 Bits &fto buy &c1x Atomic Key All&f.'
+#          - '[sound] ENTITY_VILLAGER_NO 1 1'
+#    left_click_commands:
+#    - '[console] bits take %cmi_user_name% 300'
+#    - '[console] crate key give %cmi_user_name% atomic 1'
+#    - '[console] keyallannounce %cmi_user_name% Atomic'
+#    - '[console] discordkeyall %cmi_user_name%'
+#    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Atomic Key All &ffor &a300 Bits&f.'
+#    - '[console] discord broadcast #1137254133758439454 **🔑 ATOMIC KEY ALL DONATION! 🔑** @Notifications \n Attention everyone, %cmi_user_name% has just donated for Atomic Key All for everyone. \n Get ready to claim it in-game in next 10 minutes. When the time hits zero, Everyone online will recive the Atomic crate key. \n A heartfelt thank you to %cmi_user_name% for their generous contribution! Your support makes our adventures even more fantastic!'
+  '32':
+    material: BARREL
+    amount: 1
+    slot: 31
+    display_name: '&dDrop Party Pack'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f400 Bits'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&eThis will add following items into /dropparty'
+    - '&efor everyone to enjoy at later &eSaturday Event'
+    - ''
+    - '&f+ 100x &aVote Keys'
+    #- '&f+ 10x &dAtomic Keys'
+    - '&f+ 20x &eSpawner Keys'
+    - '&f+ 16x &bRandom Spawners Box'
+    - '&f+ 128x &9Random Common Crates'
+    - '&f+ 16x &6Boxes of Goodies'
+    - '&f+ 64x &eLucky Blocks'
+    - '&f+ 50x &fCommon Shards'
+    - '&f+ 10x &aCommon Enchant Books'
+    - '&f+ 10x &9Rare Enchant Books'
+    - '&f+ 10x &6Legendary Enchant Books'
+    - '&f+ 10x &7Chunk Collectors'
+    - '&f+ 384x &6Gold Blocks'
+    - '&f+ 384x &cCopper Blocks'
+    - '&f+ 384x &7Iron Blocks'    
+    - '&e&l'
+    - '&7&o(( Adds bonus rewards to the Saturday Drop Party! ))'
+    - '&7&o(( Everyone benefits when you donate! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '300'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c400 Bits &fto buy the &dDrop Party Pack&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 300'
+    #- '[console] voucher give droppartykeys 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought a &dDrop Party Pack &ffor &a300 Bits&f.'
+    - '[console] discord broadcast #1137254133758439454 **🎁 DROP PARTY PACK DONATION! 🎁** @Notifications \n Huge shoutout to %cmi_user_name% for donating a Drop Party Pack! \n A massive drop full of rewards has been added to the next Saturday Event. \n Thank you, %cmi_user_name%, for making the community experience even more exciting!'
+    - '[console] cmi broadcast &6&l🎉 Community Purchase 🎉\n&a%cmi_user_name% &fjust purchased a &dDrop Party Package&f! &7Thank you for helping keep RexKraft growing.'
+#    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought a &dDrop Party Pack &ffor &a400 Bits&f. Everyone will enjoy it during the next Saturday event!'
+
+#  '33':
+#    material: POTION
+#    amount: 1
+#    slot: 33
+#    display_name: '&eSuper Potion 1 Day (Global)'
+#    lore:
+#    - '&e&l'
+#    - '&3&l*&a Cost: &f200 Bits'
+#    - '&3&l*&a Duration: &f24 Hours'
+#    - '&e&l'
+#    - '&7A powerful elixir crafted by the most skilled'
+#    - '&7alchemists. When consumed it grants everyone on'
+#    - '&7the server temporary effects for 24 hours'
+#    - '&e&l'
+#    - '&8- &fSell items using &d/sell'
+#    - '&8- &fExtract enchants with &d/scavenge'
+#    - '&8- &fOpen &d/anvil &fanywhere'
+#    - '&8- &fAccess &d/echest &fanywhere'
+#    - '&8- &fBypass &aafk&f kick timer'
+#    - '&8- &e+70% &fboost for selling in &d/shop'
+#    - '&8- &e+70% &fboost for &aShards&f gain'
+#    - '&8- &e+70% &fboost for &atokens&f gain'
+#    - '&8- &e+70% &fboost for &aMcMMO&f gain'
+#    - '&8- &e+70% &fboost for &aJobs&f gain'
+#    - '&e&l'
+#    - '&3&l*&7 Left click to buy!'
+#    - '&e&l'
+#    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+#    left_click_requirement:
+#      requirements:
+#        anything_here:
+#          type: '>='
+#          input: '%excellenteconomy_balance_raw_bit%'
+#          output: '200'
+#          deny_commands:
+#          - '[message] &4Bits Shop &8> &fYou need &c200 Bits &fto buy &eSuper Potion All&f.'
+#          - '[sound] ENTITY_VILLAGER_NO 1 1'
+#    left_click_commands:
+#    - '[console] bits take %cmi_user_name% 200'
+#    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Super Potion All &ffor &a200 Bits&f.'
+#    - '[console] lp group default permission settemp superpotion.active true 24h accumulate'
+#    - '[console] lp group default permission settemp shopguiplus.sell.hand true 24h accumulate'
+#    - '[console] lp group default permission settemp shopguiplus.sell.hand.all true 24h accumulate'
+#    - '[console] lp group default permission settemp shopguiplus.sell.all true 24h accumulate'
+#    - '[console] lp group default permission settemp shopguiplus.pricemodifiers.super true 24h accumulate'
+#    - '[console] lp group default permission settemp activity.boost.chance.super true 24h accumulate'
+#    - '[console] lp group default permission settemp mcmmo.perks.xp.double.all true 24h accumulate'
+#    - '[console] lp group default permission settemp jobs.boost.all.all.0.7 true 24h accumulate'
+#    - '[console] lp group default permission settemp cmi.command.anvil true 24h accumulate'
+#    - '[console] lp group default permission settemp cmi.command.scavenge true 24h accumulate'
+#    - '[console] lp group default permission settemp cmi.command.ender true 24h accumulate'
+#    - '[console] lp group default permission settemp cmi.command.afk.kickbypass true 24h accumulate'
+#    - '[console] discord broadcast #1137254133758439454 **🧪 SUPER POTION FOR ALL! 🧪** @Notifications \n Big cheers to %cmi_user_name% who just donated to unlock a Super Potion Boost for **everyone**! \n Starting now, all players will enjoy a **24-hour global boost** in-game. \n Huge thanks to %cmi_user_name% for powering up the entire server — your support means the world!'
+#    - '[console]  cmi broadcast &r&#8E2DE2&l🧪 &r&#9B36E2&lS&#A741E2&lU&#B34CE1&lP&#C057E1&lE&#CC62E1&lR &#D96DE1&lP&#E578E0&lO&#F183E0&lT&#FE8EE0&lI&#FF9BEB&lO&#FFA3F2&lN #8E2DE2&lA&#9B36E2&lC&#A741E2&lT&#B34CE1&lI&#C057E1&lV&#CC62E1&lA&#D96DE1&lT&#E578E0&lE&#F183E0&lD!     &r&#FFFFFF %cmi_user_name% &r&#FFD700has activated a &#FF66CCSuper Potion Boost&r&#FFD700 for &r&#ADFF2Feveryone&r&#FFD700!     &r&#7FFFD4Enjoy 24 hours of powerful buffs in-game — thanks to this amazing support!'
+#    - '[console] bitssuperpotion'
+
+#  '38':
+#    material: DRAGON_BREATH
+#    amount: 1
+#    slot: 38
+#    display_name: '&cSmall Dropparty'
+#    lore:
+#    - '&e&l'
+#    - '&3&l*&a Cost: &f75 Bits'
+#    - '&3&l*&a Amount Of items: &f15'
+#    - '&e&l'
+#    - '&3&l*&7 Left click to buy!'
+#    - '&e&l'
+#    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+#    left_click_requirement:
+#      requirements:
+#        anything_here:
+#          type: '>='
+#          input: '%excellenteconomy_balance_raw_bit%'
+#          output: '75'
+#          deny_commands:
+#          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cSmall Dropparty&f.'
+#          - '[sound] ENTITY_VILLAGER_NO 1 1'
+#    left_click_commands:
+#    - '[console] bits take %cmi_user_name% 75'
+#    - '[console] dropparty start small'
+#    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &aSmall Dropparty &ffor &a75 Bits&f.'
+#  '39':
+#    material: DRAGON_BREATH
+#    amount: 1
+#    slot: 39
+#    display_name: '&cMedium Dropparty'
+#    lore:
+#    - '&e&l'
+#    - '&3&l*&a Cost: &f150 Bits'
+#    - '&3&l*&a Amount Of items: &f30'
+#    - '&e&l'
+#    - '&3&l*&7 Left click to buy!'
+#    - '&e&l'
+#    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+#    left_click_requirement:
+#      requirements:
+#        anything_here:
+#          type: '>='
+#          input: '%excellenteconomy_balance_raw_bit%'
+#          output: '150'
+#          deny_commands:
+#          - '[message] &4Bits Shop &8> &fYou need &c150 Bits &fto buy &cMedium Dropparty&f.'
+#          - '[sound] ENTITY_VILLAGER_NO 1 1'
+#    left_click_commands:
+#    - '[console] bits take %cmi_user_name% 150'
+#    - '[console] dropparty start medium'
+#    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &aMedium Dropparty &ffor &a150 Bits&f.'
+#  '41':
+#    material: DRAGON_BREATH
+#    amount: 1
+#    slot: 41
+#    display_name: '&cBig Dropparty'
+#    lore:
+#    - '&e&l'
+#    - '&3&l*&a Cost: &f250 Bits'
+#    - '&3&l*&a Amount Of items: &f50'
+#    - '&e&l'
+#    - '&3&l*&7 Left click to buy!'
+#    - '&e&l'
+#    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+#    left_click_requirement:
+#      requirements:
+#        anything_here:
+#          type: '>='
+#          input: '%excellenteconomy_balance_raw_bit%'
+#          output: '250'
+#          deny_commands:
+#          - '[message] &4Bits Shop &8> &fYou need &c250 Bits &fto buy &cBig Dropparty&f.'
+#          - '[sound] ENTITY_VILLAGER_NO 1 1'
+#    left_click_commands:
+#    - '[console] bits take %cmi_user_name% 250'
+#    - '[console] dropparty start big'
+#    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &aBig Dropparty &ffor &a250 Bits&f.'
+#  '42':
+#    material: DRAGON_BREATH
+#    amount: 1
+#    slot: 42
+#    display_name: '&cLarge Dropparty'
+#    lore:
+#    - '&e&l'
+#    - '&3&l*&a Cost: &f500 Bits'
+#    - '&3&l*&a Amount Of items: &f100'
+#    - '&e&l'
+#    - '&3&l*&7 Left click to buy!'
+#    - '&e&l'
+#    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+#    left_click_requirement:
+#      requirements:
+#        anything_here:
+#          type: '>='
+#          input: '%excellenteconomy_balance_raw_bit%'
+#          output: '500'
+#          deny_commands:
+#          - '[message] &4Bits Shop &8> &fYou need &c500 Bits &fto buy &cLarge Dropparty&f.'
+#          - '[sound] ENTITY_VILLAGER_NO 1 1'
+#    left_click_commands:
+#    - '[console] bits take %cmi_user_name% 500'
+#    - '[console] dropparty start large'
+#    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &aLarge Dropparty &ffor &a500 Bits&f.'

@@ -1,0 +1,797 @@
+name: default
+permissions:
+- perk.antidrop:
+    value: false
+    context:
+      world:
+      - frosty_01
+      - frosty_02
+      - haunted_01
+      - haunted_02
+      - skeleton_01
+      - skeleton_02
+      - spider_01
+      - spider_02
+      - zombie_01
+      - zombie_02
+- cmi.keepexp:
+    value: true
+    context:
+      world:
+      - buildevents
+      - dragon
+      - dungeons
+      - events
+      - halloween
+      - res_end
+      - res_nether
+      - res_world
+      - spawn
+- cmi.keepinventory:
+    value: true
+    context:
+      world:
+      - buildevents
+      - dragon
+      - dungeons
+      - events
+      - halloween
+      - res_end
+      - res_nether
+      - res_world
+      - spawn
+- cmi.teleport.with.*:
+    value: false
+    context:
+      world:
+      - dragon
+      - dungeons
+      - halloween
+      - spawn
+- cmi.command.fly:
+    value: false
+    context:
+      world:
+      - dragon
+      - dungeons
+      - halloween
+      - spawn
+- cmi.command.flyc:
+    value: false
+    context:
+      world:
+      - dragon
+      - dungeons
+      - halloween
+      - spawn
+- cmi.command.jump:
+    value: false
+    context:
+      world:
+      - dungeons
+      - halloween
+      - spawn
+- cmi.command.near:
+    value: false
+    context:
+      world:
+      - dungeons
+      - halloween
+      - spawn
+- cmi.command.top:
+    value: false
+    context:
+      world:
+      - dungeons
+      - halloween
+      - spawn
+- cmi.command.sit:
+    value: false
+    context:
+      world:
+      - dungeons
+      - halloween
+- cmi.armorstand.*:
+    value: false
+    context:
+      world: spawn
+- ability.nightvision:
+    value: true
+    context:
+      world: spawn
+- cmi.armorstand:
+    value: false
+    context:
+      world: spawn
+- cmi.command.armorstand:
+    value: false
+    context:
+      world: spawn
+- cmi.command.dispose:
+    value: true
+    context:
+      world: spawn
+- essentials.sit:
+    value: true
+    context:
+      world: spawn
+- pvptoggle.allow:
+    value: false
+    context:
+      world: spawn
+- shopguiplus.sell.all:
+    value: true
+    context:
+      world: spawn
+- cmi.command.fly:
+    value: true
+    context:
+      world: events
+- discordlinked.daily.reward:
+    value: true
+    context:
+      discordsrv:linked: 'true'
+- cmi.kit.nitro:
+    value: true
+    context:
+      discordsrv:boosting: 'true'
+- deluxetags.tag.nitro:
+    value: true
+    context:
+      discordsrv:boosting: 'true'
+- nitroboosted.daily.reward:
+    value: true
+    context:
+      discordsrv:boosting: 'true'
+- displayname.Captive
+- weekend.doublerewards:
+    value: true
+    expiry: 1797811200
+- cmi.command.fly:
+    value: true
+    expiry: 1797921033
+- activity.boost.chance.super:
+    value: true
+    expiry: 1798383095
+- cmi.command.afk.kickbypass:
+    value: true
+    expiry: 1798383095
+- cmi.command.anvil:
+    value: true
+    expiry: 1798383095
+- cmi.command.ender:
+    value: true
+    expiry: 1798383095
+- cmi.command.scavenge:
+    value: true
+    expiry: 1798383095
+- jobs.boost.all.all.0.7:
+    value: true
+    expiry: 1798383095
+- mcmmo.perks.xp.double.all:
+    value: true
+    expiry: 1798383095
+- shopguiplus.pricemodifiers.super:
+    value: true
+    expiry: 1798383095
+- shopguiplus.sell.all:
+    value: true
+    expiry: 1798383095
+- shopguiplus.sell.hand:
+    value: true
+    expiry: 1798383095
+- shopguiplus.sell.hand.all:
+    value: true
+    expiry: 1798383095
+- superpotion.active:
+    value: true
+    expiry: 1798383095
+- cmi.command.point.*
+- cmi.command.ride.*
+- cmi.teleport.with.*
+- crazycrates.command.players.*
+- excellentcrates.keys.bypass.*:
+    value: false
+- excellentshop.auction.command.*
+- exstorage.command.player.*
+- exstorage.player.command.*
+- arm.member.*
+- deluxemenus.menu.*
+- jobs.join.*
+- mcmmo.ability.*
+- mcmmo.party.*
+- safarinet.release.*
+- serversigns.use.*
+- shopguiplus.shops.*
+- sm.streamer.*
+- VotingPlugin.Commands.Vote.GUI
+- VotingPlugin.Commands.Vote.GivePoints
+- VotingPlugin.Commands.Vote.Party
+- VotingPlugin.Commands.Vote.Shop:
+    value: false
+- VotingPlugin.Player
+- achievements.fishing
+- achievements.guide
+- achievements.mining
+- adventcalendar.open
+- ae.alchemist
+- ae.enchanter
+- ae.tinkerer
+- ajleaderboards.dontupdate.servervariables_value_jump:
+    value: false
+- artmap.artist
+- artmap.menu
+- auctionhouse.auctions.3
+- auctions.command.bid
+- auctions.command.start
+- azlagor.command.lfarm.sell
+- battlepass.use
+- besttools.refill
+- besttools.use
+- betterprofiles.view.command
+- bukkit.command.help:
+    value: false
+- bukkit.command.plugins:
+    value: false
+- bukkit.command.rambar
+- bukkit.command.tpsbar
+- bukkit.command.version:
+    value: false
+- chatcontrol.command.channels
+- chatcontrol.command.channels.join
+- chatcontrol.command.ignore
+- chatcontrol.command.ignore.list
+- chatcontrol.command.message
+- chatcontrol.command.reply
+- chatcontrol.command.tell
+- chatcontrol.command.toggle
+- chatcontrol.command.toggle.chat
+- chatcontrol.command.toggle.death
+- chatcontrol.command.toggle.me
+- chatcontrol.command.toggle.pm
+- chatcontrol.command.togglebroadcast
+- chestsort.use
+- chunkcollector.use
+- cluescrolls.command.chest
+- cmi.anvil.itemrename.bypass
+- cmi.bungee.publicmessage.test
+- cmi.bungee.publicmessages.blue
+- cmi.bungee.publicmessages.creative
+- cmi.bungee.publicmessages.hardcore
+- cmi.bungee.publicmessages.orange
+- cmi.bungee.publicmessages.pink:
+    value: false
+- cmi.bungee.publicmessages.purple
+- cmi.bungee.publicmessages.skyblock:
+    value: false
+- cmi.bungee.publicmessages.staff
+- cmi.bungee.publicmessages.test:
+    value: false
+- cmi.bungee.publicmessages.white
+- cmi.chat.head
+- cmi.chat.sprite
+- cmi.colors.nickname.black:
+    value: false
+- cmi.colors.nickname.bold:
+    value: false
+- cmi.colors.nickname.italic:
+    value: false
+- cmi.colors.nickname.magic:
+    value: false
+- cmi.colors.nickname.strike:
+    value: false
+- cmi.colors.nickname.strikethrough:
+    value: false
+- cmi.colors.nickname.uline:
+    value: false
+- cmi.colors.nickname.underline:
+    value: false
+- cmi.colors.publicmessage.black:
+    value: false
+- cmi.colors.publicmessage.bold:
+    value: false
+- cmi.colors.publicmessage.italic:
+    value: false
+- cmi.colors.publicmessage.magic:
+    value: false
+- cmi.colors.publicmessage.strike:
+    value: false
+- cmi.colors.publicmessage.strikethrough:
+    value: false
+- cmi.colors.publicmessage.uline:
+    value: false
+- cmi.colors.publicmessage.underline:
+    value: false
+- cmi.command.afk.auto
+- cmi.command.afk.kickOutIn.3600
+- cmi.command.afkcheck
+- cmi.command.armorstand.arms
+- cmi.command.armorstand.body
+- cmi.command.armorstand.glow
+- cmi.command.armorstand.head
+- cmi.command.armorstand.interactable:
+    value: false
+- cmi.command.armorstand.invulnerable:
+    value: false
+- cmi.command.armorstand.leftarm
+- cmi.command.armorstand.leftleg
+- cmi.command.armorstand.name
+- cmi.command.armorstand.plate
+- cmi.command.armorstand.pos
+- cmi.command.armorstand.renaming
+- cmi.command.armorstand.rightarm
+- cmi.command.armorstand.rightleg
+- cmi.command.armorstand.torso
+- cmi.command.armorstand.updateitems
+- cmi.command.armorstand.visible
+- cmi.command.back
+- cmi.command.balance
+- cmi.command.balance.others
+- cmi.command.baltop
+- cmi.command.charges
+- cmi.command.chat
+- cmi.command.chat.create
+- cmi.command.chat.create.private
+- cmi.command.checkexp
+- cmi.command.colorlimits
+- cmi.command.colorpicker
+- cmi.command.colors
+- cmi.command.counter
+- cmi.command.counter.autojoin
+- cmi.command.cplaytime
+- cmi.command.dback
+- cmi.command.dispose
+- cmi.command.donate
+- cmi.command.donate.accept
+- cmi.command.donate.send
+- cmi.command.flightcharge
+- cmi.command.fly.safelogin
+- cmi.command.flyc
+- cmi.command.helpop
+- cmi.command.home
+- cmi.command.homes
+- cmi.command.ignore
+- cmi.command.iteminfo
+- cmi.command.list
+- cmi.command.mail
+- cmi.command.money
+- cmi.command.msg
+- cmi.command.near
+- cmi.command.options
+- cmi.command.options.acceptingmoney
+- cmi.command.options.acceptingpm
+- cmi.command.options.acceptingtpa
+- cmi.command.options.chatbubble
+- cmi.command.options.deathmessages
+- cmi.command.options.tagsound
+- cmi.command.options.visibleholograms
+- cmi.command.pay
+- cmi.command.paytoggle
+- cmi.command.ping
+- cmi.command.playtime
+- cmi.command.playtime.others
+- cmi.command.playtimetop
+- cmi.command.point
+- cmi.command.prewards
+- cmi.command.realname
+- cmi.command.recipe
+- cmi.command.recipe.admin:
+    value: false
+- cmi.command.removehome
+- cmi.command.repaircost
+- cmi.command.reply
+- cmi.command.ride
+- cmi.command.rt
+- cmi.command.rtp
+- cmi.command.scavenge
+- cmi.command.seen
+- cmi.command.server
+- cmi.command.server.creative
+- cmi.command.server.lobby
+- cmi.command.servertime
+- cmi.command.sethome
+- cmi.command.sethome.3
+- cmi.command.sethome.iconpicker
+- cmi.command.sethome.overwrite
+- cmi.command.shakeitoff
+- cmi.command.silence
+- cmi.command.sit.stairs
+- cmi.command.solve
+- cmi.command.spawn
+- cmi.command.stats
+- cmi.command.toggle
+- cmi.command.toggleshiftedit
+- cmi.command.tpa
+- cmi.command.tpaccept
+- cmi.command.tpahere
+- cmi.command.tpbypass
+- cmi.command.tpdeny
+- cmi.command.tps
+- cmi.command.votes
+- cmi.command.votetop
+- cmi.command.warp
+- cmi.command.wild
+- cmi.customalias.resource
+- cmi.customalias.rtp
+- cmi.customalias.warps
+- cmi.customalias.wild
+- cmi.deathlocation
+- cmi.dropspawner
+- cmi.dropspawner.axolotl
+- cmi.dropspawner.cat
+- cmi.dropspawner.chicken
+- cmi.dropspawner.cow
+- cmi.dropspawner.creeper
+- cmi.dropspawner.drowned
+- cmi.dropspawner.enderman
+- cmi.dropspawner.endermite
+- cmi.dropspawner.fox
+- cmi.dropspawner.ghast
+- cmi.dropspawner.glow_squid
+- cmi.dropspawner.goat
+- cmi.dropspawner.guardian
+- cmi.dropspawner.hoglin
+- cmi.dropspawner.husk
+- cmi.dropspawner.iron_golem
+- cmi.dropspawner.llama
+- cmi.dropspawner.mooshroom_cow
+- cmi.dropspawner.mule
+- cmi.dropspawner.mushroom_cow
+- cmi.dropspawner.ocelot
+- cmi.dropspawner.panda
+- cmi.dropspawner.parrot
+- cmi.dropspawner.phantom
+- cmi.dropspawner.pig
+- cmi.dropspawner.piglin
+- cmi.dropspawner.piglin_brute
+- cmi.dropspawner.pillager
+- cmi.dropspawner.polar_bear
+- cmi.dropspawner.pufferfish
+- cmi.dropspawner.rabbit
+- cmi.dropspawner.ravager
+- cmi.dropspawner.sheep
+- cmi.dropspawner.slime
+- cmi.dropspawner.snow_golem
+- cmi.dropspawner.snowman
+- cmi.dropspawner.squid
+- cmi.dropspawner.stray
+- cmi.dropspawner.trader_llama
+- cmi.dropspawner.tropical_fish
+- cmi.dropspawner.turtle
+- cmi.dropspawner.vindicator
+- cmi.dropspawner.wandering_trader
+- cmi.dropspawner.witch
+- cmi.dropspawner.wither_skeleton
+- cmi.dropspawner.wolf
+- cmi.dropspawner.zoglin
+- cmi.dropspawner.zombified_piglin
+- cmi.dropspawner.zombifiedpiglin
+- cmi.elevator.create
+- cmi.elevator.use
+- cmi.fullserver.bypass
+- cmi.informDurability
+- cmi.interactivesign.pwarp
+- cmi.inventoryhat:
+    value: false
+- cmi.kit.*.preview
+- cmi.kit.claim
+- cmi.kit.starter
+- cmi.placespawner
+- cmi.prewards.notification
+- cmi.publicmessage.blue
+- cmi.publicmessage.skyblock
+- cmi.randomteleport.world
+- cmi.signs.shiftedit
+- cmi.spawners.charge.default
+- cmi.tag.color
+- cmi.teleport.with.boat:
+    value: false
+- cmi.teleport.with.cat
+- cmi.teleport.with.dog
+- cmi.teleport.with.horse
+- cmi.teleport.with.wolf
+- coinsengine.command.currency.balance
+- coinsengine.command.currency.send
+- coinsengine.command.currency.top
+- combatpets.command.collection
+- combatpets.command.rename
+- combatpets.command.revive
+- communityquests.donate
+- communityquests.rewards
+- communityquests.view
+- corearena.class.arsenal_kit
+- corearena.class.defender_kit
+- corearena.class.rangers_arsenal
+- corearena.command.join.pillage_kingdom
+- corearena.command.join.sands_of_eternity
+- corearena.command.leave
+- coreprotect.inspect
+- coreprotect.lookup.near
+- crazyauctions.bid.3
+- crazyauctions.sell.3
+- crazycrates.access
+- crazycrates.menu
+- crazycrates.preview
+- customcommands.access.condenseall
+- custommessage.access.default
+- custommessage.access.login0
+- custommessage.access.login22
+- custommessage.access.logout0
+- custommessage.active.login0
+- custommessage.active.logout0
+- delivery.access
+- deluxemenus.menu
+- deluxemenus.menu.vote
+- deluxemenus.open
+- deluxetags.gui
+- deluxetags.list
+- deluxetags.list.all
+- deluxetags.select
+- deluxevouchers.claim
+- deluxmenus.menus
+- discordsrv.unlink
+- drchat.earnchatmoney
+- drmap.place
+- dropparty.player
+- dropparty.use:
+    value: false
+- drsleep.nosleep
+- drsleep.preventsleep
+- dungeons.play
+- dungeons.player
+- elevator.commands.help
+- elevator.commands.list
+- elevator.use
+- events.use
+- excellentcrates.keys.bypass:
+    value: false
+- excellentcrates.keys.command.giveall.included
+- excellenteconomy.command.currency.balance
+- excellenteconomy.command.currency.send
+- excellenteconomy.command.currency.top
+- excellentquests.command.battlepass
+- excellentquests.command.milestones
+- excellentquests.command.quests
+- excellentshop.chestshop.command.browse
+- excellentshop.chestshop.command.open
+- excellentshop.chestshop.create
+- excellentshop.chestshop.remove
+- excellentshop.virtual.command.open
+- excellentshop.virtual.command.sellall
+- excellentshop.virtual.command.sellhand
+- excellentshop.virtual.command.sellhandall
+- excellentshop.virtual.command.sellmenu
+- excellentshop.virtual.command.shop
+- exstorage.command.allow
+- exstorage.command.filter
+- exstorage.command.open
+- exstorage.command.open.filter
+- exstorage.command.toggle
+- ezauctions.auction
+- ezauctions.auction.cancel
+- ezauctions.auction.ignore
+- ezauctions.auction.ignore.player
+- ezauctions.auction.spam
+- ezauctions.auction.start
+- ezauctions.bid
+- fastplace.use
+- featherboard.group.pyro
+- featherboard.group.toggled
+- featherboard.gui
+- featherboard.toggle
+- finditem.shoptp
+- finditem.use
+- gpflags.bypass.fly
+- gpflags.command.listclaimflags
+- gpflags.command.unsetclaimflag
+- gpflags.listclaimflags
+- gpflags.listflags
+- gpflags.setflag
+- gpflags.unsetflag
+- griefprevention.user.claim.command.trust.access
+- griefprevention.user.claim.command.trust.build
+- griefprevention.user.claim.command.trust.container
+- griefprevention.user.claim.command.trust.list
+- griefprevention.user.claim.command.trust.permission
+- griefprevention.user.claim.command.trust.remove
+- griefprevention.visualizenearbyclaims
+- headdb.allow.buy
+- headdb.open
+- hopper.untrust
+- idisguise.mob
+- interactivechat.module.enderchest
+- interactivechat.module.inventory
+- interactivechat.module.item
+- jobs.access
+- jobs.command.browse
+- jobs.command.info
+- jobs.command.join
+- jobs.command.leave
+- jobs.command.leaveall
+- jobs.command.shop:
+    value: false
+- jobs.command.stats
+- jobs.command.toggle
+- jobs.command.top
+- jobs.nearspawner.-0.66
+- jobs.use
+- leaderboard.use
+- libsdisguises.seecmd.disguise
+- libsdisguises.seecmd.undisguise
+- libsdisguises.seecmd.viewself
+- libsdisguises.undisguise
+- max_view_distance.10
+- mcmmo.ability.fishing:
+    value: false
+- mcmmo.commands.mcrank
+- mcmmo.commands.mcstats
+- mcmmo.commands.mctop
+- mcmmo.motd:
+    value: false
+- mcmmo.party
+- mcmmo.statistics.acces
+- mcpets.use
+- minecraft.command.me:
+    value: false
+- minertrack.bypass
+- multiverse.access.resource_nether
+- multiverse.access.resource_the_end
+- multiverse.access.resource_world
+- multiverse.access.spawn
+- multiverse.access.world
+- multiverse.access.world_nether
+- multiverse.access.world_the_end
+- mypet.command.info
+- mypet.command.list
+- mypet.command.name
+- mypet.command.store
+- mypet.command.switch
+- mypet.extended.behavior
+- mypet.extended.behavior.friendly
+- mypet.petstorage.limit.10
+- mypet.shop.access.all
+- mypet.shop.access.babies
+- mypet.skilltree
+- mypet.skilltree.all
+- norder.menu
+- oraxen.emoji.heart
+- paper.antixray.bypass:
+    value: false
+- perks.use
+- plan.ingame:
+    value: false
+- plan.ingame.other:
+    value: false
+- plan.ingame.self:
+    value: false
+- plan.json.other:
+    value: false
+- plan.json.self:
+    value: false
+- plan.player.other:
+    value: false
+- plan.player.self:
+    value: false
+- plan.register.other:
+    value: false
+- plan.register.self:
+    value: false
+- plan.unregister.self:
+    value: false
+- plhide.group.default
+- plhide.group.whitelist
+- pvptoggle.allow
+- pw.amount.1
+- pw.ban
+- pw.category
+- pw.category.Misc
+- pw.category.Towns
+- pw.category.grinders
+- pw.category.shops
+- pw.category.towns
+- pw.cost
+- pw.desc
+- pw.desc.color
+- pw.favourite
+- pw.icon
+- pw.limit.1
+- pw.lock
+- pw.open
+- pw.password
+- pw.rate
+- pw.remove
+- pw.rename
+- pw.reset
+- pw.warp
+- pwarp.movewarp
+- pwarp.private
+- pyrofarming.command.friends
+- quest.command
+- quests.command
+- quickshop.browse:
+    value: false
+- quickshop.create.buy
+- quickshop.create.changeprice
+- quickshop.create.cmd
+- quickshop.create.double
+- quickshop.create.sell
+- quickshop.find
+- quickshop.history:
+    value: false
+- quickshop.history.accessible
+- quickshop.history.owned
+- quickshop.player
+- quickshop.preview
+- quickshop.refill:
+    value: false
+- quickshop.staff
+- quickshop.use
+- rankup.use
+- rkadvancements.open
+- rkcollector.use
+- rkgems.extract
+- rkjoin.use
+- rkmodules.pvp.toggle
+- rkmodules.unbreakables.extract
+- rkskins.extract
+- rkskins.use
+- rkspawnershards.use
+- rktags.create
+- rktags.use
+- rktournaments.command
+- safarinet.use
+- sellgui.use
+- serversigns.use
+- shard.help
+- shard.storage
+- shard.upgrade
+- shards.storage
+- shards.upgrade
+- shopguiplus.shops.end
+- shopguiplus.shops.nether
+- sleep.quick
+- sm.streamer.smchatbot
+- sm.streamer.smviewers
+- sm.streamer.twitchsettings
+- spawnercollectors.command.spawners
+- spawnercollectors.use
+- superhoppers.command.storage
+- superhoppers.command.trust
+- superhoppers.command.trustal
+- superhoppers.command.trustall
+- superhoppers.command.untrust
+- tab.scoreboard.pink
+- tab.scoreboard.toggle
+- tab.server.pink
+- tryme.command.top
+- voicechat.groups
+- voicechat.listen
+- voicechat.speak
+- vote.monthly
+- votingplugin.commands.vote.shop:
+    value: false
+- votingplugin.commands.vote.top
+- votingplugin.commands.vote.top.daily
+- voucher.claim
+- voucher.migrate
+- xlt.viewgui
+- zauctionhouse.claim
+- zauctionhouse.help
+- zauctionhouse.history
+- zauctionhouse.max.5
+- zauctionhouse.search
+- zauctionhouse.sell
+- zauctionhouse.sell.inventory
+- zauctionhouse.use
+prefixes:
+- '&r&7Captive&r':
+    priority: 100
+suffixes:
+- '&d&l📹':
+    priority: 200
+    context:
+      streamer.twitch: 'true'
+- '&d&l♦':
+    priority: 100
+    context:
+      discordsrv:boosting: 'true'

@@ -1,0 +1,109 @@
+#
+# Collection categories. Each category has its own reward.
+# Use "*" in entries to auto-populate from the Minecraft registries;
+# prefix an entry with "-" to exclude a specific key.
+# Sound format: "sound_key volume pitch" (e.g. "minecraft:entity.experience_orb.pickup 1.0 1.2")
+# Played to the player on a new unlock (disabled if notifications toggled OFF).
+#
+categories:
+
+  # ------ ITEMS split into 6 sub-categories -----------------------------
+  blocks:
+    display: "Blocks"
+    icon: GRASS_BLOCK
+    reward:
+      - "cmi money give %player% 250 -s"
+    sound: "minecraft:entity.player.levelup 1.0 1.2"
+    entries:
+      - "*"
+
+  tools:
+    display: "Tools"
+    icon: DIAMOND_PICKAXE
+    reward:
+      - "cmi money give %player% 250 -s"
+    sound: "minecraft:entity.player.levelup 1.0 1.2"
+    entries:
+      - "*"
+
+  weapons:
+    display: "Weapons"
+    icon: NETHERITE_SWORD
+    reward:
+      - "cmi money give %player% 250 -s"
+    sound: "minecraft:entity.player.levelup 1.0 1.2"
+    entries:
+      - "*"
+
+  armor:
+    display: "Armor"
+    icon: NETHERITE_CHESTPLATE
+    reward:
+      - "cmi money give %player% 250 -s"
+    sound: "minecraft:entity.player.levelup 1.0 1.2"
+    entries:
+      - "*"
+
+  food:
+    display: "Food"
+    icon: COOKED_BEEF
+    reward:
+      - "cmi money give %player% 250 -s"
+    sound: "minecraft:entity.player.levelup 1.0 1.2"
+    entries:
+      - "*"
+
+  misc:
+    display: "Miscellaneous"
+    icon: ENDER_PEARL
+    reward:
+      - "cmi money give %player% 250 -s"
+    sound: "minecraft:entity.player.levelup 1.0 1.2"
+    entries:
+      - "*"
+
+  # ------ OTHER CATEGORIES ----------------------------------------------
+  entities:
+    display: "Entities"
+    icon: ZOMBIE_HEAD
+    reward:
+      - "cmi money give %player% 1000 -s"
+    sound: "minecraft:entity.player.levelup 1.0 1.2"
+    entries:
+      - "*"
+
+  biomes:
+    display: "Biomes"
+    icon: FILLED_MAP
+    reward:
+      - "cmi money give %player% 250 -s"
+    sound: "minecraft:entity.player.levelup 1.0 1.2"
+    entries:
+      - "*"
+
+  structures:
+    display: "Structures"
+    icon: MAP
+    reward:
+      - "cmi money give %player% 1000 -s"
+    sound: "minecraft:entity.player.levelup 1.0 1.2"
+    entries:
+      - "*"
+
+  enchantments:
+    display: "Enchantments"
+    icon: ENCHANTED_BOOK
+    reward:
+      - "cmi money give %player% 1000 -s"
+    sound: "minecraft:entity.player.levelup 1.0 1.2"
+    entries:
+      - "*"
+
+  effects:
+    display: "Effects"
+    icon: POTION
+    reward:
+      - "cmi money give %player% 1000 -s"
+    sound: "minecraft:entity.player.levelup 1.0 1.2"
+    entries:
+      - "*"

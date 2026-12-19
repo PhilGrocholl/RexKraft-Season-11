@@ -1,0 +1,176 @@
+# Please visit https://github.com/froobynooby/FarmControl/wiki/Profiles for help with making profiles.
+
+profiles:
+  freeze-laggy-farms:
+    group:
+      types:
+      - "category:animal"
+      exclude-types:
+      - "bee"
+      - "frog"
+      - "villager"
+      - "sheep"
+      - "fox"
+      count: 5
+      distance: same-chunk
+    actions:
+    - remove-ai
+  freeze-villager-farms:
+    group:
+      types:
+      - "villager"
+      count: 10
+      distance: same-chunk
+    actions:
+    - remove-ai
+  passive-chunk:
+    group:
+      types:
+      - "category:animal"
+      exclude-types:
+      - "villager"
+      - "allay"
+      count: 21
+      distance: same-chunk
+    actions:
+    - kill
+  # Limit hostile mobs to 30 per chunk
+  hostile-chunk:
+    group:
+      types:
+      - "category:monster"
+      count: 21
+      distance: same-chunk
+      exclude-types:
+      - "endermite"
+    actions:
+    - kill
+
+  # Limit villagers to 20 per chunk
+  villagers-chunk:
+    group:
+      types:
+      - "villager"
+      count: 21
+      distance: same-chunk
+    actions:
+    - kill
+
+  # Lag mitigation profiles - use these if server performance degrades
+
+  # Light performance optimization - remove random movement and disable collisions
+  lag-light-animals:
+    group:
+      types:
+      - "category:animal"
+      exclude-types:
+      - "villager"
+      - "bee"
+      count: 5
+      distance: same-chunk
+    actions:
+    - remove-random-movement
+    - disable-collisions
+
+  # Medium performance optimization - remove AI completely
+  lag-medium-animals:
+    group:
+      types:
+      - "category:animal"
+      exclude-types:
+      - "villager"
+      - "bee"
+      count: 5
+      distance: same-chunk
+    actions:
+    - remove-ai
+    - disable-collisions
+
+  # Heavy performance optimization - remove awareness and disable breeding
+  lag-heavy-animals:
+    group:
+      types:
+      - "category:animal"
+      exclude-types:
+      - "villager"
+      - "bee"
+      count: 5
+      distance: same-chunk
+    actions:
+    - remove-awareness
+    - disable-collisions
+    #- disable-breeding
+
+    # Villager lag mitigation - disable breeding and remove random movement
+  lag-villagers:
+    group:
+      types:
+      - "villager"
+      count: 10
+      distance: same-chunk
+    actions:
+    - remove-random-movement
+    #- disable-breeding
+    - disable-collisions
+  resource_world:
+    group:
+      types:
+      - "category:animal"
+      - "category:monster"
+      - "villager"
+      - "dolphin"
+      - "turtle"
+      - "cod"
+      - "salmon"
+      - "tropical_fish"
+      - "pufferfish"
+      - "squid"
+      - "glow_squid"
+      - "bat"
+      - "parrot"
+      exclude-types:
+      - "bee"
+      - "villager"
+      - "bee"
+      - "fox"
+      count: 1
+      distance: same-chunk
+    actions:
+    - remove-ai
+  extreme:
+    group:
+      types:
+      - "category:animal"
+      - "category:monster"
+      - "dolphin"
+      - "turtle"
+      - "cod"
+      - "salmon"
+      - "tropical_fish"
+      - "pufferfish"
+      - "squid"
+      - "glow_squid"
+      - "bat"
+      - "parrot"
+      count: 1
+      distance: same-chunk
+    actions:
+    - remove-ai
+  extreme-hostile:
+    group:
+      types:
+      - "category:monster"
+      count: 4
+      distance: 4
+    actions:
+    - remove-awareness
+    - remove-random-movement
+#  extreme-villagers:
+#    group:
+#      types:
+#      - "villager"
+#      count: 1
+#      distance: same-chunk
+#    actions:
+#    - remove-awareness
+#    - remove-random-movement

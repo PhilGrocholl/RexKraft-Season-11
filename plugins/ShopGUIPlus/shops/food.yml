@@ -1,0 +1,220 @@
+food:
+  name: "&8&l» &8&nFood&8&l «"
+  buttons:
+    goBack:
+      slot: 49
+    previousPage:
+      slot: 39
+    nextPage:
+      slot: 41
+  items:
+      1:
+        type: item
+        item:
+          material: MELON_SLICE
+          quantity: 1
+        sellPrice: 0.067
+        slot: 0
+      2:
+        type: item
+        item:
+          material: APPLE
+          quantity: 1
+        sellPrice: 15
+        slot: 1
+      5:
+        type: item
+        item:
+          material: COD
+          quantity: 1
+        sellPrice: 1
+        slot: 2
+      6:
+        type: item
+        item:
+          material: SALMON
+          quantity: 1
+        sellPrice: 0.25
+        slot: 3
+      7:
+        type: item
+        item:
+          material: PUFFERFISH
+          quantity: 1
+        sellPrice: 0.50
+        slot: 4
+      8:
+        type: item
+        item:
+          material: COOKED_COD
+          quantity: 1
+        sellPrice: 1
+        slot: 5
+      9:
+        type: item
+        item:
+          material: COOKED_SALMON
+          quantity: 1
+        sellPrice: 0.25
+        slot: 6
+      10:
+        type: item
+        item:
+          material: CAKE
+          quantity: 1
+        sellPrice: 5
+        slot: 7
+      11:
+        type: item
+        item:
+          material: COOKIE
+          quantity: 1
+        sellPrice: 0.50
+        slot: 8
+      12:
+        type: item
+        item:
+          material: BEEF
+          quantity: 1
+        sellPrice: 1
+        slot: 9
+      13:
+        type: item
+        item:
+          material: COOKED_BEEF
+          quantity: 1
+        sellPrice: 1
+        slot: 10
+      14:
+        type: item
+        item:
+          material: CHICKEN
+          quantity: 1
+        sellPrice: 0.5
+        slot: 11
+      15:
+        type: item
+        item:
+          material: BAKED_POTATO
+          quantity: 1
+        sellPrice: 1.10
+        slot: 12
+      16:
+        type: item
+        item:
+          material: CARROT
+          quantity: 1
+        sellPrice: 1.0
+        slot: 13
+      17:
+        type: item
+        item:
+          material: BREAD
+          quantity: 1
+        sellPrice: 0.90
+        slot: 14
+      18:
+        type: item
+        item:
+          material: MUTTON
+          quantity: 1
+        sellPrice: 1
+        slot: 15
+      19:
+        type: item
+        item:
+          material: COOKED_MUTTON
+          quantity: 1
+        sellPrice: 1
+        slot: 16
+      20:
+        type: item
+        item:
+          material: RABBIT
+          quantity: 1
+        sellPrice: 1
+        slot: 17
+      21:
+        type: item
+        item:
+          material: COOKED_RABBIT
+          quantity: 1
+        sellPrice: 1
+        slot: 18
+      22:
+        type: item
+        item:
+          material: COOKED_CHICKEN
+          quantity: 1
+        sellPrice: 0.5
+        slot: 19 
+      23:
+        type: item
+        item:
+          material: PORKCHOP
+          quantity: 1
+        sellPrice: 1
+        slot: 20
+      24:
+        type: item
+        item:
+          material: COOKED_PORKCHOP
+          quantity: 1
+        sellPrice: 1
+        slot: 21
+      25:
+        type: item
+        item:
+          material: MUSHROOM_STEW
+          quantity: 1
+        sellPrice: 1
+        slot: 22 
+      26:
+        type: item
+        item:
+          material: RABBIT_STEW
+          quantity: 1
+        sellPrice: 1
+        slot: 23 
+      27:
+        type: item
+        item:
+          material: BEETROOT_SOUP
+          quantity: 1
+        sellPrice: 1
+        slot: 24 
+      30:
+        type: item
+        item:
+          material: GOLDEN_APPLE
+          quantity: 1
+        sellPrice: 30
+        slot: 25
+      31:
+        type: item
+        item:
+          material: PUMPKIN_PIE
+          quantity: 1
+        sellPrice: 5
+        slot: 26
+      32:
+        type: item
+        item:
+          material: MELON
+          quantity: 1
+        sellPrice: 0.60
+        slot: 27
+      33:
+        type: item
+        item:
+          material: TROPICAL_FISH
+          quantity: 1
+        sellPrice: 1
+        slot: 28
+      34:
+        type: item
+        item:
+          material: MILK_BUCKET
+          quantity: 1
+        sellPrice: 2.0
+        slot: 29

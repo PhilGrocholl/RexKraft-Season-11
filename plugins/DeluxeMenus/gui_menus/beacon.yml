@@ -1,0 +1,407 @@
+menu_title: '  &8&m-(*)-&8 Beacon Effects &m-(*)-'
+open_command:
+- beaconeffects
+- beaconmenu
+size: 36
+register_command: true
+update_interval: 1
+items:
+  'glass':
+    material: BLACK_STAINED_GLASS_PANE
+    slots: [ 0-35 ]
+    display_name: '&r '
+
+  # Jump Boost Effect
+  'jump_1':
+    material: RABBIT_FOOT
+    amount: 1
+    slot: 11
+    priority: 1
+    update: true
+    display_name: '&aJump Boost'
+    lore:
+    - ''
+    - '&7Click to activate Jump Boost effect'
+    - '&7while in resource worlds'
+    - ''
+    - '&aLeft Click to activate LvL 1'
+    - '&aRight Click to activate LvL 2'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set beacon.effect.jump.1.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.jump.2.active'
+    - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP 1 1'
+    - '[refresh]'
+    right_click_commands:
+    - '[console] lp user %player_name% permission set beacon.effect.jump.2.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.jump.1.active'
+    - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP 1 1'
+    - '[refresh]'
+    left_click_requirement:
+      requirements:
+        noupgrade:
+          type: "has permission"
+          permission: beacon.effect.jump
+          deny_commands:
+          - '[message] &4Beacon Effects &8> &fYou don''t have this effect unlocked yet, unlock in upgrades&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    right_click_requirement:
+      requirements:
+        noupgrade:
+          type: "has permission"
+          permission: beacon.effect.jump
+          deny_commands:
+          - '[message] &4Beacon Effects &8> &fYou don''t have this effect unlocked yet, unlock in upgrades&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+
+  # Speed Effect
+  'speed_1':
+    material: SUGAR
+    amount: 1
+    slot: 12
+    priority: 1
+    update: true
+    display_name: '&bSpeed'
+    lore:
+    - ''
+    - '&7Click to activate Speed effect'
+    - '&7while in resource worlds'
+    - ''
+    - '&aLeft Click to activate LvL 1'
+    - '&aRight Click to activate LvL 2'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set beacon.effect.speed.1.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.speed.2.active'
+    - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP 1 1'
+    - '[refresh]'
+    right_click_commands:
+    - '[console] lp user %player_name% permission set beacon.effect.speed.2.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.speed.1.active'
+    - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP 1 1'
+    - '[refresh]'
+    left_click_requirement:
+      requirements:
+        noupgrade:
+          type: "has permission"
+          permission: beacon.effect.speed
+          deny_commands:
+          - '[message] &4Beacon Effects &8> &fYou don''t have this effect unlocked yet.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    right_click_requirement:
+      requirements:
+        noupgrade:
+          type: "has permission"
+          permission: beacon.effect.speed
+          deny_commands:
+          - '[message] &4Beacon Effects &8> &fYou don''t have this effect unlocked yet.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+
+  # Haste Effect
+  'haste_1':
+    material: GOLDEN_PICKAXE
+    amount: 1
+    slot: 13
+    priority: 1
+    update: true
+    display_name: '&6Haste'
+    lore:
+    - ''
+    - '&7Click to activate Haste effect'
+    - '&7while in resource worlds'
+    - ''
+    - '&aLeft Click to activate LvL 1'
+    - '&aRight Click to activate LvL 2'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set beacon.effect.haste.1.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.haste.2.active'
+    - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP 1 1'
+    - '[refresh]'
+    right_click_commands:
+    - '[console] lp user %player_name% permission set beacon.effect.haste.2.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.haste.1.active'
+    - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP 1 1'
+    - '[refresh]'
+    left_click_requirement:
+      requirements:
+        noupgrade:
+          type: "has permission"
+          permission: beacon.effect.haste
+          deny_commands:
+          - '[message] &4Beacon Effects &8> &fYou don''t have this effect unlocked yet.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    right_click_requirement:
+      requirements:
+        noupgrade:
+          type: "has permission"
+          permission: beacon.effect.haste
+          deny_commands:
+          - '[message] &4Beacon Effects &8> &fYou don''t have this effect unlocked yet.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+
+  # Resistance Effect
+  'resistance_1':
+    material: SHIELD
+    amount: 1
+    slot: 14
+    priority: 1
+    update: true
+    display_name: '&9Resistance'
+    lore:
+    - ''
+    - '&7Click to activate Resistance effect'
+    - '&7while in resource worlds'
+    - ''
+    - '&aLeft Click to activate LvL 1'
+    - '&aRight Click to activate LvL 2'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set beacon.effect.resistance.1.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.resistance.2.active'
+    - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP 1 1'
+    - '[refresh]'
+    right_click_commands:
+    - '[console] lp user %player_name% permission set beacon.effect.resistance.2.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.resistance.1.active'
+    - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP 1 1'
+    - '[refresh]'
+    left_click_requirement:
+      requirements:
+        noupgrade:
+          type: "has permission"
+          permission: beacon.effect.resistance
+          deny_commands:
+          - '[message] &4Beacon Effects &8> &fYou don''t have this effect unlocked yet.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    right_click_requirement:
+      requirements:
+        noupgrade:
+          type: "has permission"
+          permission: beacon.effect.resistance
+          deny_commands:
+          - '[message] &4Beacon Effects &8> &fYou don''t have this effect unlocked yet.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+
+  # Strength Effect
+  'strength_1':
+    material: BLAZE_POWDER
+    amount: 1
+    slot: 15
+    priority: 1
+    update: true
+    display_name: '&cStrength'
+    lore:
+    - ''
+    - '&7Click to activate Strength effect'
+    - '&7while in resource worlds'
+    - ''
+    - '&aLeft Click to activate LvL 1'
+    - '&aRight Click to activate LvL 2'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set beacon.effect.strength.1.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.strength.2.active'
+    - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP 1 1'
+    - '[refresh]'
+    right_click_commands:
+    - '[console] lp user %player_name% permission set beacon.effect.strength.2.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.strength.1.active'
+    - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP 1 1'
+    - '[refresh]'
+    left_click_requirement:
+      requirements:
+        noupgrade:
+          type: "has permission"
+          permission: beacon.effect.strength
+          deny_commands:
+          - '[message] &4Beacon Effects &8> &fYou don''t have this effect unlocked yet.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    right_click_requirement:
+      requirements:
+        noupgrade:
+          type: "has permission"
+          permission: beacon.effect.strength
+          deny_commands:
+          - '[message] &4Beacon Effects &8> &fYou don''t have this effect unlocked yet.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+  # Regeneration Effect
+  'regen_1':
+    material: GHAST_TEAR
+    amount: 1
+    slot: 16
+    priority: 1
+    update: true
+    display_name: '&dRegeneration'
+    lore:
+    - ''
+    - '&7Click to activate Regeneration effect'
+    - '&7while in resource worlds'
+    - ''
+    - '&aLeft Click to activate LvL 1'
+    - '&aRight Click to activate LvL 2'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set beacon.effect.regen.1.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.regen.2.active'
+    - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP 1 1'
+    - '[refresh]'
+    right_click_commands:
+    - '[console] lp user %player_name% permission set beacon.effect.regen.2.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.regen.1.active'
+    - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP 1 1'
+    - '[refresh]'
+    left_click_requirement:
+      requirements:
+        noupgrade:
+          type: "has permission"
+          permission: beacon.effect.regen
+          deny_commands:
+          - '[message] &4Beacon Effects &8> &fYou don''t have this effect unlocked yet, unlock in upgrades&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    right_click_requirement:
+      requirements:
+        noupgrade:
+          type: "has permission"
+          permission: beacon.effect.regen
+          deny_commands:
+          - '[message] &4Beacon Effects &8> &fYou don''t have this effect unlocked yet, unlock in upgrades&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+
+  # Disable Jump Boost Effect
+  'jump_disable':
+    material: BARRIER
+    amount: 1
+    slot: 20
+    priority: 1
+    update: true
+    display_name: '&cDisable Jump Boost'
+    lore:
+    - ''
+    - '&7Click to disable Jump Boost effect'
+    - ''
+    - '&cClick to deactivate all levels'
+    left_click_commands:
+    - '[console] lp user %player_name% permission unset beacon.effect.jump.1.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.jump.2.active'
+    - '[sound] BLOCK_NOTE_BLOCK_BASS 1 1'
+    - '[refresh]'
+    right_click_commands:
+    - '[console] lp user %player_name% permission unset beacon.effect.jump.1.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.jump.2.active'
+    - '[sound] BLOCK_NOTE_BLOCK_BASS 1 1'
+    - '[refresh]'
+
+  # Disable Speed Effect
+  'speed_disable':
+    material: BARRIER
+    amount: 1
+    slot: 21
+    priority: 1
+    update: true
+    display_name: '&cDisable Speed'
+    lore:
+    - ''
+    - '&7Click to disable Speed effect'
+    - ''
+    - '&cClick to deactivate all levels'
+    left_click_commands:
+    - '[console] lp user %player_name% permission unset beacon.effect.speed.1.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.speed.2.active'
+    - '[sound] BLOCK_NOTE_BLOCK_BASS 1 1'
+    - '[refresh]'
+    right_click_commands:
+    - '[console] lp user %player_name% permission unset beacon.effect.speed.1.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.speed.2.active'
+    - '[sound] BLOCK_NOTE_BLOCK_BASS 1 1'
+    - '[refresh]'
+
+  # Disable Haste Effect
+  'haste_disable':
+    material: BARRIER
+    amount: 1
+    slot: 22
+    priority: 1
+    update: true
+    display_name: '&cDisable Haste'
+    lore:
+    - ''
+    - '&7Click to disable Haste effect'
+    - ''
+    - '&cClick to deactivate all levels'
+    left_click_commands:
+    - '[console] lp user %player_name% permission unset beacon.effect.haste.1.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.haste.2.active'
+    - '[sound] BLOCK_NOTE_BLOCK_BASS 1 1'
+    - '[refresh]'
+    right_click_commands:
+    - '[console] lp user %player_name% permission unset beacon.effect.haste.1.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.haste.2.active'
+    - '[sound] BLOCK_NOTE_BLOCK_BASS 1 1'
+    - '[refresh]'
+
+  # Disable Resistance Effect
+  'resistance_disable':
+    material: BARRIER
+    amount: 1
+    slot: 23
+    priority: 1
+    update: true
+    display_name: '&cDisable Resistance'
+    lore:
+    - ''
+    - '&7Click to disable Resistance effect'
+    - ''
+    - '&cClick to deactivate all levels'
+    left_click_commands:
+    - '[console] lp user %player_name% permission unset beacon.effect.resistance.1.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.resistance.2.active'
+    - '[sound] BLOCK_NOTE_BLOCK_BASS 1 1'
+    - '[refresh]'
+    right_click_commands:
+    - '[console] lp user %player_name% permission unset beacon.effect.resistance.1.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.resistance.2.active'
+    - '[sound] BLOCK_NOTE_BLOCK_BASS 1 1'
+    - '[refresh]'
+
+  # Disable Strength Effect
+  'strength_disable':
+    material: BARRIER
+    amount: 1
+    slot: 24
+    priority: 1
+    update: true
+    display_name: '&cDisable Strength'
+    lore:
+    - ''
+    - '&7Click to disable Strength effect'
+    - ''
+    - '&cClick to deactivate all levels'
+    left_click_commands:
+    - '[console] lp user %player_name% permission unset beacon.effect.strength.1.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.strength.2.active'
+    - '[sound] BLOCK_NOTE_BLOCK_BASS 1 1'
+    - '[refresh]'
+    right_click_commands:
+    - '[console] lp user %player_name% permission unset beacon.effect.strength.1.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.strength.2.active'
+    - '[sound] BLOCK_NOTE_BLOCK_BASS 1 1'
+    - '[refresh]'
+
+  # Disable Regeneration Effect
+  'regen_disable':
+    material: BARRIER
+    amount: 1
+    slot: 25
+    priority: 1
+    update: true
+    display_name: '&cDisable Regeneration'
+    lore:
+    - ''
+    - '&7Click to disable Regeneration effect'
+    - ''
+    - '&cClick to deactivate all levels'
+    left_click_commands:
+    - '[console] lp user %player_name% permission unset beacon.effect.regen.1.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.regen.2.active'
+    - '[sound] BLOCK_NOTE_BLOCK_BASS 1 1'
+    - '[refresh]'
+    right_click_commands:
+    - '[console] lp user %player_name% permission unset beacon.effect.regen.1.active'
+    - '[console] lp user %player_name% permission unset beacon.effect.regen.2.active'
+    - '[sound] BLOCK_NOTE_BLOCK_BASS 1 1'
+    - '[refresh]'

@@ -1,0 +1,227 @@
+name: captain
+permissions:
+- cmi.command.armorstand:
+    value: true
+    context:
+      world:
+      - events
+      - world
+      - world_nether
+      - world_the_end
+- cmi.command.armorstand.arms:
+    value: true
+    context:
+      world:
+      - events
+      - world
+      - world_nether
+      - world_the_end
+- cmi.command.armorstand.body:
+    value: true
+    context:
+      world:
+      - events
+      - world
+      - world_nether
+      - world_the_end
+- cmi.command.armorstand.glow:
+    value: true
+    context:
+      world:
+      - events
+      - world
+      - world_nether
+      - world_the_end
+- cmi.command.armorstand.gravity:
+    value: true
+    context:
+      world:
+      - events
+      - world
+      - world_nether
+      - world_the_end
+- cmi.command.armorstand.head:
+    value: true
+    context:
+      world:
+      - events
+      - world
+      - world_nether
+      - world_the_end
+- cmi.command.armorstand.interactable:
+    value: true
+    context:
+      world:
+      - events
+      - world
+      - world_nether
+      - world_the_end
+- cmi.command.armorstand.invulnerable:
+    value: true
+    context:
+      world:
+      - events
+      - world
+      - world_nether
+      - world_the_end
+- cmi.command.armorstand.leftarm:
+    value: true
+    context:
+      world:
+      - events
+      - world
+      - world_nether
+      - world_the_end
+- cmi.command.armorstand.leftleg:
+    value: true
+    context:
+      world:
+      - events
+      - world
+      - world_nether
+      - world_the_end
+- cmi.command.armorstand.name:
+    value: true
+    context:
+      world:
+      - events
+      - world
+      - world_nether
+      - world_the_end
+- cmi.command.armorstand.plate:
+    value: true
+    context:
+      world:
+      - events
+      - world
+      - world_nether
+      - world_the_end
+- cmi.command.armorstand.pos:
+    value: true
+    context:
+      world:
+      - events
+      - world
+      - world_nether
+      - world_the_end
+- cmi.command.armorstand.rightarm:
+    value: true
+    context:
+      world:
+      - events
+      - world
+      - world_nether
+      - world_the_end
+- cmi.command.armorstand.rightleg:
+    value: true
+    context:
+      world:
+      - events
+      - world
+      - world_nether
+      - world_the_end
+- cmi.command.armorstand.size:
+    value: true
+    context:
+      world:
+      - events
+      - world
+      - world_nether
+      - world_the_end
+- cmi.command.armorstand.torso:
+    value: true
+    context:
+      world:
+      - events
+      - world
+      - world_nether
+      - world_the_end
+- cmi.command.armorstand.updateitems:
+    value: true
+    context:
+      world:
+      - events
+      - world
+      - world_nether
+      - world_the_end
+- cmi.command.armorstand.visible:
+    value: true
+    context:
+      world:
+      - events
+      - world
+      - world_nether
+      - world_the_end
+- headdb.free.*
+- auction.listings.amount.50
+- auction.listings.amount.captain
+- cmi.command.armorstand.template
+- cmi.command.head.othersource
+- cmi.command.itemframe.fixed
+- cmi.command.itemframe.invisible
+- cmi.command.scavenge
+- cmi.command.sell
+- cmi.command.sell.all
+- cmi.command.sethome.50
+- cmi.customalias.antidropoff
+- cmi.customalias.antidropon
+- cmi.kit.captain
+- cmi.kit.firstmate:
+    value: false
+- cmi.kit.monthly
+- cmi.openshulker
+- cmi.openshulker.shift
+- crazyauctions.bid.50
+- crazyauctions.sell.50
+- displayname.Captain
+- drmap.command.create
+- drmap.command.erase
+- drmap.command.info
+- drmap.place
+- fastplace.max.20
+- fastplace.use
+- gpflags.command.noenterplayer
+- gpflags.entermessage
+- gpflags.exitmessage
+- gpflags.flag.entermessage
+- gpflags.flag.exitmessage
+- gpflags.flag.noelytra
+- gpflags.flag.noenderpearl
+- gpflags.flag.noenter
+- gpflags.flag.noenterplayer
+- gpflags.flag.noflight
+- gpflags.noenter
+- gpflags.noenterplayer
+- gpflags.noflight
+- gpflags.nofluidflow
+- gpflags.noiceform
+- gpflags.noitemdrop
+- gpflags.noitempickup
+- gpflags.noleafdecay
+- gpflags.noopendoors
+- gpflags.nosnowform
+- gpflags.novehicle
+- gpflags.novinegrowth
+- gpflags.raidmemberonly
+- gpflags.setflag.NoElyta:
+    value: false
+- gpflags.setflag.NoElytra:
+    value: false
+- max_view_distance.24
+- rkupgrades.skip.fastplace_command.6
+- rkupgrades.skip.flags.1
+- rkupgrades.skip.flags.2
+- rkupgrades.skip.kits.10
+- rkupgrades.skip.pro_commands.1
+- rkupgrades.skip.useful_commands.6
+- rkupgrades.skip.useful_commands.7
+- upgrades.flags.extra.first.claimed
+- upgrades.flags.extra.second.claimed
+- upgrades.kits.extra.tenth.claimed
+- weight.380
+- zauctionhouse.max.50
+parents:
+- firstmate
+prefixes:
+- '&x&3&A&1&2&F&BC&x&5&B&3&A&F&Ca&x&7&C&6&1&F&Cp&x&9&D&8&9&F&Dt&x&B&D&B&0&F&Ea&x&D&E&D&8&F&Ei&x&F&F&F&F&F&Fn':
+    priority: 380

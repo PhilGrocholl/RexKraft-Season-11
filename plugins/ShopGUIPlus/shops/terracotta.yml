@@ -1,0 +1,171 @@
+terracotta:
+    name: '&c&nTerracotta&r &8(&f%page%&7/&f1&8)'
+    fillItem:
+        material: BLACK_STAINED_GLASSS_PANE
+        name: ' '
+    items:
+        '1':
+            type: item
+            item: {material: WHITE_TERRACOTTA, quantity: 1}
+            sellPrice: 6
+            slot: 1
+        '2':
+            type: item
+            item: {material: ORANGE_TERRACOTTA, quantity: 1}
+            sellPrice: 6
+            slot: 2
+        '3':
+            type: item
+            item: {material: MAGENTA_TERRACOTTA, quantity: 1}
+            sellPrice: 6
+            slot: 3
+        '4':
+            type: item
+            item: {material: LIGHT_BLUE_TERRACOTTA, quantity: 1}
+            sellPrice: 6
+            slot: 4
+        '5':
+            type: item
+            item: {material: YELLOW_TERRACOTTA, quantity: 1}
+            sellPrice: 6
+            slot: 5
+        '6':
+            type: item
+            item: {material: LIME_TERRACOTTA, quantity: 1}
+            sellPrice: 6
+            slot: 6
+        '7':
+            type: item
+            item: {material: PINK_TERRACOTTA, quantity: 1}
+            sellPrice: 6
+            slot: 7
+        '8':
+            type: item
+            item: {material: GRAY_TERRACOTTA, quantity: 1}
+            sellPrice: 6
+            slot: 10
+        '9':
+            type: item
+            item: {material: LIGHT_GRAY_TERRACOTTA, quantity: 1}
+            sellPrice: 6
+            slot: 11
+        '10':
+            type: item
+            item: {material: CYAN_TERRACOTTA, quantity: 1}
+            sellPrice: 6
+            slot: 12
+        '11':
+            type: item
+            item: {material: PURPLE_TERRACOTTA, quantity: 1}
+            sellPrice: 6
+            slot: 13
+        '12':
+            type: item
+            item: {material: BLUE_TERRACOTTA, quantity: 1}
+            sellPrice: 6
+            slot: 14
+        '13':
+            type: item
+            item: {material: BROWN_TERRACOTTA, quantity: 1}
+            sellPrice: 6
+            slot: 15
+        '14':
+            type: item
+            item: {material: GREEN_TERRACOTTA, quantity: 1}
+            sellPrice: 6
+            slot: 16
+        '15':
+            type: item
+            item: {material: RED_TERRACOTTA, quantity: 1}
+            sellPrice: 6
+            slot: 21
+        '16':
+            type: item
+            item: {material: TERRACOTTA, quantity: 1}
+            sellPrice: 6
+            slot: 22
+        '17':
+            type: item
+            item: {material: BLACK_TERRACOTTA, quantity: 1}
+            sellPrice: 6
+            slot: 23
+        '18':
+            type: item
+            item: {material: WHITE_GLAZED_TERRACOTTA, quantity: 1}
+            sellPrice: 2
+            slot: 28
+        '19':
+            type: item
+            item: {material: ORANGE_GLAZED_TERRACOTTA, quantity: 1}
+            sellPrice: 2
+            slot: 29
+        '20':
+            type: item
+            item: {material: MAGENTA_GLAZED_TERRACOTTA, quantity: 1}
+            sellPrice: 2
+            slot: 30
+        '21':
+            type: item
+            item: {material: LIGHT_BLUE_GLAZED_TERRACOTTA, quantity: 1}
+            sellPrice: 2
+            slot: 31
+        '22':
+            type: item
+            item: {material: YELLOW_GLAZED_TERRACOTTA, quantity: 1}
+            sellPrice: 2
+            slot: 32
+        '23':
+            type: item
+            item: {material: LIME_GLAZED_TERRACOTTA, quantity: 1}
+            sellPrice: 2
+            slot: 33
+        '24':
+            type: item
+            item: {material: PINK_GLAZED_TERRACOTTA, quantity: 1}
+            sellPrice: 2
+            slot: 34
+        '25':
+            type: item
+            item: {material: GRAY_GLAZED_TERRACOTTA, quantity: 1}
+            sellPrice: 2
+            slot: 37
+        '26':
+            type: item
+            item: {material: LIGHT_GRAY_GLAZED_TERRACOTTA, quantity: 1}
+            sellPrice: 2
+            slot: 38
+        '27':
+            type: item
+            item: {material: CYAN_GLAZED_TERRACOTTA, quantity: 1}
+            sellPrice: 2
+            slot: 39
+        '28':
+            type: item
+            item: {material: PURPLE_GLAZED_TERRACOTTA, quantity: 1}
+            sellPrice: 2
+            slot: 40
+        '29':
+            type: item
+            item: {material: BLUE_GLAZED_TERRACOTTA, quantity: 1}
+            sellPrice: 2
+            slot: 41
+        '30':
+            type: item
+            item: {material: BROWN_GLAZED_TERRACOTTA, quantity: 1}
+            sellPrice: 2
+            slot: 42
+        '31':
+            type: item
+            item: {material: GREEN_GLAZED_TERRACOTTA, quantity: 1}
+            sellPrice: 2
+            slot: 43
+        '32':
+            type: item
+            item: {material: RED_GLAZED_TERRACOTTA, quantity: 1}
+            sellPrice: 2
+            slot: 47
+        '33':
+            type: item
+            item: {material: BLACK_GLAZED_TERRACOTTA, quantity: 1}
+            sellPrice: 2
+            slot: 51

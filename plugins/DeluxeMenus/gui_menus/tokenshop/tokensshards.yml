@@ -1,0 +1,930 @@
+menu_title: '        &8&m-(*)-&8 Enchantment Shards &m-(*)-'
+open_command:
+- tsshards
+size: 54
+update_interval: 1
+items:
+  'glass_tabs':
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    display_name: '&r '
+  'inactive_tabs':
+    material: GRAY_STAINED_GLASS_PANE
+    slots:
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    display_name: '&r '
+  'active_tab':
+    material: LIME_STAINED_GLASS_PANE
+    slot: 14
+    display_name: '&r '
+  'bitcrates':
+    material: TRIPWIRE_HOOK
+    slot: 1
+    display_name: '&fCrates Keys'
+    left_click_commands:
+    - '[openguimenu] tokenscrates'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'spawners':
+    material: SPAWNER
+    slot: 2
+    display_name: '&fSpawners'
+    left_click_commands:
+    - '[openguimenu] tokensspawners'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'spawneggs':
+    material: WARDEN_SPAWN_EGG
+    slot: 3
+    display_name: '&fSpawn Eggs'
+    left_click_commands:
+    - '[openguimenu] tokensspawneggs'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'shards':
+    material: PRISMARINE_SHARD
+    slot: 5
+    display_name: '&fEnchantment Shards'
+    left_click_commands:
+    - '[openguimenu] tokensshards'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'enchanter':
+    material: ENCHANTED_BOOK
+    slot: 6
+    display_name: '&fEnchanter'
+    left_click_commands:
+    - '[openguimenu] tokensenchanter'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'others':
+    material: BARRIER
+    slot: 7
+    display_name: '&fOthers'
+    left_click_commands:
+    - '[openguimenu] tokensothers'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  # Enchantment Shards Layout - Clean grid arrangement starting from slot 18
+  # Row 1: Slots 18-25 (8 shards)
+  'fortune_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 18
+    display_name: '&aFortune Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &aFortune Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 fortune'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aFortune Shard &ffor &a2000 Tokens&f.'
+
+  'sharpness_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 19
+    display_name: '&aSharpness Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &aSharpness Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 sharpness'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aSharpness Shard &ffor &a2000 Tokens&f.'
+
+  'looting_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 20
+    display_name: '&aLooting Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &aLooting Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 looting'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aLooting Shard &ffor &a2000 Tokens&f.'
+
+  'efficiency_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 21
+    display_name: '&aEfficiency Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &aEfficiency Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 efficiency'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aEfficiency Shard &ffor &a2000 Tokens&f.'
+
+  'unbreaking_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 22
+    display_name: '&aUnbreaking Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &aUnbreaking Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 unbreaking'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aUnbreaking Shard &ffor &a2000 Tokens&f.'
+
+  'smite_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 23
+    display_name: '&aSmite Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &aSmite Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 smite'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aSmite Shard &ffor &a2000 Tokens&f.'
+
+  'bane_of_arthropods_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 24
+    display_name: '&aBane of Arthropods Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &aBane of Arthropods Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 bane_of_arthropods'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aBane of Arthropods Shard &ffor &a2000 Tokens&f.'
+
+  # Row 2: Slots 28-34 (7 shards)
+  'fire_aspect_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 25
+    display_name: '&aFire Aspect Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &aFire Aspect Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 fire_aspect'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aFire Aspect Shard &ffor &a2000 Tokens&f.'
+
+  'knockback_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 26
+    display_name: '&aKnockback Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &aKnockback Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 knockback'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aKnockback Shard &ffor &a2000 Tokens&f.'
+
+  'power_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 27
+    display_name: '&aPower Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &aPower Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 power'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aPower Shard &ffor &a2000 Tokens&f.'
+
+  'punch_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 28
+    display_name: '&aPunch Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &aPunch Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 punch'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aPunch Shard &ffor &a2000 Tokens&f.'
+
+  'flame_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 29
+    display_name: '&aFlame Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &aFlame Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 flame'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aFlame Shard &ffor &a2000 Tokens&f.'
+
+  'luck_of_the_sea_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 30
+    display_name: '&aLuck of the Sea Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &aLuck of the Sea Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 luck_of_the_sea'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aLuck of the Sea Shard &ffor &a2000 Tokens&f.'
+
+  'lure_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 31
+    display_name: '&aLure Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &aLure Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 lure'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aLure Shard &ffor &a2000 Tokens&f.'
+
+  # Row 3: Slots 37-43 (7 shards - remaining ones)
+  'respiration_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 32
+    display_name: '&aRespiration Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &aRespiration Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 respiration'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aRespiration Shard &ffor &a2000 Tokens&f.'
+
+  'aqua_affinity_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 33
+    display_name: '&aAqua Affinity Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &aAqua Affinity Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 aqua_affinity'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aAqua Affinity Shard &ffor &a2000 Tokens&f.'
+
+  'thorns_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 34
+    display_name: '&aThorns Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &aThorns Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 thorns'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aThorns Shard &ffor &a2000 Tokens&f.'
+
+#  'depth_strider_shard':
+#    material: PRISMARINE_SHARD
+#    amount: 1
+#    slot: 35
+#    display_name: '&aDepth Strider Shard'
+#    lore:
+#    - '&e&l'
+#    - '&3&l*&a Cost: &f2000 Tokens'
+#    - '&e&l'
+#    - '&3&l*&7 Left click to buy!'
+#    - '&e&l'
+#    - '&7&o(( Collect Tokens through doing activities ! ))'
+#    left_click_requirement:
+#      requirements:
+#        anything_here:
+#          type: '>='
+#          input: '%excellenteconomy_balance_raw_token%'
+#          output: '2000'
+#          deny_commands:
+#          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &aDepth Strider Shard&f.'
+#          - '[sound] ENTITY_VILLAGER_NO 1 1'
+#        limit:
+#          type: '<'
+#          input: '%servervariables_value_shards_bought%'
+#          output: '15'
+#          deny_commands:
+#          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+#          - '[sound] ENTITY_VILLAGER_NO 1 1'
+#    left_click_commands:
+#    - '[console] tokens take %cmi_user_name% 2000'
+#    - '[console] shards give %cmi_user_name% 1 depth_strider'
+#    - '[console] svar add shards_bought 1 %cmi_user_name%'
+#    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aDepth Strider Shard &ffor &a2000 Tokens&f.'
+
+  'frost_walker_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 37
+    display_name: '&aFrost Walker Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &aFrost Walker Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 frost_walker'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aFrost Walker Shard &ffor &a2000 Tokens&f.'
+
+  'protection_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 38
+    display_name: '&aProtection Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &aProtection Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 protection'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aProtection Shard &ffor &a2000 Tokens&f.'
+
+  # Additional Missing Shards - Complete the collection to 24
+  'fire_protection_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 39
+    display_name: '&aFire Protection Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &cFire Protection Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 fire_protection'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &cFire Protection Shard &ffor &a2000 Tokens&f.'
+  'lunge_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 40
+    display_name: '&aLunge Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &cLunge Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 lunge'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &cLunge Shard &ffor &a2000 Tokens&f.'
+  'projectile_protection_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 41
+    display_name: '&aProjectile Protection Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &eProjectile Protection Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 projectile_protection'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &eProjectile Protection Shard &ffor &a2000 Tokens&f.'
+
+  'blast_protection_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 42
+    display_name: '&aBlast Protection Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &6Blast Protection Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 blast_protection'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &6Blast Protection Shard &ffor &a2000 Tokens&f.'
+
+  'soul_speed_shard':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 43
+    display_name: '&aSoul Speed Shard'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2000 Tokens &fto buy &5Soul Speed Shard&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        limit:
+          type: '<'
+          input: '%servervariables_value_shards_bought%'
+          output: '15'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou are at limit for this purchase!'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2000'
+    - '[console] shards give %cmi_user_name% 1 soul_speed'
+    - '[console] svar add shards_bought 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &5Soul Speed Shard &ffor &a2000 Tokens&f.'

@@ -1,0 +1,419 @@
+menu_title: '        &8&m-(*)-&8 Spawners &m-(*)-'
+open_command:
+- tsspawners
+size: 54
+update_interval: 1
+items:
+  'glass_tabs':
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    display_name: '&r '
+  'inactive_tabs':
+    material: GRAY_STAINED_GLASS_PANE
+    slots:
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    display_name: '&r '
+  'active_tab':
+    material: LIME_STAINED_GLASS_PANE
+    slot: 11
+    display_name: '&r '
+  'bitcrates':
+    material: TRIPWIRE_HOOK
+    slot: 1
+    display_name: '&fCrates Keys'
+    left_click_commands:
+    - '[openguimenu] tokenscrates'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'spawners':
+    material: SPAWNER
+    slot: 2
+    display_name: '&fSpawners'
+    left_click_commands:
+    - '[openguimenu] tokensspawners'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'spawneggs':
+    material: WARDEN_SPAWN_EGG
+    slot: 3
+    display_name: '&fSpawn Eggs'
+    left_click_commands:
+    - '[openguimenu] tokensspawneggs'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'shards':
+    material: PRISMARINE_SHARD
+    slot: 5
+    display_name: '&fEnchantment Shards'
+    left_click_commands:
+    - '[openguimenu] tokensshards'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'enchanter':
+    material: ENCHANTED_BOOK
+    slot: 6
+    display_name: '&fEnchanter'
+    left_click_commands:
+    - '[openguimenu] tokensenchanter'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'others':
+    material: BARRIER
+    slot: 7
+    display_name: '&fOthers'
+    left_click_commands:
+    - '[openguimenu] tokensothers'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+
+  # Spawners Layout - Beautiful arrangement with proper spacing
+  # Top row: 1 slot from left, 1 slot from right (slots 19-25)
+  'rabbit_spawner':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjM0Y2Q2YmJlYzViNDk3NmY5M2UzZjI0MTU1NjcyNDg2MjY4NzdmMTdiYWY4OWEzNzIyMDUwNmY1OTU3Yjk3YyJ9fX0=
+    amount: 1
+    slot: 19
+    display_name: '&aRabbit Spawner'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f15900 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '15900'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c15900 Tokens &fto buy &aRabbit Spawner&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 15900'
+    - '[console] cmi give %cmi_user_name% spawner:rabbit 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aRabbit Spawner &ffor &a15900 Tokens&f.'
+
+  'pig_spawner':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWFmOGI1YWJkMjVjMjA5MmFjMDk2OTJiMTMyNWRmOWI2YzkwN2NkNWJkNTQ1ODdlOGFhM2E4MTUzY2ZlZCJ9fX0=
+    amount: 1
+    slot: 20
+    display_name: '&aPig Spawner'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f19900 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '19900'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c19900 Tokens &fto buy &aPig Spawner&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 19900'
+    - '[console] cmi give %cmi_user_name% spawner:pig 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aPig Spawner &ffor &a19900 Tokens&f.'
+
+  'cow_spawner':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNmRjODU0MjllYjViYzJiZWEyYzVkYmVjODllNTI4ZWQzYTU0ZDIwN2ZiMzc0NDY4MGQ2MmY4NGVkYzVlOTQxIn19fQ==
+    amount: 1
+    slot: 21
+    display_name: '&aCow Spawner'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f29700 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '29700'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c29700 Tokens &fto buy &aCow Spawner&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 29700'
+    - '[console] cmi give %cmi_user_name% spawner:cow 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aCow Spawner &ffor &a29700 Tokens&f.'
+
+  'sheep_spawner':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTBkOGRhYTI2OTU4M2Q0OTg4NmEzOGI2OGQ5OTkxZGFmYzg3M2E4YTRiYzYyNDM5YzQ1ZDI2NzU4MTQxMDM0In19fQ==
+    amount: 1
+    slot: 22
+    display_name: '&aSheep Spawner'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f30800 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '30800'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c30800 Tokens &fto buy &aSheep Spawner&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 30800'
+    - '[console] cmi give %cmi_user_name% spawner:sheep 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aSheep Spawner &ffor &a30800 Tokens&f.'
+
+  'chicken_spawner':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTJiYjYyOWQ3ZDU2YjgyZDc3MTRmMTQ1MTQ1MWRjMmVjYjdiNWRlNmIyNDlhZGNlZmJhYjY5YjFlZjlkMTU0MiJ9fX0=
+    amount: 1
+    slot: 23
+    display_name: '&aChicken Spawner'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f11400 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '11400'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c11400 Tokens &fto buy &aChicken Spawner&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 11400'
+    - '[console] cmi give %cmi_user_name% spawner:chicken 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aChicken Spawner &ffor &a11400 Tokens&f.'
+
+  'mooshroom_spawner':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmI1Mjg0MWYyZmQ1ODllMGJjODRjYmFiZjllMWMyN2NiNzBjYWM5OGY4ZDZiM2RkMDY1ZTU1YTRkY2I3MGQ3NyJ9fX0=
+    amount: 1
+    slot: 24
+    display_name: '&aMooshroom Spawner'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f34800 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '34800'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c34800 Tokens &fto buy &aMooshroom Spawner&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 34800'
+    - '[console] cmi give %cmi_user_name% spawner:mooshroom 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aMooshroom Spawner &ffor &a34800 Tokens&f.'
+
+  'squid_spawner':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDljMmM5Y2U2N2ViNTk3MWNjNTk1ODQ2M2U2YzlhYmFiOGU1OTlhZGMyOTVmNGQ0MjQ5OTM2YjAwOTU3NjlkZCJ9fX0=
+    amount: 1
+    slot: 25
+    display_name: '&aSquid Spawner'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f19900 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '19900'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c19900 Tokens &fto buy &aSquid Spawner&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 19900'
+    - '[console] cmi give %cmi_user_name% spawner:squid 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aSquid Spawner &ffor &a19900 Tokens&f.'
+
+  # Bottom row: 3 on left, 3 on right (slots 28-30 and 32-34)
+  'creeper_spawner':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjQyNTQ4MzhjMzNlYTIyN2ZmY2EyMjNkZGRhYWJmZTBiMDIxNWY3MGRhNjQ5ZTk0NDQ3N2Y0NDM3MGNhNjk1MiJ9fX0=
+    amount: 1
+    slot: 28
+    display_name: '&aCreeper Spawner'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f10000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '10000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c10000 Tokens &fto buy &aCreeper Spawner&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 10000'
+    - '[console] cmi give %cmi_user_name% spawner:creeper 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aCreeper Spawner &ffor &a10000 Tokens&f.'
+
+  'slime_spawner':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmZkOTk2YzI3Y2Y4Mzc1NTY0MGFiNjMyYzhkMmY4OGZmY2Y2MWI1YmFmZDhiMjMwMTU0OGNlNDUzMjJjNWU1NyJ9fX0=
+    amount: 1
+    slot: 29
+    display_name: '&aSlime Spawner'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f19800 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '19800'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c19800 Tokens &fto buy &aSlime Spawner&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 19800'
+    - '[console] cmi give %cmi_user_name% spawner:slime 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aSlime Spawner &ffor &a19800 Tokens&f.'
+
+  'zombified_piglin_spawner':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjNkOWNiNjUxM2YyMDcyZTVkNGU0MjZkNzBhNTU1N2JjMzk4NTU0Yzg4MGQ0ZTdiN2VjOGVmNDk0NWViMDJmMiJ9fX0=
+    amount: 1
+    slot: 30
+    display_name: '&aZombified Piglin Spawner'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f12500 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '12500'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c12500 Tokens &fto buy &aZombified Piglin Spawner&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 12500'
+    - '[console] cmi give %cmi_user_name% spawner:zombified_piglin 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aZombified Piglin Spawner &ffor &a12500 Tokens&f.'
+
+  'guardian_spawner':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTc1MmEyODcyYmFiN2EwNGQ0NWI3YmNmZjRlMTA1MzJlZGNkYjBiZDI5N2Y2YzNjMzUzZjdkYTk3ZjEzNTU3In19fQ==
+    amount: 1
+    slot: 32
+    display_name: '&aGuardian Spawner'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f18100 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '18100'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c18100 Tokens &fto buy &aGuardian Spawner&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 18100'
+    - '[console] cmi give %cmi_user_name% spawner:guardian 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aGuardian Spawner &ffor &a18100 Tokens&f.'
+
+  'witch_spawner':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjBlMTNkMTg0NzRmYzk0ZWQ1NWFlYjcwNjk1NjZlNDY4N2Q3NzNkYWMxNmY0YzNmODcyMmZjOTViZjlmMmRmYSJ9fX0=
+    amount: 1
+    slot: 33
+    display_name: '&aWitch Spawner'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f95700 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '95700'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c95700 Tokens &fto buy &aWitch Spawner&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 95700'
+    - '[console] cmi give %cmi_user_name% spawner:witch 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aWitch Spawner &ffor &a95700 Tokens&f.'
+
+  'iron_golem_spawner':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODkwOTFkNzllYTBmNTllZjdlZjk0ZDdiYmE2ZTVmMTdmMmY3ZDQ1NzJjNDRmOTBmNzZjNDgxOWE3MTQifX19
+    amount: 1
+    slot: 34
+    display_name: '&aIron Golem Spawner'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f100400 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '100400'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c100400 Tokens &fto buy &aIron Golem Spawner&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 100400'
+    - '[console] cmi give %cmi_user_name% spawner:iron_golem 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aIron Golem Spawner &ffor &a100400 Tokens&f.'

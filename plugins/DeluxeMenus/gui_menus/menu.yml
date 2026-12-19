@@ -1,0 +1,408 @@
+menu_title: '      &8&m-(*)-&8 Quick Menu &m-(*)-'
+open_command:
+- menu
+register_command: false
+size: 54
+items:
+  filler1:
+    material: BLACK_STAINED_GLASS_PANE    
+    slots:
+    - 0-53
+    display_name: '&r' 
+  'storage':
+    material: CHEST_MINECART
+    slot: 11
+    display_name: '&cStorage Feature'
+    lore:
+    - '&7Access personal storage easily'
+    - '&7Store items directly in /storage'
+    - '&7Easy access, keep inventory clean'
+    - ''
+    - '&bCommands:'  
+    - '&f> /storage'
+    - '&f> /storage filter'
+    - '&f> /storage sell'
+    - '&f> /storage partner'
+    - '&f> /storage withdraw'
+    - '&f> /storage help'
+    left_click_commands:
+    - '[player] storage<delay=2>'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'battlepass':
+    material: NETHER_STAR
+    slot: 12
+    display_name: '&cBattlepass'
+    lore:
+    - '&7Complete daily and weekly quests to'
+    - '&7Earn extra rewards'
+    - ''
+    - '&bCommands:'  
+    - '&f> /battlepass'
+    - '&f> /premiumpass'
+    - '&f> /bp'
+    left_click_commands:
+    - '[player] bp<delay=2>'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'spawnergrinder':
+    material: SPAWNER
+    slot: 13
+    display_name: '&cSpawner Grinder'
+    lore:
+    - '&7Instead of making ussual grinder with dark room'
+    - '&7with spawners place your spawners into Spawner Grinder'
+    - '&7AKA /SG which, Removes the need of afking with alt and'
+    - '&7makes 0 lag on the server'
+    - ''
+    - '&bCommands:'  
+    - '&f> /sg'
+    left_click_commands:
+    - '[player] sg<delay=2>'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'customitems':
+    material: ENCHANTED_BOOK
+    slot: 14
+    display_name: '&cCustom Items'
+    lore:
+    - '&7Craft all the custom items server has to offer'
+    - '&7using the condenser, Enhanced, Purified tiers'
+    - '&7of materials.'
+    - ''
+    - '&bCommands:'  
+    - '&f> /customitems'
+    - '&f> /cndenseon'
+    - '&f> /condenseoff'
+    - '&f> /uncondenseon'
+    - '&f> /uncondenseoff'
+    left_click_commands:
+    - '[player] cui<delay=2>'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'rankups':
+    material: RED_WOOL
+    slot: 15
+    display_name: '&cRankups'
+    lore:
+    - '&7Rankup to unlock rewards each level'
+    - '&7Giving you boost in playing'
+    - ''
+    - '&bCommands:'  
+    - '&f> /rankup'
+    - '&f> /ranks'
+    left_click_commands:
+    - '[player] ranks<delay=2>'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'shards':
+    material: PRISMARINE_SHARD
+    slot: 19
+    display_name: '&cEnchantment Shards'
+    lore:
+    - '&7Go beyond vanilla levels for all the'
+    - '&7Enchants. Get shards from doing activities'
+    - '&7like mining, farming, killing etc'
+    - ''
+    - '&bCommands:'  
+    - '&f> /shards storage'
+    - '&f> /shards upgrade'
+    - '&f> /shards info'
+    left_click_commands:
+    - '[player] shards upgrade<delay=2>'
+  'upgrades':
+    material: DIAMOND_AXE
+    slot: 20
+    display_name: '&cUpgrades'
+    lore:
+    - '&7Upgrade yourself with unlocking new permanent perks'
+    - '&7commands, more jobs and many more thing each'
+    - '&7upgrade unlocked is permanent'
+    - ''
+    - '&bCommands:'  
+    - '&f> /upgrade'
+    - '&f> /upgrades'
+    left_click_commands:
+    - '[player] upgrades<delay=2>'    
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'pwarp':
+    material: ENDER_PEARL
+    slot: 21
+    display_name: '&cPlayer Warps'
+    lore:
+    - '&7Make your own warp, or visit warps made by other'
+    - '&7players for shops, grinders and even towns'
+    - ''
+    - '&bCommands:'  
+    - '&f> /pwarp'
+    - '&f> /pwarp help'
+    left_click_commands:
+    - '[player] pwarp<delay=2>'    
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'shop':
+    material: CACTUS
+    slot: 22
+    display_name: '&cAdmin Shop'
+    lore:
+    - '&7Sell items to admin shop to earn money'
+    - '&7Admin shop never allow buying of items'
+    - '&7To support player based item market'
+    - ''
+    - '&bCommands:'  
+    - '&f> /shop'
+    - '&f> /sell all/hand'
+    left_click_commands:
+    - '[player] shop<delay=2>'    
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'  
+  'daily':
+    material: GOLDEN_CARROT
+    slot: 23
+    display_name: '&cDaily Rewards'
+    lore:
+    - '&7Claim daily rewards for just playing on'
+    - '&7the server, For linking to discord and'
+    - '&7claiming the sailor rank or boosting the'
+    - '&7discord server with Nitro.'
+    - ''
+    - '&bCommands:'  
+    - '&f> /daily'
+    - '&f> /freerank'
+    left_click_commands:
+    - '[player] daily<delay=2>'    
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'resource':
+    material: DIAMOND_ORE
+    slot: 24
+    display_name: '&cResource Worlds'
+    lore:
+    - '&7Instead of taking the resources from main'
+    - '&7worlds players can use resource worlds where'
+    - '&7Keep Inv/Exp is enabled for everyone in all 3 worlds'
+    - ''
+    - '&bCommands:'  
+    - '&f> /resource'
+    - '&f> /res'
+    left_click_commands:
+    - '[player] resource<delay=2>'    
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'pv':
+    material: CHEST
+    slot: 25
+    display_name: '&cPlayervaults'
+    lore:
+    - '&7Store items inside personal vaults'
+    - '&7to access them anywhere, Items whcih can''t'
+    - '&7go inside /storage like tools etc'
+    - '&7get 1 free using /freerank and sailor rank'
+    - ''
+    - '&bCommands:'  
+    - '&f> /pv <number>'
+    - '&f> /pv'
+    left_click_commands:
+    - '[player] pv 1<delay=2>'    
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitshop':
+    material: ENCHANTED_GOLDEN_APPLE
+    slot: 28
+    display_name: '&cDonation Store'
+    lore:
+    - '&7Purchase Donor Ranks, Kits, Unbreakable tools'
+    - '&7Boosters and many more things. Donations helps the'
+    - '&7server stay strong and pays the fees'
+    - ''
+    - '&bCommands:'  
+    - '&f> /bitshop'
+    - '&f> /bits'
+    - '&f> /bits help'
+    left_click_commands:
+    - '[player] bitshop<delay=2>'    
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1' 
+  'delivery':
+    material: EMERALD
+    slot: 29
+    display_name: '&cDeliveries'
+    lore:
+    - '&7Get tokens, souls and battlepass points'
+    - '&7for delivering said items.'
+    - ''
+    - '&bCommands:'  
+    - '&f> /Q'
+    - '&f> /delivery'
+    left_click_commands:
+    - '[player] q<delay=2>'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'eggs':
+    material: IRON_GOLEM_SPAWN_EGG
+    slot: 30
+    display_name: '&cSpawner Eggs'
+    lore:
+    - '&7Use spawner eggs to convert any spawner'
+    - '&7into spawner egg you have on your.'
+    - ''
+    - '&bCommands:'  
+    - '&f> /merge'
+    - '&f> /convert'
+    left_click_commands:
+    - '[player] merge<delay=2>'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'vote':
+    material: PAPER
+    slot: 31
+    display_name: '&cVote Rewards'
+    lore:
+    - '&7Vote for the server and earn rewards'
+    - '&7and many more for each vote.'
+    - ''
+    - '&bCommands:'  
+    - '&f> /vote'
+    left_click_commands:
+    - '[player] vote<delay=2>'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'hopperstorage':
+    material: BARREL
+    slot: 32
+    display_name: '&cCollector Storage'
+    lore:
+    - '&7Manage and filter items using'
+    - '&7collectors storage.'
+    - ''
+    - '&bCommands:'  
+    - '&f> /hopper storage'
+    left_click_commands:
+    - '[player] hopper storage<delay=2>'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'homes':
+    material: RED_BED
+    slot: 33
+    display_name: '&cHomes'
+    lore:
+    - '&7Access all the homes and teleport'
+    - '&7to them easily.'
+    - ''
+    - '&bCommands:'  
+    - '&f> /homes'
+    left_click_commands:
+    - '[player] homes<delay=2>'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'enchanter':
+    material: ENCHANTING_TABLE
+    slot: 34
+    display_name: '&cEnchanter'
+    lore:
+    - '&7Access advanced custom enchanting'
+    - '&7options and check which enchantments there'
+    - '&7are on the server'
+    - ''
+    - '&bCommands:'  
+    - '&f> /enchanter'
+    left_click_commands:
+    - '[player] enchanter<delay=2>'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'    
+  'bugreport':
+    material: PAPER
+    slot: 37
+    display_name: '&cBug Report'
+    lore:
+    - '&7Report bugs and issues directly to'
+    - '&7the server admins on discord and.'
+    - '&7earn 2 Bits for each valid bug'
+    - ''
+    - '&bCommands:'  
+    - '&f> -bugreport on discord'
+    left_click_commands:
+    - '[player] discord<delay=2>'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'claimflag':
+    material: RED_BANNER
+    slot: 38
+    display_name: '&cClaim Flags'
+    lore:
+    - '&7Manage and set flags for your'
+    - '&7claims.'
+    - ''
+    - '&bCommands:'  
+    - '&f> /flag'
+    - '&f> /setclaimflag'
+    left_click_commands:
+    - '[player] flag<delay=2>'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'ah':
+    material: GOLD_BLOCK
+    slot: 39
+    display_name: '&cAuction House'
+    lore:
+    - '&7Buy and sell items on the'
+    - '&7server auction house.'
+    - ''
+    - '&bCommands:'  
+    - '&f> /ah'
+    - '&f> /ah sell <price>'
+    - '&f> /ah help'
+    left_click_commands:
+    - '[player] ah<delay=2>'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'jobsbrowse':
+    material: IRON_SHOVEL
+    slot: 40
+    display_name: '&cJobs Browse'
+    lore:
+    - '&7Browse and join different jobs'
+    - '&7to earn money and rewards.'
+    - ''
+    - '&bCommands:'  
+    - '&f> /jobs browse'
+    left_click_commands:
+    - '[player] jobs browse<delay=2>'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'pyromining':
+    material: DIAMOND_PICKAXE
+    slot: 41
+    display_name: '&cPyro Mining'
+    lore:
+    - '&7Access the Pyro Mining menu'
+    - '&7for mining-related activities.'
+    - ''
+    - '&bCommands:'
+    - '&f> /mine menu'
+    left_click_commands:
+    - '[player] mine menu<delay=2>'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  
+  'pyrofishing':
+    material: FISHING_ROD
+    slot: 42
+    display_name: '&cPyro Fishing'
+    lore:
+    - '&7Access the Pyro Fishing menu'
+    - '&7for fishing-related activities.'
+    - ''
+    - '&bCommands:'
+    - '&f> /fish menu'
+    left_click_commands:
+    - '[player] fish menu<delay=2>'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  
+  'pyrofarming':
+    material: DIAMOND_HOE
+    slot: 43
+    display_name: '&cPyro Farming'
+    lore:
+    - '&7Access the Pyro Farming menu'
+    - '&7for farming-related activities.'
+    - ''
+    - '&bCommands:'
+    - '&f> /farm menu'
+    left_click_commands:
+    - '[player] farm menu<delay=2>'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+
+  'messages':
+    material: PAPER
+    slot: 4
+    display_name: '&cLogin/Logout Msg'
+    lore:
+    - '&7Change your login/logout messages'
+    - '&7from this menu. Unlock them in'
+    - '&7Cosmetics crate'
+    - ''
+    - '&bCommands:'
+    - '&f> /jm'
+    - '&f> /lm'
+    left_click_commands:
+    - '[player] jm<delay=2>'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'

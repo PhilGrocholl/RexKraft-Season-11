@@ -1,0 +1,876 @@
+advancements:
+  adventure/honey_block_slide:
+    name: "Honey Block Slide"
+    icon: HONEY_BLOCK
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.adventure.sticky_situation"
+  adventure/salvage_sherd:
+    name: "Respecting the Remnants"
+    icon: BRUSH
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.adventure.respecting_the_remnants"
+  adventure/shoot_arrow:
+    name: "Take Aim"
+    icon: ARROW
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.adventure.take_aim"
+  adventure/sleep_in_bed:
+    name: "Sweet Dreams"
+    icon: RED_BED
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.adventure.sweet_dreams"
+  adventure/spyglass_at_ghast:
+    name: "Is It a Balloon?"
+    icon: SPYGLASS
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.adventure.is_it_a_balloon"
+  adventure/spyglass_at_parrot:
+    name: "Is It a Bird?"
+    icon: SPYGLASS
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.adventure.is_it_a_bird"
+  adventure/throw_trident:
+    name: "A Throwaway Joke"
+    icon: TRIDENT
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.adventure.a_throwaway_joke"
+  adventure/use_lodestone:
+    name: "Use Lodestone"
+    icon: LODESTONE
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.nether.use_lodestone"
+  adventure/walk_on_powder_snow_with_leather_boots:
+    name: "Light as a Rabbit"
+    icon: LEATHER_BOOTS
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.adventure.light_as_a_rabbit"
+  end/dragon_egg:
+    name: "Dragon Egg"
+    icon: DRAGON_EGG
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.end.dragon_egg"
+  end/enter_end_gateway:
+    name: "Enter End Gateway"
+    icon: CHORUS_FRUIT
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.end.enter_end_gateway"
+  end/root:
+    name: "The End"
+    icon: END_STONE
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.end.end"
+  husbandry/allay_deliver_item_to_player:
+    name: "You Got a Friend in Me"
+    icon: ALLAY_SPAWN_EGG
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.husbandry.you_got_a_friend_in_me"
+  husbandry/breed_an_animal:
+    name: "Breed an Animal"
+    icon: WHEAT
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.husbandry.breed_an_animal"
+  husbandry/make_a_sign_glow:
+    name: "Make a Sign Glow"
+    icon: GLOWSTONE
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.husbandry.make_a_sign_glow"
+  husbandry/root:
+    name: "Husbandry"
+    icon: HAY_BLOCK
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.husbandry.husbandry"
+  husbandry/safely_harvest_honey:
+    name: "Safely Harvest Honey"
+    icon: HONEY_BOTTLE
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.husbandry.safely_gather_honey"
+  husbandry/tame_an_animal:
+    name: "Tame an Animal"
+    icon: BONE
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.husbandry.tame_an_animal"
+  husbandry/wax_off:
+    name: "Wax Off"
+    icon: GLOW_BERRIES
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.husbandry.wax_off"
+  husbandry/wax_on:
+    name: "Wax On"
+    icon: HONEYCOMB
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.husbandry.wax_on"
+  nether/brew_potion:
+    name: "Brew Potion"
+    icon: BREWING_STAND
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.nether.brew_potion"
+  nether/distract_piglin:
+    name: "Distract Piglin"
+    icon: GOLD_INGOT
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.nether.distract_piglin"
+  nether/obtain_blaze_rod:
+    name: "Obtain Blaze Rod"
+    icon: BLAZE_ROD
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.nether.obtain_blaze_rod"
+  nether/obtain_crying_obsidian:
+    name: "Obtain Crying Obsidian"
+    icon: CRYING_OBSIDIAN
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.nether.obtain_crying_obsidian"
+  nether/ride_strider:
+    name: "Ride Strider"
+    icon: WARPED_FUNGUS_ON_A_STICK
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.nether.ride_strider"
+  nether/root:
+    name: "Nether"
+    icon: NETHERRACK
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.nether.nether"
+  story/deflect_arrow:
+    name: "Deflect Arrow"
+    icon: SHIELD
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.story.deflect_arrow"
+  story/form_obsidian:
+    name: "Form Obsidian"
+    icon: OBSIDIAN
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.story.form_obsidian"
+  story/iron_tools:
+    name: "Iron Tools"
+    icon: IRON_PICKAXE
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.story.iron_tools"
+  story/lava_bucket:
+    name: "Lava Bucket"
+    icon: LAVA_BUCKET
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.story.lava_bucket"
+  story/mine_stone:
+    name: "Mine Stone"
+    icon: COBBLESTONE
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.story.mine_stone"
+  story/obtain_armor:
+    name: "Obtain Armor"
+    icon: LEATHER_CHESTPLATE
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.story.obtain_armor"
+  story/root:
+    name: "Minecraft"
+    icon: OAK_LOG
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.story.minecraft"
+  story/smelt_iron:
+    name: "Smelt Iron"
+    icon: IRON_INGOT
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.story.smelt_iron"
+  story/upgrade_tools:
+    name: "Upgrade Tools"
+    icon: WOODEN_PICKAXE
+    rarity: common
+    rewards:
+    - "bits give %player% 1"
+    perm: "advrewards.story.upgrade_tools"
+  adventure/avoid_vibration:
+    name: "Avoid Vibration"
+    icon: SCULK_SENSOR
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.sneak_100"
+  adventure/brush_armadillo:
+    name: "Brush Armadillo"
+    icon: ARMADILLO_SCUTE
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.isnt_it_scute"
+  adventure/crafters_crafting_crafters:
+    name: "Crafters Crafting Crafters"
+    icon: CRAFTER
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.crafters_crafting_crafters"
+  adventure/fall_from_world_height:
+    name: "Fall from World Height"
+    icon: AMETHYST_SHARD
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.caves_and_cliffs"
+  adventure/heart_transplanter:
+    name: "Heart Transplanter"
+    icon: CHERRY_SAPLING
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.heart_transplanter"
+  adventure/hero_of_the_village:
+    name: "Hero of the Village"
+    icon: EMERALD
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.hero_of_the_village"
+  adventure/kill_a_mob:
+    name: "Take Aim"
+    icon: CREEPER_HEAD
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.monster_hunter"
+  adventure/kill_mob_near_sculk_catalyst:
+    name: "It Spreads"
+    icon: SCULK_CATALYST
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.it_spreads"
+  adventure/lighten_up:
+    name: "Lighten Up"
+    icon: TORCH
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.lighten_up"
+  adventure/lightning_rod_with_villager_no_fire:
+    name: "Surge Protector"
+    icon: LIGHTNING_ROD
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.surge_protector"
+  adventure/minecraft_trials_edition:
+    name: "Minecraft Trials Edition"
+    icon: TRIAL_KEY
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.minecraft_trials_edition"
+  adventure/ol_betsy:
+    name: "Ol' Betsy"
+    icon: CROSSBOW
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.ol_betsy"
+  adventure/play_jukebox_in_meadows:
+    name: "Sound of Music"
+    icon: JUKEBOX
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.sound_of_music"
+  adventure/read_power_of_chiseled_bookshelf:
+    name: "Power of Books"
+    icon: CHISELED_BOOKSHELF
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.power_of_books"
+  adventure/revaulting:
+    name: "Revaulting"
+    icon: VAULT
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.revaulting"
+  adventure/root:
+    name: "Adventure"
+    icon: COMPASS
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.adventure"
+  adventure/spear_many_mobs:
+    name: "Spear Many Mobs"
+    icon: TRIDENT
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.spear_many_mobs"
+  adventure/summon_iron_golem:
+    name: "Hired Help"
+    icon: IRON_GOLEM_SPAWN_EGG
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.hired_help"
+  adventure/totem_of_undying:
+    name: "Postmortal"
+    icon: TOTEM_OF_UNDYING
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.postmortal"
+  adventure/trade:
+    name: "What a Deal"
+    icon: EMERALD
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.what_a_deal"
+  adventure/trade_at_world_height:
+    name: "Star Trader"
+    icon: EMERALD
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.star_trader"
+  adventure/trim_with_any_armor_pattern:
+    name: "Crafting a New Look"
+    icon: WILD_ARMOR_TRIM_SMITHING_TEMPLATE
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.crafting_a_new_look"
+  adventure/under_lock_and_key:
+    name: "Under Lock and Key"
+    icon: TRIAL_KEY
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.under_lock_and_key"
+  adventure/voluntary_exile:
+    name: "Voluntary Exile"
+    icon: WHITE_BANNER
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.voluntary_exile"
+  adventure/who_needs_rockets:
+    name: "Who Needs Rockets"
+    icon: FIREWORK_ROCKET
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.adventure.who_needs_rockets"
+  husbandry/allay_deliver_cake_to_note_block:
+    name: "Birthday Song"
+    icon: CAKE
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.husbandry.birthday_song"
+  husbandry/axolotl_in_a_bucket:
+    name: "Cutest Predator"
+    icon: AXOLOTL_BUCKET
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.husbandry.cutest_predator"
+  husbandry/feed_snifflet:
+    name: "Little Sniffs"
+    icon: SNIFFER_EGG
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.husbandry.little_sniffs"
+  husbandry/fishy_business:
+    name: "Fishy Business"
+    icon: FISHING_ROD
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.husbandry.fishy_business"
+  husbandry/froglights:
+    name: "With Our Powers Combined"
+    icon: OCHRE_FROGLIGHT
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.husbandry.with_our_powers_combined"
+  husbandry/kill_axolotl_target:
+    name: "Healing Power of Friendship"
+    icon: GOLDEN_APPLE
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.husbandry.the_healing_power_of_friendship"
+  husbandry/leash_all_frog_variants:
+    name: "When the Squad Hops Into Town"
+    icon: FROG_SPAWN_EGG
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.husbandry.when_the_squad_hops_into_town"
+  husbandry/obtain_sniffer_egg:
+    name: "Smells Interesting"
+    icon: SNIFFER_EGG
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.husbandry.smells_interesting"
+  husbandry/place_dried_ghast_in_water:
+    name: "Place Dried Ghast in Water"
+    icon: GHAST_SPAWN_EGG
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.husbandry.place_dried_ghast_in_water"
+  husbandry/plant_any_sniffer_seed:
+    name: "Planting the Past"
+    icon: TORCHFLOWER_SEEDS
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.husbandry.planting_the_past"
+  husbandry/plant_seed:
+    name: "Plant Seed"
+    icon: WHEAT_SEEDS
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.husbandry.a_seedy_place"
+  husbandry/remove_wolf_armor:
+    name: "Shear Brilliance"
+    icon: SHEARS
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.husbandry.shear_brilliance"
+  husbandry/repair_wolf_armor:
+    name: "Good as New"
+    icon: ANVIL
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.husbandry.good_as_new"
+  husbandry/ride_a_boat_with_a_goat:
+    name: "Ride a Boat with a Goat"
+    icon: OAK_BOAT
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.husbandry.ride_a_boat_with_a_goat"
+  husbandry/tadpole_in_a_bucket:
+    name: "Bukkit Bukkit"
+    icon: TADPOLE_BUCKET
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.husbandry.bukkit_bukkit"
+  husbandry/whole_pack:
+    name: "The Whole Pack"
+    icon: WOLF_SPAWN_EGG
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.husbandry.the_whole_pack"
+  nether/charge_respawn_anchor:
+    name: "Charge Respawn Anchor"
+    icon: RESPAWN_ANCHOR
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.nether.charge_respawn_anchor"
+  nether/find_bastion:
+    name: "Find Bastion"
+    icon: POLISHED_BLACKSTONE_BRICKS
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.nether.find_bastion"
+  nether/find_fortress:
+    name: "Find Fortress"
+    icon: NETHER_BRICKS
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.nether.find_fortress"
+  nether/get_wither_skull:
+    name: "Get Wither Skull"
+    icon: WITHER_SKELETON_SKULL
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.nether.get_wither_skull"
+  nether/loot_bastion:
+    name: "Loot Bastion"
+    icon: GOLD_INGOT
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.nether.loot_bastion"
+  nether/ride_strider_in_overworld_lava:
+    name: "Ride Strider in Overworld Lava"
+    icon: STRIDER_SPAWN_EGG
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.nether.ride_strider_in_overworld_lava"
+  story/cure_zombie_villager:
+    name: "Cure Zombie Villager"
+    icon: SPLASH_POTION
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.story.cure_zombie_villager"
+  story/enchant_item:
+    name: "Enchant Item"
+    icon: ENCHANTING_TABLE
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.story.enchant_item"
+  story/enter_the_end:
+    name: "Enter the End"
+    icon: END_PORTAL_FRAME
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.story.enter_the_end"
+  story/enter_the_nether:
+    name: "Enter the Nether"
+    icon: NETHERRACK
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.story.enter_the_nether"
+  story/follow_ender_eye:
+    name: "Follow Ender Eye"
+    icon: ENDER_EYE
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.story.follow_ender_eye"
+  story/mine_diamond:
+    name: "Mine Diamond"
+    icon: DIAMOND
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.story.mine_diamond"
+  story/shiny_gear:
+    name: "Shiny Gear"
+    icon: DIAMOND_CHESTPLATE
+    rarity: rare
+    rewards:
+    - "bits give %player% 2"
+    perm: "advrewards.story.shiny_gear"
+  adventure/adventuring_time:
+    name: "Adventuring Time"
+    icon: COMPASS
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.adventure.adventuring_time"
+  adventure/arbalistic:
+    name: "Arbalistic"
+    icon: CROSSBOW
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.adventure.arbalistic"
+  adventure/blowback:
+    name: "Blowback"
+    icon: WIND_CHARGE
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.adventure.blowback"
+  adventure/bullseye:
+    name: "Bullseye"
+    icon: TARGET
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.adventure.bullseye"
+  adventure/craft_decorated_pot_using_only_sherds:
+    name: "Crafting a New Look"
+    icon: BRUSH
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.adventure.careful_restoration"
+  adventure/kill_all_mobs:
+    name: "Monsters Hunted"
+    icon: ZOMBIE_HEAD
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.adventure.monsters_hunted"
+  adventure/overoverkill:
+    name: "Over-Overkill"
+    icon: MACE
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.adventure.over_overkill"
+  adventure/sniper_duel:
+    name: "Sniper Duel"
+    icon: BOW
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.adventure.sniper_duel"
+  adventure/spyglass_at_dragon:
+    name: "Is It a Plane?"
+    icon: ELYTRA
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.adventure.is_it_a_plane"
+  adventure/trim_with_all_exclusive_armor_patterns:
+    name: "Smithing with Style"
+    icon: DIAMOND_CHESTPLATE
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.adventure.smithing_with_style"
+  adventure/two_birds_one_arrow:
+    name: "Two Birds One Arrow"
+    icon: SPECTRAL_ARROW
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.adventure.two_birds_one_arrow"
+  adventure/very_very_frightening:
+    name: "Very Very Frightening"
+    icon: TRIDENT
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.adventure.very_very_frightening"
+  adventure/whos_the_pillager_now:
+    name: "Whos the Pillager Now"
+    icon: CROSSBOW
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.adventure.whos_the_pillager_now"
+  end/dragon_breath:
+    name: "Dragon Breath"
+    icon: DRAGON_BREATH
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.end.dragon_breath"
+  end/elytra:
+    name: "Elytra"
+    icon: ELYTRA
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.end.elytra"
+  end/find_end_city:
+    name: "Find End City"
+    icon: PURPUR_BLOCK
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.end.find_end_city"
+  end/kill_dragon:
+    name: "Kill Dragon"
+    icon: DRAGON_HEAD
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.end.kill_dragon"
+  end/levitate:
+    name: "Levitate"
+    icon: SHULKER_SHELL
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.end.levitate"
+  end/respawn_dragon:
+    name: "Respawn Dragon"
+    icon: END_CRYSTAL
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.end.respawn_dragon"
+  husbandry/balanced_diet:
+    name: "Balanced Diet"
+    icon: COOKED_BEEF
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.husbandry.balanced_diet"
+  husbandry/bred_all_animals:
+    name: "Bred All Animals"
+    icon: COW_SPAWN_EGG
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.husbandry.bred_all_animals"
+  husbandry/complete_catalogue:
+    name: "Complete Catalogue"
+    icon: CAT_SPAWN_EGG
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.husbandry.complete_catalogue"
+  husbandry/obtain_netherite_hoe:
+    name: "Obtain Netherite Hoe"
+    icon: NETHERITE_HOE
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.husbandry.obtain_netherite_hoe"
+  husbandry/silk_touch_nest:
+    name: "Total Beelocation"
+    icon: BEE_NEST
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.husbandry.total_beelocation"
+  husbandry/tactical_fishing:
+    name: "Tactical Fishing"
+    icon: COD_BUCKET
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.husbandry.tactical_fishing"
+  nether/all_effects:
+    name: "All Effects"
+    icon: MILK_BUCKET
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.nether.all_effects"
+  nether/all_potions:
+    name: "All Potions"
+    icon: POTION
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.nether.all_potions"
+  nether/create_beacon:
+    name: "Create Beacon"
+    icon: BEACON
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.nether.create_beacon"
+  nether/create_full_beacon:
+    name: "Create Full Beacon"
+    icon: BEACON
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.nether.create_full_beacon"
+  nether/explore_nether:
+    name: "Explore Nether"
+    icon: MAGMA_BLOCK
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.nether.explore_nether"
+  nether/fast_travel:
+    name: "Fast Travel"
+    icon: NETHER_STAR
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.nether.fast_travel"
+  nether/netherite_armor:
+    name: "Netherite Armor"
+    icon: NETHERITE_CHESTPLATE
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.nether.netherite_armor"
+  nether/obtain_ancient_debris:
+    name: "Obtain Ancient Debris"
+    icon: ANCIENT_DEBRIS
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.nether.obtain_ancient_debris"
+  nether/return_to_sender:
+    name: "Return to Sender"
+    icon: FIRE_CHARGE
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.nether.return_to_sender"
+  nether/summon_wither:
+    name: "Summon Wither"
+    icon: WITHER_SKELETON_SKULL
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.nether.summon_wither"
+  nether/uneasy_alliance:
+    name: "Uneasy Alliance"
+    icon: GHAST_TEAR
+    rarity: epic
+    rewards:
+    - "bits give %player% 3"
+    perm: "advrewards.nether.uneasy_alliance"

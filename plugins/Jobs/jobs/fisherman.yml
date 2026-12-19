@@ -1,0 +1,66 @@
+Fisherman:
+  fullname: Fisherman
+  shortname: Fi
+  FullDescription:
+  - "Earns money from fishing."
+  ChatColour: AQUA
+  chat-display: full
+  max-level: 100
+  leveling-progression-equation: 250*(joblevel*(2+(joblevel/2)))
+  income-progression-equation: baseincome*(1+((1.01^joblevel)-1))
+  points-progression-equation: basepoints+(basepoints*(joblevel-1)*0.01)
+  experience-progression-equation: baseexperience
+  rejoinCooldown: 3600
+  Gui:
+    Item: fishing_rod
+  Fish:
+    cod:
+      income: 100.0
+      experience: 5.0
+    salmon:
+      income: 250.0
+      experience: 15.0
+    pufferfish:
+      income: 1000
+      experience: 30.0
+    tropical_fish:
+      income: 5000
+      experience: 125.0
+  PyroFishingPro:
+    Bronze:
+      income: 100.0
+      experience: 2.5
+    Silver:
+      income: 200.0
+      experience: 5.0
+    Gold:
+      income: 300.0
+      experience: 12.5
+    Diamond:
+      income: 500.0
+      experience: 25.0
+    Platinum:
+      income: 2500
+      experience: 125
+    Mythical:
+      income: 5000
+      experience: 250.0
+  Kill:
+    cod:
+      income: 12.5
+      experience: 5.0
+    salmon:
+      income: 25.0
+      experience: 5
+    tropical_fish:
+      income: 25.0
+      experience: 10.0
+    puffer_fish:
+      income: 50.0
+      experience: 20.0
+    SQUID:
+      income: 25.0
+      experience: 10
+    DOLPHIN:
+      income: 25.0
+      experience: 10.0

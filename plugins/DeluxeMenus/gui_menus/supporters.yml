@@ -1,0 +1,114 @@
+menu_title: '   &8&m-(*)-&8 Supporter Perks &m-(*)-'
+update_interval: 1
+open_command:
+- supporter
+debug: false
+register_command: false
+size: 27
+items:
+  'glass':
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 12
+    - 14
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    display_name: '&r '
+  'bpprogress':
+    material: FEATHER
+    slot: 11
+    priority: 1
+    display_name: '&aBattlepass 2x Progress Booster'
+    lore:
+    - " "
+    - "&b&l➥ &fActivates battlepass 2x progress boost"
+    - "&ffor all quests for 60 minutes"
+    left_click_requirement:
+      requirements:    
+        #perms1:
+        #  type: "!has permission"
+        #  permission: supporter.active.boost
+        #  deny_commands:
+        #  - '[message] &4Upgrades &8> &fYou have this or other supporter boost already active&f.'
+        #  - '[sound] ENTITY_VILLAGER_NO 1 1'          
+        perms2:
+          type: "has permission"
+          permission: group.supporter
+          deny_commands:
+          - '[message] &4Upgrades &8> &fYou need supporter rank to activate this boost for everyone&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'               
+    left_click_commands:
+    - '[close]'
+    - '[player] bpprogress'
+  'bppoints':
+    material: FEATHER
+    slot: 13
+    priority: 1
+    display_name: '&aBattlepass 2x Points Booster'
+    lore:
+    - " "
+    - "&b&l➥ &fActivates battlepass 2x points boost"
+    - "&ffor daily quests for 10 minutes"
+    left_click_requirement:
+      requirements:    
+        #perms1:
+        #  type: "!has permission"
+        #  permission: supporter.active.boost
+        #  deny_commands:
+        #  - '[message] &4Supporter &8> &fYou have this or other supporter boost already active&f.'
+        #  - '[sound] ENTITY_VILLAGER_NO 1 1'          
+        perms2:
+          type: "has permission"
+          permission: group.supporter
+          deny_commands:
+          - '[message] &4Supporter &8> &fYou need supporter rank to activate this boost for everyone&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'               
+    left_click_commands:
+    - '[close]'
+    - '[player] bppoints'   
+  'tokensboost':
+    material: FEATHER
+    slot: 15
+    priority: 1
+    display_name: '&a2x Tokens/Shards Booster'
+    lore:
+    - " "
+    - "&b&l➥ &fActivates tokens boost for"
+    - "&feveryone for 10 minutes"
+    left_click_requirement:
+      requirements:    
+        #perms1:
+        #  type: "!has permission"
+        #  permission: supporter.active.boost
+        #  deny_commands:
+        #  - '[message] &4Upgrades &8> &fYou have this or other supporter boost already active&f.'
+        #  - '[sound] ENTITY_VILLAGER_NO 1 1'          
+        perms2:
+          type: "has permission"
+          permission: group.supporter
+          deny_commands:
+          - '[message] &4Upgrades &8> &fYou need supporter rank to activate this boost for everyone&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'               
+    left_click_commands:
+    - '[close]'
+    - '[player] tokensboost'    

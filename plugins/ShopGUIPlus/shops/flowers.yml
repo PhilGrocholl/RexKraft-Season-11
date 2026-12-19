@@ -1,0 +1,176 @@
+flowers:
+    name: '&9&nFlowers&r &8(&f%page%&7/&f1&8)'
+    fillItem:
+        material: BLACK_STAINED_GLASSS_PANE
+        name: ' '
+    items:
+        '1':
+            type: item
+            item: {material: Dandelion, quantity: 1}
+            sellPrice: 0.10
+            slot: 1
+        '2':
+            type: item
+            item: {material: Poppy, quantity: 1}
+            sellPrice: 0.10
+            slot: 2
+        '3':
+            type: item
+            item: {material: Blue_Orchid, quantity: 1}
+            sellPrice: 0.10
+            slot: 3
+        '4':
+            type: item
+            item: {material: Allium, quantity: 1}
+            sellPrice: 0.10
+            slot: 4
+        '5':
+            type: item
+            item: {material: Azure_Bluet, quantity: 1}
+            sellPrice: 0.10
+            slot: 5
+        '6':
+            type: item
+            item: {material: Oxeye_Daisy, quantity: 1}
+            sellPrice: 0.10
+            slot: 6
+        '7':
+            type: item
+            item: {material: Lily_of_the_Valley, quantity: 1}
+            sellPrice: 0.10
+            slot: 7
+        '8':
+            type: item
+            item: {material: Wither_Rose, quantity: 1}
+            sellPrice: 0.10
+            slot: 10
+        '9':
+            type: item
+            item: {material: Sunflower, quantity: 1}
+            sellPrice: 0.10
+            slot: 11
+        '10':
+            type: item
+            item: {material: Lilac, quantity: 1}
+            sellPrice: 0.10
+            slot: 12
+        '11':
+            type: item
+            item: {material: Rose_Bush, quantity: 1}
+            sellPrice: 0.10
+            slot: 13
+        '12':
+            type: item
+            item: {material: Peony, quantity: 1}
+            sellPrice: 0.10
+            slot: 14
+        '13':
+            type: item
+            item: {material: ORANGE_TULIP, quantity: 1}
+            sellPrice: 0.10
+            slot: 15
+        '14':
+            type: item
+            item: {material: RED_TULIP, quantity: 1}
+            sellPrice: 0.10
+            slot: 16
+        '15':
+            type: item
+            item: {material: WHITE_TULIP, quantity: 1}
+            sellPrice: 0.10
+            slot: 19
+        '16':
+            type: item
+            item: {material: CORNFLOWER, quantity: 1}
+            sellPrice: 0.10
+            slot: 20
+        '17':
+            type: item
+            item: {material: PINK_TULIP, quantity: 1}
+            sellPrice: 0.10
+            slot: 21
+        '18':
+            type: item
+            item: {material: PINK_PETALS, quantity: 1}
+            sellPrice: 0.10
+            slot: 22
+        '19':
+            type: item
+            item: {material: TORCHFLOWER, quantity: 1}
+            sellPrice: 0.10
+            slot: 23
+        '20':
+            type: item
+            item: {material: PITCHER_PLANT, quantity: 1}
+            sellPrice: 0.10
+            slot: 24
+        '21':
+            type: item
+            item: {material: WILDFLOWERS, quantity: 1}
+            sellPrice: 0.10
+            slot: 25
+        '22':
+            type: item
+            item: {material: CACTUS_FLOWER, quantity: 1}
+            sellPrice: 0.10
+            slot: 28
+        '23':
+            type: item
+            item: {material: SHORT_GRASS, quantity: 1}
+            sellPrice: 0.10
+            slot: 29
+        '24':
+            type: item
+            item: {material: TALL_GRASS, quantity: 1}
+            sellPrice: 0.10
+            slot: 30
+        '25':
+            type: item
+            item: {material: FERN, quantity: 1}
+            sellPrice: 0.10
+            slot: 31
+        '26':
+            type: item
+            item: {material: LARGE_FERN, quantity: 1}
+            sellPrice: 0.10
+            slot: 32
+        '27':
+            type: item
+            item: {material: BUSH, quantity: 1}
+            sellPrice: 0.10
+            slot: 33
+        '28':
+            type: item
+            item: {material: DEAD_BUSH, quantity: 1}
+            sellPrice: 0.10
+            slot: 34
+        '29':
+            type: item
+            item: {material: FIREFLY_BUSH, quantity: 1}
+            sellPrice: 0.10
+            slot: 37
+        '30':
+            type: item
+            item: {material: SHORT_DRY_GRASS, quantity: 1}
+            sellPrice: 0.10
+            slot: 38
+        '31':
+            type: item
+            item: {material: TALL_DRY_GRASS, quantity: 1}
+            sellPrice: 0.10
+            slot: 39
+        '0':
+            type: item
+            item: {material: LEAF_LITTER, quantity: 1}
+            sellPrice: 0.10
+            slot: 40              
+        '32':
+            type: item
+            item: {material: OPEN_EYEBLOSSOM, quantity: 1}
+            sellPrice: 1.5
+            slot: 41
+        '33':
+            type: item
+            item: {material: CLOSED_EYEBLOSSOM, quantity: 1}
+            sellPrice: 1.5
+            slot: 42

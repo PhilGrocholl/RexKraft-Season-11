@@ -1,0 +1,305 @@
+farming:
+  name: "&8&l» &8&nFarming&8&l «"
+  size: 54
+  items:
+      0:
+        type: item
+        item:
+          material: SCULK_VEIN
+          quantity: 1
+        sellPrice: 0.5
+        slot: 0
+      1:
+        type: item
+        item:
+          material: PUMPKIN
+          quantity: 1
+        sellPrice: 0.6
+        slot: 1
+      2:
+        type: item
+        item:
+          material: MELON_SLICE
+          quantity: 1
+        sellPrice: 0.067
+        slot: 2
+      3:
+        type: item
+        item:
+          material: POTATO
+          quantity: 1
+        sellPrice: 1.0
+        slot: 3
+      4:
+        type: item
+        item:
+          material: CARROT
+          quantity: 1
+        sellPrice: 1.0
+        slot: 4
+      5:
+        type: item
+        item:
+          material: BEETROOT
+          quantity: 1
+        sellPrice: 1.0
+        slot: 5
+      6:
+        type: item
+        item:
+          material: SUGAR_CANE
+          quantity: 1
+        sellPrice: 0.8
+        slot: 6
+      7:
+        type: item
+        item:
+          material: CACTUS
+          quantity: 1
+        sellPrice: 0.4
+        slot: 7
+      8:
+        type: item
+        item:
+          material: NETHER_WART
+          quantity: 1
+        sellPrice: 1.2
+        slot: 8
+      9:
+        type: item
+        item:
+          material: COCOA_BEANS
+          quantity: 1
+        sellPrice: 2.0
+        slot: 9
+      10:
+        type: item
+        item:
+          material: WHEAT_SEEDS
+          quantity: 1
+        sellPrice: 0.2
+        slot: 10
+      11:
+        type: item
+        item:
+          material: MELON_SEEDS
+          quantity: 1
+        sellPrice: 0.2
+        slot: 11
+      12:
+        type: item
+        item:
+          material: PUMPKIN_SEEDS
+          quantity: 1
+        sellPrice: 0.2
+        slot: 12
+      13:
+        type: item
+        item:
+          material: BEETROOT_SEEDS
+          quantity: 1
+        sellPrice: 0.2
+        slot: 13
+      14:
+        type: item
+        item:
+          material: KELP
+          quantity: 1
+        sellPrice: 0.2
+        slot: 14
+      15:
+        type: item
+        item:
+          material: VINE
+          quantity: 1
+        sellPrice: 1.4
+        slot: 15
+      16:
+        type: item
+        item:
+          material: WHEAT
+          quantity: 1
+        sellPrice: 1.0
+        slot: 16 
+      17:
+        type: item
+        item:
+          material: SWEET_BERRIES
+          quantity: 1
+        sellPrice: 0.5
+        slot: 17
+      18:
+        type: item
+        item:
+          material: CHORUS_FRUIT
+          quantity: 1
+        sellPrice: 1.0
+        slot: 18
+      19:
+        type: item
+        item:
+          material: BAMBOO
+          quantity: 1
+        sellPrice: 0.2
+        slot: 19
+      20:
+        type: item
+        item:
+          material: HONEYCOMB
+          quantity: 1
+        sellPrice: 0.5
+        slot: 20
+      21:
+        type: item
+        item:
+          material: LILY_PAD
+          quantity: 1
+        sellPrice: 20.0
+        slot: 21
+      22:
+        type: item
+        item:
+          material: HONEY_BOTTLE
+          quantity: 1
+        sellPrice: 0.4
+        slot: 22
+      23:
+        type: item
+        item:
+          material: GLOW_BERRIES
+          quantity: 1
+        sellPrice: 0.5
+        slot: 23
+      24:
+        type: item
+        item:
+          material: HONEYCOMB_BLOCK
+          quantity: 1
+        sellPrice: 2.0
+        slot: 24
+      25:
+        type: item
+        item:
+          material: BONE_MEAL
+          quantity: 1
+        sellPrice: 0.166
+        slot: 25
+      26:
+        type: item
+        item:
+          material: MELON
+          quantity: 1
+        sellPrice: 0.6
+        slot: 26
+      27:
+        type: item
+        item:
+          material: RED_MUSHROOM
+          quantity: 1
+        sellPrice: 0.5
+        slot: 27
+      28:
+        type: item
+        item:
+          material: BROWN_MUSHROOM
+          quantity: 1
+        sellPrice: 0.5
+        slot: 28
+      29:
+        type: item
+        item:
+          material: PITCHER_POD
+          quantity: 1
+        sellPrice: 0.5
+        slot: 29
+      30:
+        type: item
+        item:
+          material: TORCHFLOWER_SEEDS
+          quantity: 1
+        sellPrice: 0.5
+        slot: 30 
+      31:
+        type: item
+        item:
+          material: DRIED_KELP
+          quantity: 1
+        sellPrice: 0.2
+        slot: 31 
+      32:
+        type: item
+        item:
+          material: DRIED_KELP_BLOCK
+          quantity: 1
+        sellPrice: 1.8
+        slot: 32
+      33:
+        type: item
+        item:
+          material: RESIN_CLUMP
+          quantity: 1
+        sellPrice: 0.2
+        slot: 33
+      34:
+        type: item
+        item:
+          material: SEAGRASS
+          quantity: 1
+        sellPrice: 0.2
+        slot: 34
+      35:
+        type: item
+        item:
+          material: POISONOUS_POTATO
+          quantity: 1
+        sellPrice: 20.0
+        slot: 35
+      36:
+        type: item
+        item:
+          material: SNIFFER_EGG
+          quantity: 1
+        sellPrice: 10.0
+        slot: 36
+      37:
+        type: item
+        item:
+          material: TURTLE_EGG
+          quantity: 1
+        sellPrice: 5.0
+        slot: 37
+      38:
+        type: item
+        item:
+          material: FROGSPAWN
+          quantity: 1
+        sellPrice: 3.0
+        slot: 38
+      39:
+        type: item
+        item:
+          material: CRIMSON_FUNGUS
+          quantity: 1
+        sellPrice: 0.1
+        slot: 39
+      40:
+        type: item
+        item:
+          material: WARPED_FUNGUS
+          quantity: 1
+        sellPrice: 0.1
+        slot: 40
+      41:
+        type: item
+        item:
+          material: WARPED_ROOTS
+          quantity: 1
+        sellPrice: 0.25
+        slot: 41
+      42:
+        type: item
+        item:
+          material: SEA_PICKLE
+          quantity: 1
+        sellPrice: 0.1
+        slot: 42

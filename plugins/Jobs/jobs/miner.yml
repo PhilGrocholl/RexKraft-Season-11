@@ -1,0 +1,265 @@
+Miner:
+  fullname: Miner
+  shortname: M
+  FullDescription:
+  - "Earns money mining minerals and ores."
+  ChatColour: DARK_GRAY
+  chat-display: full
+  max-level: 100
+  leveling-progression-equation: 250*(joblevel*(2+(joblevel/2)))
+  income-progression-equation: baseincome*(1+((1.01^joblevel)-1))
+  points-progression-equation: basepoints+(basepoints*(joblevel-1)*0.01)
+  experience-progression-equation: baseexperience
+  rejoinCooldown: 3600
+  Gui:
+    Item: netherite_pickaxe
+  TNTBreak:
+    stone:
+      income: 3.0
+      experience: 0.5
+    granite:
+      income: 5.0
+      experience: 0.60
+    diorite:
+      income: 5.0
+      experience: 0.60
+    andesite:
+      income: 5.0
+      experience: 0.60
+    deepslate:
+      income: 3.0
+      experience: 0.60
+  Break:
+    pointed_dripstone:
+      income: 2.5
+      experience: 0.25
+    dripstone_block:
+      income: 10.0
+      experience: 0.25
+    andesite:
+      income: 5.0
+      experience: 0.75
+    stone:
+      income: 2.5
+      experience: 0.50
+    tuff:
+      income: 3.0
+      experience: 0.75
+    End_stone:
+      income: 4.0
+      experience: 0.70
+    basalt:
+      income: 3.0
+      experience: 0.60
+    deepslate:
+      income: 3.0
+      experience: 0.50
+    granite:
+      income: 5.0
+      experience: 0.75
+    diorite:
+      income: 5.0
+      experience: 0.75
+    sandstone:
+      income: 5.0
+      experience: 0.75
+    chiseled_sandstone:
+      income: 6.0
+      experience: 0.75
+    cut_sandstone:
+      income: 5.0
+      experience: 0.75
+    coal_ore:
+      income: 25.0
+      experience: 10.0
+    deepslate_coal_ore:
+      income: 25.0
+      experience: 10.0
+
+    redstone_ore:
+      income: 30.0
+      experience: 12.0
+    deepslate_redstone_ore:
+      income: 30.0
+      experience: 12
+
+    copper_ore:
+      income: 25.0
+      experience: 10.0
+    deepslate_copper_ore:
+      income: 25.0
+      experience: 10.0
+    raw_copper_block:
+      income: 25.0
+      experience: 10.0
+      
+    iron_ore:
+      income: 30.0
+      experience: 20
+    deepslate_iron_ore:
+      income: 30.0
+      experience: 20
+    raw_iron_block:
+      income: 30.0
+      experience: 20
+
+    gold_ore:
+      income: 40.0
+      experience: 20
+    deepslate_gold_ore:
+      income: 40.0
+      experience: 20
+    raw_gold_block:
+      income: 40.0
+      experience: 20
+      
+    lapis_ore:
+      income: 50.0
+      experience: 20
+    deepslate_lapis_ore:
+      income: 50.0
+      experience: 20
+
+    diamond_ore:
+      income: 250.0
+      experience: 50.0
+    deepslate_diamond_ore:
+      income: 250.0
+      experience: 50.0
+
+    emerald_ore:
+      income: 500.0
+      experience: 100
+    deepslate_emerald_ore:
+      income: 500.0
+      experience: 100
+
+    ancient_debris:
+      income: 500.0
+      experience: 100
+
+    nether_quartz_ore:
+      income: 10.0
+      experience: 4.0
+    nether_gold_ore:
+      income: 30.0
+      experience: 4.0
+    obsidian:
+      income: 2.5
+      experience: 1.0
+    netherrack:
+      income: 2.0
+      experience: 0.25
+    prismarine:
+      income: 7.0
+      experience: 0.85
+    dark_prismarine:
+      income: 7.0
+      experience: 0.85
+    terracotta:
+      income: 6.0
+      experience: 0.60
+    orange_terracotta:
+      income: 6.0
+      experience: 0.60
+    light_gray_terracotta:
+      income: 6.0
+      experience: 0.60
+    white_terracotta:
+      income: 6.0
+      experience: 0.60
+    yellow_terracotta:
+      income: 6.0
+      experience: 0.60
+    red_terracotta:
+      income: 6.0
+      experience: 0.60
+    brown_terracotta:
+      income: 6.0
+      experience: 0.60
+      
+    smooth_basalt:
+      income: 4.0
+      experience: 0.60
+    amethyst_block:
+      income: 3.0
+      experience: 0.60
+    calcite:
+      income: 3.0
+      experience: 0.60
+    budding_amethyst:
+      income: 3.0
+      experience: 0.60
+    blackstone:
+      income: 3.0
+      experience: 0.60
+    sculk:
+      income: 3.0
+      experience: 0.60
+  Place:
+    bedrock:
+      income: 0.0
+      experience: 0.0
+#    coal_ore:
+#      income: -25.0
+#      experience: -10.0
+#    deepslate_coal_ore:
+#      income: -25.0
+#      experience: -10.0
+#    redstone_ore:
+#      income: -30.0
+#      experience: -12.0
+#    deepslate_redstone_ore:
+#      income: -30.0
+#      experience: -12
+#    copper_ore:
+#      income: -25.0
+#      experience: -10.0
+#    deepslate_copper_ore:
+#      income: -25.0
+#      experience: -10.0
+#    raw_copper_block:
+#      income: -25.0
+#      experience: -10.0
+#    iron_ore:
+#      income: -30.0
+#      experience: -20
+#    deepslate_iron_ore:
+#      income: -30.0
+#      experience: -20
+#    raw_iron_block:
+#      income: -30.0
+#      experience: -20   
+#    gold_ore:
+#      income: -40.0
+#      experience: -20
+#    deepslate_gold_ore:
+#      income: -40.0
+#      experience: -20
+#    raw_gold_block:
+#      income: -40.0
+#      experience: -20         
+#    lapis_ore:
+#      income: -50.0
+#      experience: -20
+#    deepslate_lapis_ore:
+#      income: -50.0
+#      experience: -20
+#    diamond_ore:
+#      income: -500.0
+#      experience: -100.0
+#    deepslate_diamond_ore:
+#      income: -500.0
+#      experience: -100.0
+#    emerald_ore:
+#      income: -1000.0
+#      experience: -500
+#    deepslate_emerald_ore:
+#      income: -1000.0
+#      experience: -500
+#    nether_quartz_ore:
+#      income: -10.0
+#      experience: -4.0
+#    nether_gold_ore:
+#      income: -30.0
+#      experience: -4.0

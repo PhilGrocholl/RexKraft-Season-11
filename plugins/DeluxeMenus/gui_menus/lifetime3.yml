@@ -1,0 +1,2629 @@
+menu_title: 'Alltime Voting Levels 3'
+open_command:
+- alltimevotingreward3
+size: 54
+update_interval: 1
+items:
+  'glass':
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 45
+    - 46
+    - 47
+    - 49
+    - 51
+    - 52
+    - 53
+    display_name: '&r '
+  'back':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODY1NDI2YTMzZGY1OGI0NjVmMDYwMWRkOGI5YmVjMzY5MGIyMTkzZDFmOTUwM2MyY2FhYjc4ZjZjMjQzOCJ9fX0=
+    slot: 48
+    display_name: '&cGo Back'
+    lore: ''
+    left_click_commands:
+    - '[player] alltimevotingreward2'
+  'next':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTBlMGE0ZDQ4Y2Q4MjlhNmQ1ODY4OTA5ZDY0M2ZhNGFmZmQzOWU4YWU2Y2FhZjZlYzc5NjA5Y2Y3NjQ5YjFjIn19fQ==
+    slot: 50
+    display_name: '&cGo next'
+    lore: ''
+    left_click_commands:
+    - '[player] alltimevotingreward4'
+  'l1':
+    material: FURNACE_MINECART
+    slot: 9
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 73 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &71825 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.first
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '1825'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.first true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 1825 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l1a':
+    material: TNT_MINECART
+    slot: 9
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 73 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '1825'
+    lore:
+    - '&e&l'
+    - '&bRequires: &71825 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]' 
+  'l1b':
+    material: MINECART
+    slot: 9
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 73 &7[&b&l*&7]'
+    view_requirement:    
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.first
+    lore:
+    - '&e&l'
+    - '&bRequires: &71825 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'l2':
+    material: FURNACE_MINECART
+    slot: 10
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 74 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &71850 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        name:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.second
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '1850'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.second true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 1850 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l2a':
+    material: TNT_MINECART
+    slot: 10
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 74 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '1850'
+    lore:
+    - '&e&l'
+    - '&bRequires: &71850 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l2b':
+    material: MINECART
+    slot: 10
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 74 &7[&b&l*&7]'
+    view_requirement:    
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.second
+    lore:
+    - '&e&l'
+    - '&bRequires: &71850 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]'
+  'l3':
+    material: FURNACE_MINECART
+    slot: 11
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 75 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &71875 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.third
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '1875'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.third true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 1875 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]' 
+  'l3a':
+    material: TNT_MINECART
+    slot: 11
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 75 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '1875'
+    lore:
+    - '&e&l'
+    - '&bRequires: &71875 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l3b':
+    material: MINECART
+    slot: 11
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 75 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.third
+    lore:
+    - '&e&l'
+    - '&bRequires: &71875 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]'    
+  'l4':
+    material: FURNACE_MINECART
+    slot: 12
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 76 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &71900 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.fourth
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '1900'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.fourth true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 1900 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]' 
+  'l4a':
+    material: TNT_MINECART
+    slot: 12
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 76 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '1900'
+    lore:
+    - '&e&l'
+    - '&bRequires: &71900 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l4b':
+    material: MINECART
+    slot: 12
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 76 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.fourth
+    lore:
+    - '&e&l'
+    - '&bRequires: &71900 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]'     
+  'l5':
+    material: FURNACE_MINECART
+    slot: 13
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 77 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &71925 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.fifth
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '1925'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.fifth true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 1925 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l5a':
+    material: TNT_MINECART
+    slot: 13
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 77 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '1925'
+    lore:
+    - '&e&l'
+    - '&bRequires: &71925 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l5b':
+    material: MINECART
+    slot: 13
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 77 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.fifth
+    lore:
+    - '&e&l'
+    - '&bRequires: &71925 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]'     
+  'l6':
+    material: FURNACE_MINECART
+    slot: 14
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 78 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &71950 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.six
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '1950'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.six true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 1950 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]' 
+  'l6a':
+    material: TNT_MINECART
+    slot: 14
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 78 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '1950'
+    lore:
+    - '&e&l'
+    - '&bRequires: &71950 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l6b':
+    material: MINECART
+    slot: 14
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 78 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.six
+    lore:
+    - '&e&l'
+    - '&bRequires: &71950 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]'       
+  'l7':
+    material: FURNACE_MINECART
+    slot: 15
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 79 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &71975 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.seven
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '1975'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.seven true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 1975 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l7a':
+    material: TNT_MINECART
+    slot: 15
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 79 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '1975'
+    lore:
+    - '&e&l'
+    - '&bRequires: &71975 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l7b':
+    material: MINECART
+    slot: 15
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 79 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.seven
+    lore:
+    - '&e&l'
+    - '&bRequires: &71975 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]'
+  'l8':
+    material: FURNACE_MINECART
+    slot: 16
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 80 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72000 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.eight
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2000'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.eight true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2000 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l8a':
+    material: TNT_MINECART
+    slot: 16
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 80 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2000'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72000 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l8b':
+    material: MINECART
+    slot: 16
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 80 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.eight
+    lore:
+    - '&e&l'
+    - '&bRequires: &72000 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]'
+  'l9':
+    material: FURNACE_MINECART
+    slot: 17
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 81 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72025 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.nine
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2025'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.nine true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2025 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l9a':
+    material: TNT_MINECART
+    slot: 17
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 81 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2025'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72025 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l9b':
+    material: MINECART
+    slot: 17
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 81 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.nine
+    lore:
+    - '&e&l'
+    - '&bRequires: &72025 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]' 
+  'l10':
+    material: FURNACE_MINECART
+    slot: 18
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 82 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72050 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.ten
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2050'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.ten true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2050 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l10a':
+    material: TNT_MINECART
+    slot: 18
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 82 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2050'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72050 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l10b':
+    material: MINECART
+    slot: 18
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 82 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.ten
+    lore:
+    - '&e&l'
+    - '&bRequires: &72050 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]' 
+  'l11':
+    material: FURNACE_MINECART
+    slot: 19
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 83 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72075 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.eleven
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2075'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.eleven true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2075 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l11a':
+    material: TNT_MINECART
+    slot: 19
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 83 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2075'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72075 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l11b':
+    material: MINECART
+    slot: 19
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 83 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.eleven
+    lore:
+    - '&e&l'
+    - '&bRequires: &72075 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]'  
+  'l12':
+    material: FURNACE_MINECART
+    slot: 20
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 84 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72100 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.twelve
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2100'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.twelve true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2100 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l12a':
+    material: TNT_MINECART
+    slot: 20
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 84 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2100'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72100 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l12b':
+    material: MINECART
+    slot: 20
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 84 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.twelve
+    lore:
+    - '&e&l'
+    - '&bRequires: &72100 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]' 
+  'l13':
+    material: FURNACE_MINECART
+    slot: 21
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 85 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72125 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.thirteen
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2125'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.thirteen true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2125 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l13a':
+    material: TNT_MINECART
+    slot: 21
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 85 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2125'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72125 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l13b':
+    material: MINECART
+    slot: 21
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 85 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.thirteen
+    lore:
+    - '&e&l'
+    - '&bRequires: &72125 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]'
+  'l14':
+    material: FURNACE_MINECART
+    slot: 22
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 86 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72150 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.fourteen
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2150'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.fourteen true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2150 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l14a':
+    material: TNT_MINECART
+    slot: 22
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 86 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2150'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72150 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l14b':
+    material: MINECART
+    slot: 22
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 86 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.fourteen
+    lore:
+    - '&e&l'
+    - '&bRequires: &72150 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]' 
+  'l15':
+    material: FURNACE_MINECART
+    slot: 23
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 87 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72175 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.fifteen
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2175'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.fifteen true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2175 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l15a':
+    material: TNT_MINECART
+    slot: 23
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 87 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2175'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72175 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l15b':
+    material: MINECART
+    slot: 23
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 87 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.fifteen
+    lore:
+    - '&e&l'
+    - '&bRequires: &72175 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]'
+  'l16':
+    material: FURNACE_MINECART
+    slot: 24
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 88 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72200 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.sixteen
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2200'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.sixteen true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2200 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l16a':
+    material: TNT_MINECART
+    slot: 24
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 88 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2200'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72200 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l16b':
+    material: MINECART
+    slot: 24
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 88 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.sixteen
+    lore:
+    - '&e&l'
+    - '&bRequires: &72200 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]'
+  'l17':
+    material: FURNACE_MINECART
+    slot: 25
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 89 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72225 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.seventeen
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2225'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.seventeen true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2225 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l17a':
+    material: TNT_MINECART
+    slot: 25
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 89 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2225'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72225 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l17b':
+    material: MINECART
+    slot: 25
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 89 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.seventeen
+    lore:
+    - '&e&l'
+    - '&bRequires: &72225 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]'
+  'l18':
+    material: FURNACE_MINECART
+    slot: 26
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 90 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72250 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.eightteen
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2250'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.eightteen true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2250 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l18a':
+    material: TNT_MINECART
+    slot: 26
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 90 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2250'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72250 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l18b':
+    material: MINECART
+    slot: 26
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 90 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.eightteen
+    lore:
+    - '&e&l'
+    - '&bRequires: &72250 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]' 
+  'l19':
+    material: FURNACE_MINECART
+    slot: 27
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 91 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72275 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.nineteen
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2275'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.nineteen true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2275 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l19a':
+    material: TNT_MINECART
+    slot: 27
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 91 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2275'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72275 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l19b':
+    material: MINECART
+    slot: 27
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 91 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.nineteen
+    lore:
+    - '&e&l'
+    - '&bRequires: &72275 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]' 
+  'l20':
+    material: FURNACE_MINECART
+    slot: 28
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 92 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72300 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.twenty
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2300'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.twenty true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2300 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l20a':
+    material: TNT_MINECART
+    slot: 28
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 92 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2300'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72300 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l20b':
+    material: MINECART
+    slot: 28
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 92 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.twenty
+    lore:
+    - '&e&l'
+    - '&bRequires: &72300 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]'
+  'l21':
+    material: FURNACE_MINECART
+    slot: 29
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 93 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72325 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.twentyone
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2325'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.twentyone true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2325 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l21a':
+    material: TNT_MINECART
+    slot: 29
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 93 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2325'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72325 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l21b':
+    material: MINECART
+    slot: 29
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 93 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.twentyone
+    lore:
+    - '&e&l'
+    - '&bRequires: &72325 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]' 
+  'l22':
+    material: FURNACE_MINECART
+    slot: 30
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 94 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72350 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.twentytwo
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2350'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.twentytwo true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2350 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l22a':
+    material: TNT_MINECART
+    slot: 30
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 94 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2350'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72350 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l22b':
+    material: MINECART
+    slot: 30
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 94 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.twentytwo
+    lore:
+    - '&e&l'
+    - '&bRequires: &72350 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]' 
+  'l23':
+    material: FURNACE_MINECART
+    slot: 31
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 95 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72375 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.twentythree
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2375'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.twentythree true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2375 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l23a':
+    material: TNT_MINECART
+    slot: 31
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 95 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2375'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72375 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l23b':
+    material: MINECART
+    slot: 31
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 95 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.twentythree
+    lore:
+    - '&e&l'
+    - '&bRequires: &72375 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]'
+  'l24':
+    material: FURNACE_MINECART
+    slot: 32
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 96 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72400 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.twentyfour
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2400'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.twentyfour true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2400 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l24a':
+    material: TNT_MINECART
+    slot: 32
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 96 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2400'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72400 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l24b':
+    material: MINECART
+    slot: 32
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 96 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.twentyfour
+    lore:
+    - '&e&l'
+    - '&bRequires: &72400 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    left_click_commands:
+    - '[refresh]'
+  'l25':
+    material: FURNACE_MINECART
+    slot: 33
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 97 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72425 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.twentyfive
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2425'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.twentyfive true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2425 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l25a':
+    material: TNT_MINECART
+    slot: 33
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 97 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2425'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72425 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l25b':
+    material: MINECART
+    slot: 33
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 97 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.twentyfive
+    lore:
+    - '&e&l'
+    - '&bRequires: &72425 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'l26':
+    material: FURNACE_MINECART
+    slot: 34
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 98 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72450 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.twentysix
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2450'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.twentysix true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2450 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l26a':
+    material: TNT_MINECART
+    slot: 34
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 98 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2450'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72450 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l26b':
+    material: MINECART
+    slot: 34
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 98 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.twentysix
+    lore:
+    - '&e&l'
+    - '&bRequires: &72450 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]' 
+  'l27':
+    material: FURNACE_MINECART
+    slot: 35
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 99 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72475 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.twentyseven
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2475'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.twentyseven true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2475 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l27a':
+    material: TNT_MINECART
+    slot: 35
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 99 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2475'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72475 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l27b':
+    material: MINECART
+    slot: 35
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 99 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.twentyseven
+    lore:
+    - '&e&l'
+    - '&bRequires: &72475 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'l28':
+    material: FURNACE_MINECART
+    slot: 36
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 100 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72500 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.twentyeight
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2500'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.twentyeight true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2500 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l28a':
+    material: TNT_MINECART
+    slot: 36
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 100 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2500'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72500 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l28b':
+    material: MINECART
+    slot: 36
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 100 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.twentyeight
+    lore:
+    - '&e&l'
+    - '&bRequires: &72500 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'l29':
+    material: FURNACE_MINECART
+    slot: 37
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 101 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72525 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.twentynine
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2525'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.twentynine true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2525 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l29a':
+    material: TNT_MINECART
+    slot: 37
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 101 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2525'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72525 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l29b':
+    material: MINECART
+    slot: 37
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 101 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.twentynine
+    lore:
+    - '&e&l'
+    - '&bRequires: &72525 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]' 
+  'l30':
+    material: FURNACE_MINECART
+    slot: 38
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 102 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72550 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.thirty
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2550'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.thirty true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2550 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l30a':
+    material: TNT_MINECART
+    slot: 38
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 102 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2550'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72550 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l30b':
+    material: MINECART
+    slot: 38
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 102 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.thirty
+    lore:
+    - '&e&l'
+    - '&bRequires: &72550 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'  
+  'l31':
+    material: FURNACE_MINECART
+    slot: 39
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 103 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72575 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.thirtyone
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2575'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.thirtyone true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2575 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l31a':
+    material: TNT_MINECART
+    slot: 39
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 103 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2575'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72575 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l31b':
+    material: MINECART
+    slot: 39
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 103 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.thirtyone
+    lore:
+    - '&e&l'
+    - '&bRequires: &72575 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'l32':
+    material: FURNACE_MINECART
+    slot: 40
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 104 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72600 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.thirtytwo
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2600'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.thirtytwo true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2600 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l32a':
+    material: TNT_MINECART
+    slot: 40
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 104 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2600'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72600 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l32b':
+    material: MINECART
+    slot: 40
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 104 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.thirtytwo
+    lore:
+    - '&e&l'
+    - '&bRequires: &72600 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'l33':
+    material: FURNACE_MINECART
+    slot: 41
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 105 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72625 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.thirtythree
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2625'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.thirtythree true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2625 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l33a':
+    material: TNT_MINECART
+    slot: 41
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 105 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2625'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72625 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l33b':
+    material: MINECART
+    slot: 41
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 105 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.thirtythree
+    lore:
+    - '&e&l'
+    - '&bRequires: &72625 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'
+  'l34':
+    material: FURNACE_MINECART
+    slot: 42
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 106 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72650 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.thirtyfour
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2650'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.thirtyfour true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2650 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l34a':
+    material: TNT_MINECART
+    slot: 42
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 106 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2650'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72650 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l34b':
+    material: MINECART
+    slot: 42
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 106 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.thirtyfour
+    lore:
+    - '&e&l'
+    - '&bRequires: &72650 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]' 
+  'l35':
+    material: FURNACE_MINECART
+    slot: 43
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 107 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72675 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.thirtyfive
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2675'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.thirtyfive true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2675 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l35a':
+    material: TNT_MINECART
+    slot: 43
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 107 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2675'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72675 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l35b':
+    material: MINECART
+    slot: 43
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 107 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.thirtyfive
+    lore:
+    - '&e&l'
+    - '&bRequires: &72675 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]' 
+  'l36':
+    material: FURNACE_MINECART
+    slot: 44
+    priority: 1
+    display_name: '&7[&b&l*&7] &eLevel 108 &7[&b&l*&7]'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72700 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    view_requirement:
+      requirements:
+        perms:
+          type: "!has permission"
+          permission: thirdalltimereward.thirtysix
+
+        anything_here:
+          type: '>='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2700'
+    left_click_commands:
+    - '[console] lp user %player_name% permission set thirdalltimereward.thirtysix true'
+    - '[console] broadcast &7[&bAllTime&7] %player_name% Claimed their 2700 votes milestone rewards.'
+    - '[console] voucher give randomepic 1 %player_name%'
+    - '[console] voucher give randomrare 2 %player_name%'
+    - '[console] voucher give randomcommon 3 %player_name%'
+    - '[refresh]'
+  'l36a':
+    material: TNT_MINECART
+    slot: 44
+    priority: 2
+    display_name: '&7[&b&l*&7] &eLevel 108 &7[&b&l*&7]'
+    view_requirement:
+      requirements:    
+        anything_here:
+          type: '<='
+          input: '%VotingPlugin_Total_AllTime%'
+          output: '2700'
+    lore:
+    - '&e&l'
+    - '&bRequires: &72700 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'    
+    - '&bVote more to get this reward'
+    left_click_commands:
+    - '[refresh]'    
+  'l36b':
+    material: MINECART
+    slot: 44
+    priority: 3
+    display_name: '&7[&b&l*&7] &eLevel 108 &7[&b&l*&7]'
+    view_requirement:
+      requirements:
+        perms:
+          type: has permission
+          permission: thirdalltimereward.thirtysix
+    lore:
+    - '&e&l'
+    - '&bRequires: &72700 Votes'
+    - '&bRewards:'
+    - '&f&l➥ &71x Epic Mystery Box'
+    - '&f&l➥ &72x Rare Mystery Boxes'
+    - '&f&l➥ &73x Common Mystery Boxes'
+    - '&e&l'
+    left_click_commands:
+    - '[refresh]'

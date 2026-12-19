@@ -1,0 +1,91 @@
+name: bosun
+permissions:
+- cmi.armorstand.*:
+    value: false
+    context:
+      world: spawn
+- cmi.armorstand:
+    value: false
+    context:
+      world: spawn
+- cmi.command.armorstand:
+    value: false
+    context:
+      world: spawn
+- auction.listings.amount.20
+- auction.listings.amount.bosun
+- cmi.armorstand
+- cmi.armorstand.hands
+- cmi.armorstand.offhand
+- cmi.command.armorstand
+- cmi.command.armorstand.arms
+- cmi.command.armorstand.body
+- cmi.command.armorstand.glow
+- cmi.command.armorstand.gravity
+- cmi.command.armorstand.head
+- cmi.command.armorstand.interactable:
+    value: false
+- cmi.command.armorstand.invulnerable:
+    value: false
+- cmi.command.armorstand.leftarm
+- cmi.command.armorstand.leftleg
+- cmi.command.armorstand.name
+- cmi.command.armorstand.plate
+- cmi.command.armorstand.pos
+- cmi.command.armorstand.rightarm
+- cmi.command.armorstand.rightleg
+- cmi.command.armorstand.size
+- cmi.command.armorstand.torso
+- cmi.command.armorstand.updateitems
+- cmi.command.armorstand.visible
+- cmi.command.dye
+- cmi.command.scavenge
+- cmi.command.se
+- cmi.command.sethome.20
+- cmi.command.top
+- cmi.kit.bosun
+- cmi.kit.navigator:
+    value: false
+- cmi.kit.weekly
+- cmi.openshulker.shift
+- crazyauctions.bid.20
+- crazyauctions.sell.20
+- displayname.Bosun
+- fastplace.amount.10
+- fastplace.height.10
+- fastplace.max.10
+- gpflags.flag.nofluidflow
+- gpflags.flag.noiceform
+- gpflags.flag.nosnowform
+- gpflags.flag.novehicle
+- gpflags.flag.raidmemberonly
+- gpflags.nofluidflow
+- gpflags.noiceform
+- gpflags.nosnowform
+- gpflags.novehicle
+- gpflags.raidmemberonly
+- rkupgrades.skip.auction_house.7
+- rkupgrades.skip.auction_house.8
+- rkupgrades.skip.auction_house.9
+- rkupgrades.skip.fastplace_command.3
+- rkupgrades.skip.kits.8
+- rkupgrades.skip.other_commands.5
+- rkupgrades.skip.useful_commands.8
+- shopguiplus.sell.all
+- shopguiplus.sell.hand
+- shopguiplus.sell.hand.all
+- upgrades.auctionhouse.extra.ninth.claimed
+- upgrades.fastplace.perks.second.claimed
+- upgrades.fastplace.perks.third.claimed
+- upgrades.kits.extra.eighth.claimed
+- upgrades.other.commands.fifth.claimed
+- upgrades.useful.commands.eighth.claimed
+- upgrades.useful.commands.fifth.claimed
+- upgrades.useful.commands.seventh.claimed
+- weight.350
+- zauctionhouse.max.20
+parents:
+- navigator
+prefixes:
+- '&r&x&2&1&b&1&8&fB&x&4&6&d&7&b&9o&x&6&b&f&d&e&3s&x&7&8&d&f&d&bu&x&8&5&c&0&d&2n&r':
+    priority: 350

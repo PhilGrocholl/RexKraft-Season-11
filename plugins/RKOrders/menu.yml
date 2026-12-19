@@ -1,0 +1,186 @@
+# RKOrders — GUI layout (each menu is fully self-contained)
+# Title format: <black><st>-(*)-</st> <black>Menu Name</black> <black><st>-(*)-</st>
+
+marketplace:
+  size: 54
+  title: "        <black><st>-(*)-</st> <black>Orders</black> <black><st>-(*)-</st>"
+  order-slots: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44]
+  empty:
+    slot: 22
+    material: BARRIER
+    name: "<gray>No orders here</gray>"
+    lore:
+      - "<dark_gray>Check another tab or create one via command</dark_gray>"
+  navigation:
+    marketplace:
+      slot: 49
+      material: COMPASS
+      name: "<gold>All Orders</gold>"
+      lore:
+        - "<gray>Browse active marketplace orders</gray>"
+    your-orders:
+      slot: 45
+      material: CHEST
+      name: "<yellow>Your Orders</yellow>"
+      lore:
+        - "<gray>Active, partial, and claimable orders</gray>"
+    history:
+      slot: 52
+      material: BOOK
+      name: "<aqua>History</aqua>"
+      lore:
+        - "<gray>Completed and cancelled orders</gray>"
+    expired:
+      slot: 53
+      material: BARRIER
+      name: "<red>Expired</red>"
+      lore:
+        - "<gray>Orders that timed out</gray>"
+    prev-page:
+      slot: 48
+      material: ARROW
+      name: "<gray>« Previous</gray>"
+    next-page:
+      slot: 50
+      material: ARROW
+      name: "<gray>Next »</gray>"
+    filler-slots: [46, 47, 48, 49, 50, 51, 52, 53]
+
+your-orders:
+  size: 54
+  title: "     <black><st>-(*)-</st> <black>Your Orders</black> <black><st>-(*)-</st>"
+  order-slots: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44]
+  empty:
+    slot: 22
+    material: BARRIER
+    name: "<gray>No orders here</gray>"
+    lore:
+      - "<dark_gray>Check another tab or create one via command</dark_gray>"
+  navigation:
+    marketplace:
+      slot: 49
+      material: COMPASS
+      name: "<gold>All Orders</gold>"
+      lore:
+        - "<gray>Browse active marketplace orders</gray>"
+    your-orders:
+      slot: 45
+      material: CHEST
+      name: "<yellow>Your Orders</yellow>"
+      lore:
+        - "<gray>Active, partial, and claimable orders</gray>"
+    history:
+      slot: 52
+      material: BOOK
+      name: "<aqua>History</aqua>"
+      lore:
+        - "<gray>Completed and cancelled orders</gray>"
+    expired:
+      slot: 53
+      material: BARRIER
+      name: "<red>Expired</red>"
+      lore:
+        - "<gray>Orders that timed out</gray>"
+    prev-page:
+      slot: 48
+      material: ARROW
+      name: "<gray>« Previous</gray>"
+    next-page:
+      slot: 50
+      material: ARROW
+      name: "<gray>Next »</gray>"
+    filler-slots: [46, 47, 48, 49, 50, 51, 52, 53]
+
+history:
+  size: 54
+  title: "    	<black><st>-(*)-</st> <black>Order History</black> <black><st>-(*)-</st>"
+  order-slots: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44]
+  empty:
+    slot: 22
+    material: BARRIER
+    name: "<gray>No orders here</gray>"
+    lore:
+      - "<dark_gray>Check another tab or create one via command</dark_gray>"
+  navigation:
+    marketplace:
+      slot: 49
+      material: COMPASS
+      name: "<gold>All Orders</gold>"
+      lore:
+        - "<gray>Browse active marketplace orders</gray>"
+    your-orders:
+      slot: 45
+      material: CHEST
+      name: "<yellow>Your Orders</yellow>"
+      lore:
+        - "<gray>Active, partial, and claimable orders</gray>"
+    history:
+      slot: 52
+      material: BOOK
+      name: "<aqua>History</aqua>"
+      lore:
+        - "<gray>Completed and cancelled orders</gray>"
+    expired:
+      slot: 53
+      material: BARRIER
+      name: "<red>Expired</red>"
+      lore:
+        - "<gray>Orders that timed out</gray>"
+    prev-page:
+      slot: 48
+      material: ARROW
+      name: "<gray>« Previous</gray>"
+    next-page:
+      slot: 50
+      material: ARROW
+      name: "<gray>Next »</gray>"
+    filler-slots: [46, 47, 48, 49, 50, 51, 52, 53]
+
+expired:
+  size: 54
+  title: "   <black><st>-(*)-</st> <black>Expired Orders</black> <black><st>-(*)-</st>"
+  order-slots: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44]
+  empty:
+    slot: 22
+    material: BARRIER
+    name: "<gray>No orders here</gray>"
+    lore:
+      - "<dark_gray>Check another tab or create one via command</dark_gray>"
+  navigation:
+    marketplace:
+      slot: 49
+      material: COMPASS
+      name: "<gold>All Orders</gold>"
+      lore:
+        - "<gray>Browse active marketplace orders</gray>"
+    your-orders:
+      slot: 45
+      material: CHEST
+      name: "<yellow>Your Orders</yellow>"
+      lore:
+        - "<gray>Active, partial, and claimable orders</gray>"
+    history:
+      slot: 52
+      material: BOOK
+      name: "<aqua>History</aqua>"
+      lore:
+        - "<gray>Completed and cancelled orders</gray>"
+    expired:
+      slot: 53
+      material: BARRIER
+      name: "<red>Expired</red>"
+      lore:
+        - "<gray>Orders that timed out</gray>"
+    prev-page:
+      slot: 48
+      material: ARROW
+      name: "<gray>« Previous</gray>"
+    next-page:
+      slot: 50
+      material: ARROW
+      name: "<gray>Next »</gray>"
+    filler-slots: [46, 47, 48, 49, 50, 51, 52, 53]
+
+filler:
+  material: GRAY_STAINED_GLASS_PANE
+  name: " "

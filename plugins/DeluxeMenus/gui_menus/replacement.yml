@@ -1,0 +1,837 @@
+menu_title: '   &8&m-(*)-&8 Crate Key Exchanger &m-(*)-'
+open_command:
+- replacekeys
+- replacekey
+- keyreplace
+- keyexchanger
+- convertkeys
+register_command: true
+size: 54
+
+items:
+  # ==========================================
+  # DECORATIVE BORDER GLASS
+  # ==========================================
+  'border_glass':
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 17
+    - 18
+    - 26
+    - 27
+    - 35
+    - 36
+    - 44
+    - 45
+    - 53
+    display_name: '&r '
+
+  # =========================================================================
+  # ROW 1: VOTE CRATE KEY (TRIAL_KEY)
+  # Slots: 10 (1x) | 11 (4x) | 12 (8x) | 13 [Empty] | 14 (16x) | 15 (32x) | 16 (64x)
+  # =========================================================================
+  'vote_1':
+    material: TRIAL_KEY
+    amount: 1
+    slot: 10
+    display_name: '&bReplace 1x Vote Crate Key'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e1x &fVote Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 1x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:TRIAL_KEY,namecontains:Vote,amt:1%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e1x &bVote Crate Key &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% vote 1'
+    - '[placeholder] %checkitem_remove_mat:TRIAL_KEY,namecontains:Vote,amt:1%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e1x &bVote Crate Key&a.'
+
+  'vote_4':
+    material: TRIAL_KEY
+    amount: 4
+    slot: 11
+    display_name: '&bReplace 4x Vote Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e4x &fVote Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 4x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:TRIAL_KEY,namecontains:Vote,amt:4%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e4x &bVote Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% vote 4'
+    - '[placeholder] %checkitem_remove_mat:TRIAL_KEY,namecontains:Vote,amt:4%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e4x &bVote Crate Keys&a.'
+
+  'vote_8':
+    material: TRIAL_KEY
+    amount: 8
+    slot: 12
+    display_name: '&bReplace 8x Vote Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e8x &fVote Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 8x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:TRIAL_KEY,namecontains:Vote,amt:8%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e8x &bVote Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% vote 8'
+    - '[placeholder] %checkitem_remove_mat:TRIAL_KEY,namecontains:Vote,amt:8%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e8x &bVote Crate Keys&a.'
+
+  'vote_16':
+    material: TRIAL_KEY
+    amount: 16
+    slot: 14
+    display_name: '&bReplace 16x Vote Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e16x &fVote Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 16x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:TRIAL_KEY,namecontains:Vote,amt:16%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e16x &bVote Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% vote 16'
+    - '[placeholder] %checkitem_remove_mat:TRIAL_KEY,namecontains:Vote,amt:16%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e16x &bVote Crate Keys&a.'
+
+  'vote_32':
+    material: TRIAL_KEY
+    amount: 32
+    slot: 15
+    display_name: '&bReplace 32x Vote Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e32x &fVote Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 32x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:TRIAL_KEY,namecontains:Vote,amt:32%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e32x &bVote Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% vote 32'
+    - '[placeholder] %checkitem_remove_mat:TRIAL_KEY,namecontains:Vote,amt:32%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e32x &bVote Crate Keys&a.'
+
+  'vote_64':
+    material: TRIAL_KEY
+    amount: 64
+    slot: 16
+    display_name: '&bReplace 64x Vote Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e64x &fVote Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 64x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:TRIAL_KEY,namecontains:Vote,amt:64%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e64x &bVote Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% vote 64'
+    - '[placeholder] %checkitem_remove_mat:TRIAL_KEY,namecontains:Vote,amt:64%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e64x &bVote Crate Keys&a.'
+
+  # =========================================================================
+  # ROW 2: SPAWNER CRATE KEY (OMINOUS_TRIAL_KEY)
+  # Slots: 19 (1x) | 20 (4x) | 21 (8x) | 22 [Empty] | 23 (16x) | 24 (32x) | 25 (64x)
+  # =========================================================================
+  'spawner_1':
+    material: OMINOUS_TRIAL_KEY
+    amount: 1
+    slot: 19
+    display_name: '&eReplace 1x Spawner Crate Key'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e1x &fSpawner Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 1x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Spawner,amt:1%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e1x &eSpawner Crate Key &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% spawner 1'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Spawner,amt:1%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e1x &eSpawner Crate Key&a.'
+
+  'spawner_4':
+    material: OMINOUS_TRIAL_KEY
+    amount: 4
+    slot: 20
+    display_name: '&eReplace 4x Spawner Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e4x &fSpawner Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 4x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Spawner,amt:4%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e4x &eSpawner Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% spawner 4'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Spawner,amt:4%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e4x &eSpawner Crate Keys&a.'
+
+  'spawner_8':
+    material: OMINOUS_TRIAL_KEY
+    amount: 8
+    slot: 21
+    display_name: '&eReplace 8x Spawner Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e8x &fSpawner Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 8x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Spawner,amt:8%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e8x &eSpawner Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% spawner 8'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Spawner,amt:8%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e8x &eSpawner Crate Keys&a.'
+
+  'spawner_16':
+    material: OMINOUS_TRIAL_KEY
+    amount: 16
+    slot: 23
+    display_name: '&eReplace 16x Spawner Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e16x &fSpawner Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 16x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Spawner,amt:16%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e16x &eSpawner Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% spawner 16'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Spawner,amt:16%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e16x &eSpawner Crate Keys&a.'
+
+  'spawner_32':
+    material: OMINOUS_TRIAL_KEY
+    amount: 32
+    slot: 24
+    display_name: '&eReplace 32x Spawner Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e32x &fSpawner Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 32x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Spawner,amt:32%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e32x &eSpawner Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% spawner 32'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Spawner,amt:32%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e32x &eSpawner Crate Keys&a.'
+
+  'spawner_64':
+    material: OMINOUS_TRIAL_KEY
+    amount: 64
+    slot: 25
+    display_name: '&eReplace 64x Spawner Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e64x &fSpawner Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 64x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Spawner,amt:64%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e64x &eSpawner Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% spawner 64'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Spawner,amt:64%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e64x &eSpawner Crate Keys&a.'
+
+  # =========================================================================
+  # ROW 3: INFINITY CRATE KEY (OMINOUS_TRIAL_KEY)
+  # Slots: 28 (1x) | 29 (4x) | 30 (8x) | 31 [Empty] | 32 (16x) | 33 (32x) | 34 (64x)
+  # =========================================================================
+  'infinity_1':
+    material: OMINOUS_TRIAL_KEY
+    amount: 1
+    slot: 28
+    display_name: '&dReplace 1x Infinity Crate Key'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e1x &fInfinity Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 1x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Infinity,amt:1%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e1x &dInfinity Crate Key &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% infinity 1'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Infinity,amt:1%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e1x &dInfinity Crate Key&a.'
+
+  'infinity_4':
+    material: OMINOUS_TRIAL_KEY
+    amount: 4
+    slot: 29
+    display_name: '&dReplace 4x Infinity Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e4x &fInfinity Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 4x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Infinity,amt:4%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e4x &dInfinity Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% infinity 4'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Infinity,amt:4%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e4x &dInfinity Crate Keys&a.'
+
+  'infinity_8':
+    material: OMINOUS_TRIAL_KEY
+    amount: 8
+    slot: 30
+    display_name: '&dReplace 8x Infinity Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e8x &fInfinity Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 8x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Infinity,amt:8%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e8x &dInfinity Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% infinity 8'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Infinity,amt:8%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e8x &dInfinity Crate Keys&a.'
+
+  'infinity_16':
+    material: OMINOUS_TRIAL_KEY
+    amount: 16
+    slot: 32
+    display_name: '&dReplace 16x Infinity Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e16x &fInfinity Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 16x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Infinity,amt:16%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e16x &dInfinity Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% infinity 16'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Infinity,amt:16%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e16x &dInfinity Crate Keys&a.'
+
+  'infinity_32':
+    material: OMINOUS_TRIAL_KEY
+    amount: 32
+    slot: 33
+    display_name: '&dReplace 32x Infinity Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e32x &fInfinity Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 32x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Infinity,amt:32%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e32x &dInfinity Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% infinity 32'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Infinity,amt:32%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e32x &dInfinity Crate Keys&a.'
+
+  'infinity_64':
+    material: OMINOUS_TRIAL_KEY
+    amount: 64
+    slot: 34
+    display_name: '&dReplace 64x Infinity Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e64x &fInfinity Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 64x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Infinity,amt:64%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e64x &dInfinity Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% infinity 64'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Infinity,amt:64%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e64x &dInfinity Crate Keys&a.'
+
+  # =========================================================================
+  # ROW 4: BATTLEPASS CRATE KEY (OMINOUS_TRIAL_KEY)
+  # Slots: 37 (1x) | 38 (4x) | 39 (8x) | 40 [Empty] | 41 (16x) | 42 (32x) | 43 (64x)
+  # =========================================================================
+  'battlepass_1':
+    material: OMINOUS_TRIAL_KEY
+    amount: 1
+    slot: 37
+    display_name: '&6Replace 1x BattlePass Crate Key'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e1x &fBattlePass Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 1x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Battle,amt:1%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e1x &6BattlePass Crate Key &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% battlepass 1'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Battle,amt:1%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e1x &6BattlePass Crate Key&a.'
+
+  'battlepass_4':
+    material: OMINOUS_TRIAL_KEY
+    amount: 4
+    slot: 38
+    display_name: '&6Replace 4x BattlePass Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e4x &fBattlePass Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 4x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Battle,amt:4%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e4x &6BattlePass Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% battlepass 4'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Battle,amt:4%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e4x &6BattlePass Crate Keys&a.'
+
+  'battlepass_8':
+    material: OMINOUS_TRIAL_KEY
+    amount: 8
+    slot: 39
+    display_name: '&6Replace 8x BattlePass Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e8x &fBattlePass Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 8x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Battle,amt:8%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e8x &6BattlePass Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% battlepass 8'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Battle,amt:8%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e8x &6BattlePass Crate Keys&a.'
+
+  'battlepass_16':
+    material: OMINOUS_TRIAL_KEY
+    amount: 16
+    slot: 41
+    display_name: '&6Replace 16x BattlePass Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e16x &fBattlePass Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 16x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Battle,amt:16%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e16x &6BattlePass Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% battlepass 16'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Battle,amt:16%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e16x &6BattlePass Crate Keys&a.'
+
+  'battlepass_32':
+    material: OMINOUS_TRIAL_KEY
+    amount: 32
+    slot: 42
+    display_name: '&6Replace 32x BattlePass Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e32x &fBattlePass Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 32x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Battle,amt:32%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e32x &6BattlePass Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% battlepass 32'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Battle,amt:32%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e32x &6BattlePass Crate Keys&a.'
+
+  'battlepass_64':
+    material: OMINOUS_TRIAL_KEY
+    amount: 64
+    slot: 43
+    display_name: '&6Replace 64x BattlePass Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e64x &fBattlePass Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 64x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Battle,amt:64%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e64x &6BattlePass Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% battlepass 64'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Battle,amt:64%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e64x &6BattlePass Crate Keys&a.'
+
+  # =========================================================================
+  # ROW 5: MONTHLY CRATE KEY (OMINOUS_TRIAL_KEY)
+  # Slots: 46 (1x) | 47 (4x) | 48 (8x) | 49 [Empty] | 50 (16x) | 51 (32x) | 52 (64x)
+  # =========================================================================
+  'monthly_1':
+    material: OMINOUS_TRIAL_KEY
+    amount: 1
+    slot: 46
+    display_name: '&cReplace 1x Monthly Crate Key'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e1x &fMonthly Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 1x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Monthly,amt:1%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e1x &cMonthly Crate Key &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% monthly 1'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Monthly,amt:1%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e1x &cMonthly Crate Key&a.'
+
+  'monthly_4':
+    material: OMINOUS_TRIAL_KEY
+    amount: 4
+    slot: 47
+    display_name: '&cReplace 4x Monthly Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e4x &fMonthly Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 4x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Monthly,amt:4%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e4x &cMonthly Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% monthly 4'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Monthly,amt:4%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e4x &cMonthly Crate Keys&a.'
+
+  'monthly_8':
+    material: OMINOUS_TRIAL_KEY
+    amount: 8
+    slot: 48
+    display_name: '&cReplace 8x Monthly Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e8x &fMonthly Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 8x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Monthly,amt:8%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e8x &cMonthly Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% monthly 8'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Monthly,amt:8%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e8x &cMonthly Crate Keys&a.'
+
+  'monthly_16':
+    material: OMINOUS_TRIAL_KEY
+    amount: 16
+    slot: 50
+    display_name: '&cReplace 16x Monthly Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e16x &fMonthly Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 16x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Monthly,amt:16%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e16x &cMonthly Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% monthly 16'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Monthly,amt:16%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e16x &cMonthly Crate Keys&a.'
+
+  'monthly_32':
+    material: OMINOUS_TRIAL_KEY
+    amount: 32
+    slot: 51
+    display_name: '&cReplace 32x Monthly Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e32x &fMonthly Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 32x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Monthly,amt:32%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e32x &cMonthly Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% monthly 32'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Monthly,amt:32%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e32x &cMonthly Crate Keys&a.'
+
+  'monthly_64':
+    material: OMINOUS_TRIAL_KEY
+    amount: 64
+    slot: 52
+    display_name: '&cReplace 64x Monthly Crate Keys'
+    lore:
+    - ''
+    - '&7Cost:'
+    - '&f&l➥ &e64x &fMonthly Crate Key'
+    - ''
+    - '&a➤ Left-Click to exchange 64x'
+    left_click_requirement:
+      requirements:
+        check_key:
+          type: string contains
+          input: '%checkitem_mat:OMINOUS_TRIAL_KEY,namecontains:Monthly,amt:64%'
+          output: 'yes'
+          deny_commands:
+          - '[sound] ENTITY_VILLAGER_NO'
+          - '[message] &7(&b/ReplaceKeys&7) &cYou don''t have &e64x &cMonthly Crate Keys &cin your inventory.'
+    left_click_commands:
+    - '[console] cratekey give %player_name% monthly 64'
+    - '[placeholder] %checkitem_remove_mat:OMINOUS_TRIAL_KEY,namecontains:Monthly,amt:64%'
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[message] &7(&b/ReplaceKeys&7) &aGave you &e64x &cMonthly Crate Keys&a.'

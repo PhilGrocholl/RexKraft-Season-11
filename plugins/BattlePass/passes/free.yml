@@ -1,0 +1,345 @@
+name: 'Free'
+default-points-required: 10
+dont-give-premium-free-rewards: false # This will mean that premium users will not receive free rewards
+
+items:
+  doesnt-have-pass-item: # This is ONLY shown/used if you have dont-give-premium-free-rewards: true. This is used to make it so premium users can only have premium rewards.
+    material: 'minecart:0'
+    name: '&c&lTIER: &f%tier%'
+    lore:
+      - ''
+      - '&cYou can only claim premium rewards'
+  locked-tier-item:
+    material: 'furnace_minecart:0'
+    name: '&c&lTIER: &f%tier%'
+    lore:
+      - ''
+      - '&8 » &7Type: &fFree Reward'
+      - '&8 » &7Status: &cLocked &8[&c✘&8]'
+      - ''
+      - '&c&lREWARDS:'
+      - '%lore_addon%'
+  unlocked-tier-item:
+    material: 'chest_minecart:0'
+    name: '&a&lTIER: &f%tier%'
+    lore:
+      - ''
+      - '&8 » &7Type: &fFree Reward'
+      - '&8 » &7Status: &aUnlocked &8[&a✔&8]'
+      - ''
+      - '&c&lREWARDS:'
+      - '%lore_addon%'
+  claimed-tier-item:
+    material: 'minecart:0'
+    name: '&aTier %tier%'
+    lore:
+      - ''
+      - '&7Rewards:'
+      - '%lore_addon%'
+      - ''
+      - '&7Status: &aClaimed'
+
+tier-up-actions:
+  - '[message] {&7You reached tier &e%tier%}'
+
+tiers:
+  '1': 
+    rewards: ['1']
+    required-points: 10
+  '2':
+    rewards: ['2']
+    required-points: 10
+  '3':
+    rewards: ['3']
+    required-points: 10
+  '4':
+    rewards: ['4']
+    required-points: 10
+  '5':
+    rewards: ['5']
+    required-points: 10
+  '6':
+    rewards: ['6']
+    required-points: 10
+  '7':
+    rewards: ['7']
+    required-points: 10
+  '8':
+    rewards: ['8']
+    required-points: 10
+  '9':
+    rewards: ['9']
+    required-points: 10
+  '10':
+    rewards: ['10']
+    required-points: 10
+  '11': 
+    rewards: ['11'] 
+    required-points: 10
+  '12':
+    rewards: ['12']
+    required-points: 10
+  '13':
+    rewards: ['13']
+    required-points: 10
+  '14':
+    rewards: ['14']
+    required-points: 10
+  '15':
+    rewards: ['15']
+    required-points: 10
+  '16':
+    rewards: ['16']
+    required-points: 10
+  '17':
+    rewards: ['17']
+    required-points: 10
+  '18':
+    rewards: ['18']
+    required-points: 10
+  '19':
+    rewards: ['19']
+    required-points: 10
+  '20':
+    rewards: ['20']
+    required-points: 10
+  '21': 
+    rewards: ['21'] 
+    required-points: 10
+  '22':
+    rewards: ['22']
+    required-points: 10
+  '23':
+    rewards: ['23']
+    required-points: 10
+  '24':
+    rewards: ['24']
+    required-points: 10
+  '25':
+    rewards: ['25']
+    required-points: 10
+  '26':
+    rewards: ['26']
+    required-points: 10
+  '27':
+    rewards: ['27']
+    required-points: 10
+  '28':
+    rewards: ['28']
+    required-points: 10
+  '29':
+    rewards: ['29']
+    required-points: 10
+  '30':
+    rewards: ['30']
+    required-points: 10
+  '31': 
+    rewards: ['31'] 
+    required-points: 10
+  '32':
+    rewards: ['32']
+    required-points: 10
+  '33':
+    rewards: ['33']
+    required-points: 10
+  '34':
+    rewards: ['34']
+    required-points: 10
+  '35':
+    rewards: ['35']
+    required-points: 10
+  '36':
+    rewards: ['36']
+    required-points: 10
+  '37':
+    rewards: ['37']
+    required-points: 10
+  '38':
+    rewards: ['38']
+    required-points: 10
+  '39':
+    rewards: ['39']
+    required-points: 10
+  '40':
+    rewards: ['40']
+    required-points: 10
+  '41': 
+    rewards: ['41'] 
+    required-points: 10
+  '42':
+    rewards: ['42']
+    required-points: 10
+  '43':
+    rewards: ['43']
+    required-points: 10
+  '44':
+    rewards: ['44']
+    required-points: 10
+  '45':
+    rewards: ['45']
+    required-points: 10
+  '46': 
+    rewards: ['46'] 
+    required-points: 10
+  '47':
+    rewards: ['47']
+    required-points: 10
+  '48':
+    rewards: ['48']
+    required-points: 10
+  '49':
+    rewards: ['49']
+    required-points: 10
+  '50':
+    rewards: ['50']
+    required-points: 10
+  '51': 
+    rewards: ['51']
+    required-points: 10
+  '52':
+    rewards: ['52']
+    required-points: 10
+  '53':
+    rewards: ['53']
+    required-points: 10
+  '54':
+    rewards: ['54']
+    required-points: 10
+  '55':
+    rewards: ['55']
+    required-points: 10
+  '56':
+    rewards: ['56']
+    required-points: 10
+  '57':
+    rewards: ['57']
+    required-points: 10
+  '58':
+    rewards: ['58']
+    required-points: 10
+  '59':
+    rewards: ['59']
+    required-points: 10
+  '60':
+    rewards: ['60']
+    required-points: 10
+  '61': 
+    rewards: ['61'] 
+    required-points: 10
+  '62':
+    rewards: ['62']
+    required-points: 10
+  '63':
+    rewards: ['63']
+    required-points: 10
+  '64':
+    rewards: ['64']
+    required-points: 10
+  '65':
+    rewards: ['65']
+    required-points: 10
+  '66':
+    rewards: ['66']
+    required-points: 10
+  '67':
+    rewards: ['67']
+    required-points: 10
+  '68':
+    rewards: ['68']
+    required-points: 10
+  '69':
+    rewards: ['69']
+    required-points: 10
+  '70':
+    rewards: ['70']
+    required-points: 10
+  '71': 
+    rewards: ['71'] 
+    required-points: 10
+  '72':
+    rewards: ['72']
+    required-points: 10
+  '73':
+    rewards: ['73']
+    required-points: 10
+  '74':
+    rewards: ['74']
+    required-points: 10
+  '75':
+    rewards: ['75']
+    required-points: 10
+  '76':
+    rewards: ['76']
+    required-points: 10
+  '77':
+    rewards: ['77']
+    required-points: 10
+  '78':
+    rewards: ['78']
+    required-points: 10
+  '79':
+    rewards: ['79']
+    required-points: 10
+  '80':
+    rewards: ['80']
+    required-points: 10
+  '81': 
+    rewards: ['81'] 
+    required-points: 10
+  '82':
+    rewards: ['82']
+    required-points: 10
+  '83':
+    rewards: ['83']
+    required-points: 10
+  '84':
+    rewards: ['84']
+    required-points: 10
+  '85':
+    rewards: ['85']
+    required-points: 10
+  '86':
+    rewards: ['86']
+    required-points: 10
+  '87':
+    rewards: ['87']
+    required-points: 10
+  '88':
+    rewards: ['88']
+    required-points: 10
+  '89':
+    rewards: ['89']
+    required-points: 10
+  '90':
+    rewards: ['90']
+    required-points: 10
+  '91': 
+    rewards: ['91'] 
+    required-points: 10
+  '92':
+    rewards: ['92']
+    required-points: 10
+  '93':
+    rewards: ['93']
+    required-points: 10
+  '94':
+    rewards: ['94']
+    required-points: 10
+  '95':
+    rewards: ['95']
+    required-points: 10
+  '96': 
+    rewards: ['96'] 
+    required-points: 10
+  '97':
+    rewards: ['97']
+    required-points: 10
+  '98':
+    rewards: ['98']
+    required-points: 10
+  '99':
+    rewards: ['99']
+    required-points: 10
+  '100':
+    rewards: ['100']
+    required-points: 10

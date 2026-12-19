@@ -1,0 +1,180 @@
+menu_title: '       &8&m-(*)-&8 Crate Keys &m-(*)-'
+open_command:
+- tokenscrates
+- tokenscrate
+size: 54
+update_interval: 1
+items:
+  'glass_tabs':
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    display_name: '&r '
+  'inactive_tabs':
+    material: GRAY_STAINED_GLASS_PANE
+    slots:
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    display_name: '&r '
+  'active_tab':
+    material: LIME_STAINED_GLASS_PANE
+    slot: 10
+    display_name: '&r '
+  'bitcrates':
+    material: TRIPWIRE_HOOK
+    slot: 1
+    display_name: '&fCrates Keys'
+    left_click_commands:
+    - '[openguimenu] tokenscrates'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'spawners':
+    material: SPAWNER
+    slot: 2
+    display_name: '&fSpawners'
+    left_click_commands:
+    - '[openguimenu] tokensspawners'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'spawneggs':
+    material: WARDEN_SPAWN_EGG
+    slot: 3
+    display_name: '&fSpawn Eggs'
+    left_click_commands:
+    - '[openguimenu] tokensspawneggs'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'shards':
+    material: PRISMARINE_SHARD
+    slot: 5
+    display_name: '&fEnchantment Shards'
+    left_click_commands:
+    - '[openguimenu] tokensshards'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'enchanter':
+    material: ENCHANTED_BOOK
+    slot: 6
+    display_name: '&fEnchanter'
+    left_click_commands:
+    - '[openguimenu] tokensenchanter'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'others':
+    material: BARRIER
+    slot: 7
+    display_name: '&fOthers'
+    left_click_commands:
+    - '[openguimenu] tokensothers'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+
+  'infinity_key':
+    material: TRIPWIRE_HOOK
+    slot: 33
+    display_name: '&a&lInfinity Crate Key'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f40000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '40000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c40000 Tokens &fto buy &aInfinity Crate Key&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 40000'
+    - '[console] cratekey give %cmi_user_name% infinity 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aInfinity Crate Key &ffor &a40000 Tokens&f.'
+
+  # Crate Keys Section - Only 2 Keys
+#  'atomic_key':
+#    material: TRIPWIRE_HOOK
+#    slot: 31
+#    display_name: '&6&lAtomic Crate Key'
+#    lore:
+#    - '&e&l'
+#    - '&3&l*&a Cost: &f10000 Tokens'
+#    - '&e&l'
+#    - '&3&l*&7 Left click to buy!'
+#    - '&e&l'
+#    - '&7&o(( Collect Tokens through doing activities! ))'
+#    left_click_requirement:
+#      requirements:
+#        anything_here:
+#          type: '>='
+#          input: '%excellenteconomy_balance_raw_token%'
+#          output: '10000'
+#          deny_commands:
+#          - '[message] &4Tokens Shop &8> &fYou need &c10000 Tokens &fto buy &6Atomic Crate Key&f.'
+#          - '[sound] ENTITY_VILLAGER_NO 1 1'
+#    left_click_commands:
+#    - '[console] tokens take %cmi_user_name% 10000'
+#    - '[console] cratekey give %cmi_user_name% Atomic 1'
+#    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &6Atomic Crate Key &ffor &a10000 Tokens&f.'
+
+  'spawner_key':
+    material: TRIPWIRE_HOOK
+    slot: 29
+    display_name: '&a&lSpawner Crate Key'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f15000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '15000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c15000 Tokens &fto buy &aSpawner Crate Key&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 15000'
+    - '[console] cratekey give %cmi_user_name% spawner 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &aSpawner Crate Key &ffor &a15000 Tokens&f.'
+
+  'monthly_key':
+    material: TRIPWIRE_HOOK
+    slot: 31
+    display_name: '&d&lMonthly Crate Key'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f40000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '40000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c40000 Tokens &fto buy &dMonthly Crate Key&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 40000'
+    - '[console] cratekey give %cmi_user_name% monthly 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &dMonthly Crate Key &ffor &a40000 Tokens&f.'

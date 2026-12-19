@@ -1,0 +1,438 @@
+menu_title: '      &8&m-(*)-&8 Ranks Shop &m-(*)-'
+open_command:
+- bitranks
+size: 54
+update_interval: 1
+items:
+  'glass':
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    display_name: '&r '
+  'active':
+    material: LIME_STAINED_GLASS_PANE
+    slots:
+    - 9
+    display_name: '&r '
+  'bitdisguises':
+    material: CREEPER_HEAD
+    slot: 8
+    display_name: '&fDisguises'
+    left_click_commands:
+    - '[openguimenu] bitdisguises'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitranks':
+    material: ENCHANTED_BOOK
+    slot: 0
+    display_name: '&fRanks'
+    left_click_commands:
+    - '[openguimenu] bitranks'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitranksupgrades':
+    material: WRITABLE_BOOK
+    slot: 1
+    display_name: '&fRanks Upgrades'
+    left_click_commands:
+    - '[openguimenu] bitranksupgrades'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitboosters':
+    material: POTION
+    slot: 2
+    display_name: '&fBoosters'
+    left_click_commands:
+    - '[openguimenu] bitboosters'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitcrates':
+    material: TRIPWIRE_HOOK
+    slot: 3
+    display_name: '&fCrates Keys'
+    left_click_commands:
+    - '[openguimenu] bitcrates'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitunbtools':
+    material: DIAMOND_CHESTPLATE
+    slot: 4
+    display_name: '&fUnb Tools'
+    left_click_commands:
+    - '[openguimenu] bitunbtools'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitothers':
+    material: GOLDEN_SHOVEL
+    slot: 5
+    display_name: '&fOthers'
+    left_click_commands:
+    - '[openguimenu] bitothers'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitbattlepass':
+    material: CHEST_MINECART
+    slot: 6
+    display_name: '&fBattlepass'
+    left_click_commands:
+    - '[openguimenu] bitbattlepass'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitkits':
+    material: ENDER_CHEST
+    slot: 7
+    display_name: '&fKits'
+    left_click_commands:
+    - '[openguimenu] bitkits'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'link':
+    material: GOLD_BLOCK
+    slot: 49
+    display_name: '&fStore Link'
+    lore:
+    - '&e&l'
+    - '&3&l*&7 Click to purchase bits from store!'
+    left_click_commands:
+    - '[player] storelink'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  '28':
+    material: COAL
+    amount: 1
+    slot: 28
+    display_name: '&cBuccaneer Rank'
+    lore:
+    - '&e&l'
+    - '&ePerks:'
+    - '&fBuccaneer Role on Discord'
+    - '&fBuccaneer prefix in-game'
+    - '&f5 Auctions at once'
+    - '&f5 Homes access'
+    - '&eCommands:'
+    - '&fAccess to /nick'
+    - '&fAccess to /hat'
+    - '&fAccess to /craft'
+    - '&fAccess to /ptime'
+    - '&fAccess to /pweather'
+    - ''
+    - '&eKits:'
+    - '&f/Kit Buccaneer [14 Days CD]'
+    - ''
+    - '&6&l⭐ LIFETIME RANK ⭐'
+    - '&e&oTransfers to new seasons automatically!'
+    - '&e&oKeep your rank forever!'
+    - ''
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cBuccaneer &fRank.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] voucher give Buccaneer 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Buccaneer Rank &ffor &a75 Bits&f.'
+  '29':
+    material: IRON_INGOT
+    amount: 1
+    slot: 29
+    display_name: '&cMarauder Rank'
+    lore:
+    - '&e&l'
+    - '&ePerks:'
+    - '&fMarauder Role on Discord'
+    - '&fMarauder prefix in-game'
+    - '&f7 Auctions at once'
+    - '&f7 Homes access '
+    - '&fAccess to use colors on signs'
+    - '&fAccess to use colors codes in chat [Occasionaly]'
+
+    - '&eCommands:'
+    - '&fAccess to /condense [new]'
+    - '&fAccess to /uncondense [new]'
+    - '&fAccess to /head [new]'
+    - '&fAccess to /enderchest [new]'
+    - ''
+    - '&eKits:'
+    - '&f/Kit Marauder [14 Days CD]'
+    - ''
+    - '&6&l⭐ LIFETIME RANK ⭐'
+    - '&e&oTransfers to new seasons automatically!'
+    - '&e&oKeep your rank forever!'
+    - ''
+    - '&3&l*&a Cost: &f150 Bits'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '150'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c150 Bits &fto buy &cMarauder &fRank.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 150'
+    - '[console] voucher give marauder 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Marauder Rank &ffor &a150 Bits&f.'
+  '30':
+    material: GOLD_INGOT
+    amount: 1
+    slot: 30
+    display_name: '&cGunner Rank'
+    lore:
+    - '&e&l'
+    - '&ePerks:'
+    - '&fGunner Role on Discord'
+    - '&fGunner prefix in-game'
+    - '&f10 Auctions at once'
+    - '&f10 Homes access'
+    - '&fAccess to use colors on signs'
+    - '&fAccess to use colors codes in chat [Occasionaly]'
+
+    - '&eCommands:'
+    - '&fAccess to /grindstone [new]'
+    - '&fAccess to /stonecutter [new]'
+    - '&fAccess to /loom [new]'
+    - '&fAccess to /stonecutter [new]'
+    - '&fAccess to /cartographytable [new]'
+    - '&fAccess to /anvil [Virtual Anvil] [new]'
+    - ''
+    - '&eKits:'
+    - '&f/Kit Gunner [14 Days CD]'
+    - ''
+    - '&6&l⭐ LIFETIME RANK ⭐'
+    - '&e&oTransfers to new seasons automatically!'
+    - '&e&oKeep your rank forever!'
+    - ''
+    - '&3&l*&a Cost: &f250 Bits'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '250'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c250 Bits &fto buy &cGunner &fRank.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 250'
+    - '[console] voucher give Gunner 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Gunner Rank &ffor &a250 Bits&f.'
+  '31':
+    material: LAPIS_LAZULI
+    amount: 1
+    slot: 31
+    display_name: '&cNavigator Rank'
+    lore:
+    - '&e&l'
+    - '&ePerks:'
+    - '&fNavigator Role on Discord'
+    - '&fNavigator prefix in-game '
+    - '&f15 Auctions at once '
+    - '&f15 Homes access'
+    - '&fAccess to use colors on signs'
+    - '&fAccess to use colors codes in chat [Occasionaly]'
+
+    - '&eCommands:'
+    - '&fAccess to Open Shulkers with Shift+Right Click [new]'
+    - '&fAccess to /fastplace 5 [new]'
+    - '&fAccess to /glow [new]'
+    - '&fAccess to /jump [new]'
+    - '&fAccess to /top [new]'
+    - '&fAccess to /itemname [Rename items] [new]'
+    - '&fAccess to /nv [Night Vision] [new]'
+    - '&fAccess to /itemframe Invisible [new]'
+    - '&fAccess to /me [new]'
+    - ''
+    - '&eKits:'
+    - '&f/Kit Navigator [14 Days CD]'
+    - ''
+    - '&6&l⭐ LIFETIME RANK ⭐'
+    - '&e&oTransfers to new seasons automatically!'
+    - '&e&oKeep your rank forever!'
+    - ''
+    - '&3&l*&a Cost: &f500 Bits'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '500'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c500 Bits &fto buy &cNavigator &fRank.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 500'
+    - '[console] voucher give Navigator 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Navigator Rank &ffor &a500 Bits&f.'
+  '32':
+    material: DIAMOND
+    amount: 1
+    slot: 32
+    display_name: '&cBosun Rank'
+    lore:
+    - '&e&l'
+    - '&ePerks:'
+    - '&fBosun Role on Discord'
+    - '&fBosun prefix in-game'
+    - '&f20 Auctions at once'
+    - '&f20 Homes access'
+    - '&fAccess to use colors on signs'
+    - '&fAccess to use colors codes in chat [Occasionaly]'
+
+    - '&eCommands:'
+    - '&fAccess to /hdb command [Free Heads] [new]'
+    - '&fAccess to /Dye command [new]'
+    - '&fAccess to Sign Editing [new]'
+    - '&fAccess to ArmorStand Editing [new]'
+    - '&fAccess to /fastplace 10 [new]'
+    - '&eClaim Flags:'
+    - '&fAccess to /setflag NoVehicle'
+    - '&fAccess to /setflag RaidMemberOnly'
+    - '&fAccess to /setflag NoSnowForm'
+    - '&fAccess to /setflag NoIceForm'
+    - '&fAccess to /setflag NoFluidFlow'
+    - ''
+    - '&eKits:'
+    - '&f/Kit Bosun [14 Days CD]'
+    - ''
+    - '&6&l⭐ LIFETIME RANK ⭐'
+    - '&e&oTransfers to new seasons automatically!'
+    - '&e&oKeep your rank forever!'
+    - ''
+    - '&3&l*&a Cost: &f750 Bits'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '750'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c750 Bits &fto buy &cBosun &fRank.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 750'
+    - '[console] voucher give Bosun 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Bosun Rank &ffor &a750 Bits&f.'
+  '33':
+    material: EMERALD
+    amount: 1
+    slot: 33
+    display_name: '&cFirstmate Rank'
+    lore:
+    - '&e&l'
+    - '&ePerks:'
+    - '&fFirstMate Role on Discord'
+    - '&fFirstMate prefix in-game'
+    - '&f25 Auctions at once'
+    - '&f25 Homes access'
+    - '&fAccess to use colors on signs'
+    - '&fAccess to use colors codes in chat [Occasionaly]'
+
+    - '&eCommands:'
+    - '&fAccess to /ride [Passive Mobs] [new]'
+    - '&fAccess to /fastplace 15 [new]'
+    - '&fAccess to /itemframe invisible [new]'
+    - '&eClaim Flags:'
+    - '&fAccess to /setflag EnterMessage'
+    - '&fAccess to /setflag ExitMessage'
+    - '&fAccess to /setflag NoEnter'
+    - '&fAccess to /setflag NoEnterPlayer'
+    - '&fAccess to /setflag No Flight'
+    - '&fAccess to /setflag NoItemDrop'
+    - '&fAccess to /setflag NoItemPickup'
+    - '&fAccess to /setflag NoLeafDecay'
+    - '&fAccess to /setflag NoOpenDoors'
+    - '&fAccess to /setflag NoVineGrowth'
+    - '&fAccess to /setflag NoVehicle'
+    - '&fAccess to /setflag RaidMemberOnly'
+    - '&fAccess to /setflag NoSnowForm'
+    - '&fAccess to /setflag NoIceForm'
+    - '&fAccess to /setflag NoFluidFlow'
+    - ''
+    - '&eKits:'
+    - '&f/Kit FirstMate [14 Days CD]'
+    - ''
+    - '&6&l⭐ LIFETIME RANK ⭐'
+    - '&e&oTransfers to new seasons automatically!'
+    - '&e&oKeep your rank forever!'
+    - ''
+    - '&3&l*&a Cost: &f1000 Bits'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '1000'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c1000 Bits &fto buy &cFirstmate &fRank.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 1000'
+    - '[console] voucher give Firstmate 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Firstmate Rank &ffor &a1000 Bits&f.'
+  '34':
+    material: NETHERITE_INGOT
+    amount: 1
+    slot: 34
+    display_name: '&cCaptain Rank'
+    lore:
+    - '&e&l'
+    - '&ePerks:'
+    - '&fCaptain Role on Discord'
+    - '&fCaptain] prefix in-game'
+    - '&f50 Auctions at once'
+    - '&f50 Homes access'
+    - ''
+    - '&eKits:'
+    - '&f/Kit Captain [14 Days CD]'
+    - ''
+    - '&6&l⭐ LIFETIME RANK ⭐'
+    - '&e&oTransfers to new seasons automatically!'
+    - '&e&oKeep your rank forever!'
+    - ''
+    - '&3&l*&a Cost: &f1500 Bits'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '1500'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c1500 Bits &fto buy &cCaptain &fRank.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 1500'
+    - '[console] voucher give Captain 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Captain Rank &ffor &a1500 Bits&f.'

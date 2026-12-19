@@ -1,0 +1,83 @@
+potions:
+    name: '&9& Potions&r'
+    fillItem:
+        material: BLACK_STAINED_GLASSS_PANE
+        name: " "
+    items:
+      1:
+        type: item
+        item:
+          material: POTION
+          quantity: 1
+          potion: 
+            type: INSTANT_HEAL
+            level: 1
+            extended: false
+        sellPrice: 2.5
+        slot: 10
+      2:
+        type: item
+        item: 
+          material: POTION
+          quantity: 1
+          potion:
+             type: FIRE_RESISTANCE
+             level: 1
+             extended: false
+        sellPrice: 2.5
+        slot: 11
+      3:
+        type: item
+        item: 
+          material: POTION
+          quantity: 1
+          potion:
+             type: NIGHT_VISION
+             level: 1
+             extended: false
+        sellPrice: 2.5
+        slot: 12
+      4:
+        type: item
+        item: 
+          material: POTION
+          quantity: 1
+          potion:
+             type: INVISIBILITY
+             level: 1
+             extended: false
+        sellPrice: 2.5
+        slot: 13
+      5:
+        type: item
+        item: 
+          material: POTION
+          quantity: 1
+          potion:
+             type: SPEED
+             level: 1
+             extended: false
+        sellPrice: 2.5
+        slot: 14
+      6:
+        type: item
+        item: 
+          material: POTION
+          quantity: 1
+          potion:
+             type: WATER_BREATHING
+             level: 1
+             extended: false
+        sellPrice: 2.5
+        slot: 15
+      7:
+        type: item
+        item: 
+          material: POTION
+          quantity: 1
+          potion:
+             type: WEAKNESS
+             level: 1
+             extended: false
+        sellPrice: 2.5
+        slot: 16

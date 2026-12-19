@@ -1,0 +1,32 @@
+menu-title: '        &8&m-(*)-&8 Events &m-(*)-'
+menu-rows: 6
+
+event-slots:
+  slots: '10...16,19...25,30,32' # ... is used to signify all of the ones in between. It functions the same as 11, 12, 13, 14, 15, 16, 17, 18
+
+menu:
+  '48':
+    item:
+      material: barrier:0
+      name: '&c&lPREVIOUS PAGE'
+      lore:
+        - '&7&o(( Click to go to the previous page ))'
+    actions:
+      - '[menu](page = 1) {quest-overview}' # If the page is 1, take them to the portal page
+      - '[menu](page ! 1) {previous-page}' # If their page is not 1, take them to the previous page  
+  '50':
+    item:
+      material: arrow:0
+      name: '&e&lNEXT PAGE'
+      lore:
+        - '&7&o(( Click to go to the next page ))'
+    actions:
+      - '[menu] {next-page}'
+  grayfiller: # Fills all empty slots with the following item
+    slots: '0,1,2,3,4,5,6,7,8,9,17,18,26,27,28,29,31,33,34,35,36,37,38,40,42,43,44,45,46,52,53'
+    item:
+      material: gray_stained_glass_pane:0
+  redfiller: # Fills all empty slots with the following item
+    slots: '39,41,47,49,51'
+    item:
+      material: red_stained_glass_pane:0

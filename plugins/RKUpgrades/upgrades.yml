@@ -1,0 +1,1334 @@
+# RKUpgrades - Upgrade Configuration
+# Each level is individually configured with cost, time, description, and commands
+
+upgrades:
+  shop_booster:
+    display-name: <gold>Shop Booster</gold>
+    icon: DIAMOND
+    slot: 19
+    levels:
+      '1':
+        cost: 50000
+        time: 14400
+        description: 2.5% for all items in Shop
+        command:
+        - 'lp user {player} permission set shopguiplus.pricemodifiers.shopboostfirst true'
+      '2':
+        cost: 100000
+        time: 28800
+        description: 5.0% for all items in Shop
+        command:
+        - 'lp user {player} permission set shopguiplus.pricemodifiers.shopboostsecond true'
+        - 'lp user {player} permission unset shopguiplus.pricemodifiers.shopboostfirst'
+      '3':
+        cost: 250000
+        time: 43200
+        description: 7.5% for all items in Shop
+        command:
+        - 'lp user {player} permission set shopguiplus.pricemodifiers.shopboostthird true'
+        - 'lp user {player} permission unset shopguiplus.pricemodifiers.shopboostsecond'
+      '4':
+        cost: 500000
+        time: 57600
+        description: 10.0% for all items in Shop
+        command:
+        - 'lp user {player} permission set shopguiplus.pricemodifiers.shopboostfourth true'
+        - 'lp user {player} permission unset shopguiplus.pricemodifiers.shopboostthird'
+      '5':
+        cost: 1000000
+        time: 72000
+        description: 12.5% for all items in Shop
+        command:
+        - 'lp user {player} permission set shopguiplus.pricemodifiers.shopboostfifth true'
+        - 'lp user {player} permission unset shopguiplus.pricemodifiers.shopboostfourth'
+      '6':
+        cost: 2000000
+        time: 86400
+        description: 15.0% for all items in Shop
+        command:
+        - 'lp user {player} permission set shopguiplus.pricemodifiers.shopboostsixth true'
+        - 'lp user {player} permission unset shopguiplus.pricemodifiers.shopboostfifth'
+      '7':
+        cost: 4000000
+        time: 172800
+        description: 17.5% for all items in Shop
+        command:
+        - 'lp user {player} permission set shopguiplus.pricemodifiers.shopboostseventh true'
+        - 'lp user {player} permission unset shopguiplus.pricemodifiers.shopboostsixth'
+      '8':
+        cost: 6000000
+        time: 259200
+        description: 20.0% for all items in Shop
+        command:
+        - 'lp user {player} permission set shopguiplus.pricemodifiers.shopboosteighth true'
+        - 'lp user {player} permission unset shopguiplus.pricemodifiers.shopboostseventh'
+      '9':
+        cost: 8000000
+        time: 345600
+        description: 25.0% for all items in Shop
+        command:
+        - 'lp user {player} permission set shopguiplus.pricemodifiers.shopboostninth true'
+        - 'lp user {player} permission unset shopguiplus.pricemodifiers.shopboosteighth'
+      '10':
+        cost: 10000000
+        time: 432000
+        description: 30.0% for all items in Shop
+        command:
+        - 'lp user {player} permission set shopguiplus.pricemodifiers.shopboosttenth true'
+        - 'lp user {player} permission unset shopguiplus.pricemodifiers.shopboostninth'
+  jobs_booster:
+    display-name: <gold>Jobs Booster</gold>
+    icon: LAPIS_LAZULI
+    slot: 20
+    levels:
+      '1':
+        cost: 50000
+        time: 14400
+        description: 5.0% for all Jobs
+        command:
+        - 'lp user {player} permission set jobs.boost.all.all.0.05 true'
+      '2':
+        cost: 100000
+        time: 28800
+        description: 10.0% for all Jobs
+        command:
+        - 'lp user {player} permission set jobs.boost.all.all.0.10 true'
+        - 'lp user {player} permission unset jobs.boost.all.all.0.05'
+      '3':
+        cost: 250000
+        time: 43200
+        description: 15.0% for all Jobs
+        command:
+        - 'lp user {player} permission set jobs.boost.all.all.0.15 true'
+        - 'lp user {player} permission unset jobs.boost.all.all.0.10'
+      '4':
+        cost: 500000
+        time: 57600
+        description: 20.0% for all Jobs
+        command:
+        - 'lp user {player} permission set jobs.boost.all.all.0.20 true'
+        - 'lp user {player} permission unset jobs.boost.all.all.0.15'
+      '5':
+        cost: 1000000
+        time: 72000
+        description: 25.0% for all Jobs
+        command:
+        - 'lp user {player} permission set jobs.boost.all.all.0.25 true'
+        - 'lp user {player} permission unset jobs.boost.all.all.0.20'
+      '6':
+        cost: 2000000
+        time: 86400
+        description: 30.0% for all Jobs
+        command:
+        - 'lp user {player} permission set jobs.boost.all.all.0.30 true'
+        - 'lp user {player} permission unset jobs.boost.all.all.0.25'
+      '7':
+        cost: 4000000
+        time: 172800
+        description: 35.0% for all Jobs
+        command:
+        - 'lp user {player} permission set jobs.boost.all.all.0.35 true'
+        - 'lp user {player} permission unset jobs.boost.all.all.0.30'
+      '8':
+        cost: 6000000
+        time: 259200
+        description: 40.0% for all Jobs
+        command:
+        - 'lp user {player} permission set jobs.boost.all.all.0.40 true'
+        - 'lp user {player} permission unset jobs.boost.all.all.0.35'
+      '9':
+        cost: 8000000
+        time: 345600
+        description: 45.0% for all Jobs
+        command:
+        - 'lp user {player} permission set jobs.boost.all.all.0.45 true'
+        - 'lp user {player} permission unset jobs.boost.all.all.0.40'
+      '10':
+        cost: 10000000
+        time: 432000
+        description: 50.0% for all Jobs
+        command:
+        - 'lp user {player} permission set jobs.boost.all.all.0.50 true'
+        - 'lp user {player} permission unset jobs.boost.all.all.0.45'
+  activity_booster:
+    display-name: <gold>Activity Booster</gold>
+    icon: COAL
+    slot: 21
+    levels:
+      '1':
+        cost: 50000
+        time: 14400
+        description: 3% for all activities
+        command:
+        - 'lp user {player} permission set activity.boost.chance.first true'
+      '2':
+        cost: 100000
+        time: 28800
+        description: 6% for all activities
+        command:
+        - 'lp user {player} permission set activity.boost.chance.second true'
+        - 'lp user {player} permission unset activity.boost.chance.first'
+      '3':
+        cost: 250000
+        time: 43200
+        description: 9% for all activities
+        command:
+        - 'lp user {player} permission set activity.boost.chance.third true'
+        - 'lp user {player} permission unset activity.boost.chance.second'
+      '4':
+        cost: 500000
+        time: 57600
+        description: 12% for all activities
+        command:
+        - 'lp user {player} permission set activity.boost.chance.fourth true'
+        - 'lp user {player} permission unset activity.boost.chance.third'
+      '5':
+        cost: 1000000
+        time: 72000
+        description: 15% for all activities
+        command:
+        - 'lp user {player} permission set activity.boost.chance.fifth true'
+        - 'lp user {player} permission unset activity.boost.chance.fourth'
+      '6':
+        cost: 2000000
+        time: 86400
+        description: 18% for all activities
+        command:
+        - 'lp user {player} permission set activity.boost.chance.sixth true'
+        - 'lp user {player} permission unset activity.boost.chance.fifth'
+      '7':
+        cost: 4000000
+        time: 172800
+        description: 21% for all activities
+        command:
+        - 'lp user {player} permission set activity.boost.chance.seventh true'
+        - 'lp user {player} permission unset activity.boost.chance.sixth'
+      '8':
+        cost: 6000000
+        time: 259200
+        description: 24% for all activities
+        command:
+        - 'lp user {player} permission set activity.boost.chance.eighth true'
+        - 'lp user {player} permission unset activity.boost.chance.seventh'
+      '9':
+        cost: 8000000
+        time: 345600
+        description: 27% for all activities
+        command:
+        - 'lp user {player} permission set activity.boost.chance.ninth true'
+        - 'lp user {player} permission unset activity.boost.chance.eighth'
+      '10':
+        cost: 10000000
+        time: 432000
+        description: 30% for all activities
+        command:
+        - 'lp user {player} permission set activity.boost.chance.tenth true'
+        - 'lp user {player} permission unset activity.boost.chance.ninth'        
+  spawner_charges:
+    display-name: <gold>Spawner Charges</gold>
+    icon: SPAWNER
+    slot: 22
+    levels:
+      '1':
+        cost: 50000
+        time: 14400
+        description: charge every 2 days
+        command:
+        - 'lp user {player} permission set cmi.spawners.charge.first true'
+      '2':
+        cost: 100000
+        time: 28800
+        description: charge every 24 hours
+        command:
+        - 'lp user {player} permission set cmi.spawners.charge.second true'
+        - 'lp user {player} permission unset cmi.spawners.charge.first'
+      '3':
+        cost: 250000
+        time: 43200
+        description: charge every 22 hours
+        command:
+        - 'lp user {player} permission set cmi.spawners.charge.third true'
+        - 'lp user {player} permission unset cmi.spawners.charge.second'
+      '4':
+        cost: 500000
+        time: 57600
+        description: charge every 20 hours
+        command:
+        - 'lp user {player} permission set cmi.spawners.charge.fourth true'
+        - 'lp user {player} permission unset cmi.spawners.charge.third'
+      '5':
+        cost: 1000000
+        time: 72000
+        description: charge every 18 hours
+        command:
+        - 'lp user {player} permission set cmi.spawners.charge.fifth true'
+        - 'lp user {player} permission unset cmi.spawners.charge.fourth'
+      '6':
+        cost: 2000000
+        time: 86400
+        description: charge every 16 hours
+        command:
+        - 'lp user {player} permission set cmi.spawners.charge.sixth true'
+        - 'lp user {player} permission unset cmi.spawners.charge.fifth'
+      '7':
+        cost: 4000000
+        time: 172800
+        description: charge every 14 hours
+        command:
+        - 'lp user {player} permission set cmi.spawners.charge.seventh true'
+        - 'lp user {player} permission unset cmi.spawners.charge.sixth'
+      '8':
+        cost: 6000000
+        time: 259200
+        description: charge every 12 hours
+        command:
+        - 'lp user {player} permission set cmi.spawners.charge.eighth true'
+        - 'lp user {player} permission unset cmi.spawners.charge.seventh'
+      '9':
+        cost: 8000000
+        time: 345600
+        description: charge every 10 hours
+        command:
+        - 'lp user {player} permission set cmi.spawners.charge.ninth true'
+        - 'lp user {player} permission unset cmi.spawners.charge.eighth'
+      '10':
+        cost: 10000000
+        time: 432000
+        description: charge every 8 hours (Max 3 per day)
+        command:
+        - 'lp user {player} permission set cmi.spawners.charge.tenth true'
+        - 'lp user {player} permission unset cmi.spawners.charge.ninth'
+  beacon_effect:
+    display-name: <gold>Beacon Effect</gold>
+    icon: BEACON
+    slot: 23
+    levels:
+      '1':
+        cost: 50000
+        time: 14400
+        description: Jump Boost I & II in Res World
+        command:
+        - 'lp user {player} permission set beacon.effect.jump true'
+      '2':
+        cost: 100000
+        time: 28800
+        description: Resistance I & II in Res World
+        command:
+        - 'lp user {player} permission set beacon.effect.resistance true'
+      '3':
+        cost: 250000
+        time: 43200
+        description: Haste I & II in Res World
+        command:
+        - 'lp user {player} permission set beacon.effect.haste true'
+      '4':
+        cost: 500000
+        time: 57600
+        description: Strength I & II in Res World
+        command:
+        - 'lp user {player} permission set beacon.effect.strength true'
+      '5':
+        cost: 1000000
+        time: 72000
+        description: Regeneration I in Res World
+        command:
+        - 'lp user {player} permission set beacon.effect.regen true'
+      '6':
+        cost: 2000000
+        time: 86400
+        description: Speed I & II in Res World
+        command:
+        - 'lp user {player} permission set beacon.effect.speed true'
+
+###Extra
+  unbreakable_tag:
+    display-name: <gold>Unbreakable Tag</gold>
+    icon: ANVIL
+    slot: 24
+    levels:
+      '1':
+        cost: 250000
+        time: 14400
+        description: 1 Unbreakable Tag
+        command:
+        - 'unb give {player} 1'
+
+      '2':
+        cost: 500000
+        time: 28800
+        description: 1 Unbreakable Tag
+        command:
+        - 'unb give {player} 1'
+
+      '3':
+        cost: 1000000
+        time: 43200
+        description: 1 Unbreakable Tag
+        command:
+        - 'unb give {player} 1'
+
+      '4':
+        cost: 1500000
+        time: 57600
+        description: 1 Unbreakable Tag
+        command:
+        - 'unb give {player} 1'
+
+      '5':
+        cost: 2000000
+        time: 72000
+        description: 1 Unbreakable Tag
+        command:
+        - 'unb give {player} 1'
+
+      '6':
+        cost: 3000000
+        time: 86400
+        description: 1 Unbreakable Tag
+        command:
+        - 'unb give {player} 1'
+      '7':
+        cost: 4000000
+        time: 172800
+        description: 1 Unbreakable Tag
+        command:
+        - 'unb give {player} 1'
+      '8':
+        cost: 5000000
+        time: 259200
+        description: 1 Unbreakable Tag
+        command:
+        - 'unb give {player} 1'
+
+      '9':
+        cost: 6000000
+        time: 345600
+        description: 1 Unbreakable Tag
+        command:
+        - 'unb give {player} 1'
+      '10':
+        cost: 8000000
+        time: 432000
+        description: 1 Unbreakable Tag
+        command:
+        - 'unb give {player} 1'
+  keep_inv_exp:
+    display-name: <gold>Keep Inv/Exp</gold>
+    icon: TOTEM_OF_UNDYING
+    slot: 25
+    levels:
+      '1':
+        cost: 250000
+        time: 14400
+        description: 'Keep Exp in Overworld'
+        command:
+        - 'lp user {player} permission set cmi.keepexp true world=world'
+        - 'lp user {player} permission set cmi.keepexp true world=forgehaven'
+
+      '2':
+        cost: 500000
+        time: 28800
+        description: 'Keep Inv in Overworld'
+        command:
+        - 'lp user {player} permission set cmi.keepinventory true world=world'
+        - 'lp user {player} permission set cmi.keepinventory true world=forgehaven'
+
+      '3':
+        cost: 750000
+        time: 43200
+        description: 'Keep Exp in Nether'
+        command:
+        - 'lp user {player} permission set cmi.keepexp true world=world_nether'
+
+      '4':
+        cost: 1000000
+        time: 57600
+        description: 'Keep Inv in Nether'
+        command:
+        - 'lp user {player} permission set cmi.keepinventory true world=world_nether'
+
+      '5':
+        cost: 2000000
+        time: 72000
+        description: 'Keep Exp in The End'
+        command:
+        - 'lp user {player} permission set cmi.keepexp true world=world_the_end'
+
+      '6':
+        cost: 4000000
+        time: 86400
+        description: 'Keep Inv in The End'
+        command:
+        - 'lp user {player} permission set cmi.keepinventory true world=world_the_end'
+  kits:
+    display-name: <gold>Kits</gold>
+    icon: BUNDLE
+    slot: 28
+    levels:
+      '1':
+        cost: 100000
+        time: 14400
+        description: 'Kit Farmer'
+        command:
+        - 'lp user {player} permission set cmi.kit.farmer true'
+
+      '2':
+        cost: 250000
+        time: 28800
+        description: 'Kit Tools'
+        command:
+        - 'lp user {player} permission set cmi.kit.tools true'
+
+      '3':
+        cost: 500000
+        time: 43200
+        description: 'Kit Egg'
+        command:
+        - 'lp user {player} permission set cmi.kit.egg true'
+
+      '4':
+        cost: 750000
+        time: 57600
+        description: 'Kit Lumberjack'
+        command:
+        - 'lp user {player} permission set cmi.kit.lumberjack true'
+
+      '5':
+        cost: 1000000
+        time: 72000
+        description: 'Kit Redstone'
+        command:
+        - 'lp user {player} permission set cmi.kit.redstone true'
+
+      '6':
+        cost: 2000000
+        time: 86400
+        description: 'Kit Beacon'
+        command:
+        - 'lp user {player} permission set cmi.kit.beacon true'
+
+      '7':
+        cost: 4000000
+        time: 172800
+        description: 'Kit Daily'
+        command:
+        - 'lp user {player} permission set cmi.kit.daily true'
+
+      '8':
+        cost: 6000000
+        time: 259200
+        description: 'Kit Weekly'
+        command:
+        - 'lp user {player} permission set cmi.kit.weekly true'
+
+      '9':
+        cost: 8000000
+        time: 345600
+        description: 'Kit Spawner'
+        command:
+        - 'lp user {player} permission set cmi.kit.spawner true'
+
+      '10':
+        cost: 10000000
+        time: 432000
+        description: 'Kit Monthly'
+        command:
+        - 'lp user {player} permission set cmi.kit.monthly true'
+  flags:
+    display-name: <gold>Flags</gold>
+    icon: RED_BANNER
+    slot: 29
+    levels:
+      '1':
+        cost: 50000
+        time: 14400
+        description: 'EnterMessage & ExitMessage'
+        command:
+        - 'lp user {player} permission set gpflags.flag.EnterMessage true'
+        - 'lp user {player} permission set gpflags.flag.ExitMessage true'
+
+      '2':
+        cost: 100000
+        time: 28800
+        description: 'NoEnter & NoEnterPlayer'
+        command:
+        - 'lp user {player} permission set gpflags.flag.NoEnter true'
+        - 'lp user {player} permission set gpflags.flag.NoEnterPlayer true'
+
+      '3':
+        cost: 250000
+        time: 43200
+        description: 'NoMobSpawns & NoMobSpawnsType'
+        command:
+        - 'lp user {player} permission set gpflags.flag.NoMobSpawns true'
+        - 'lp user {player} permission set gpflags.flag.NoMobSpawnsType true'
+        - 'lp user {player} permission set gpflags.flag.NoMobSpawnsType.* true'
+
+      '4':
+        cost: 500000
+        time: 57600
+        description: 'NoMonsters & NoMonsterSpawn'
+        command:
+        - 'lp user {player} permission set gpflags.flag.NoMonsters true'
+        - 'lp user {player} permission set gpflags.flag.NoMonsterSpawn true'
+  auction_house:
+    display-name: <gold>Auction House</gold>
+    icon: GOLD_BLOCK
+    slot: 30
+    levels:
+      '1':
+        cost: 50000
+        time: 14400
+        description: '5 Auction Slots'
+        command:
+        - 'lp user {player} permission set auction.listings.amount.five true'
+        - 'lp user {player} permission set crazyauctions.bid.5 true'
+
+      '2':
+        cost: 100000
+        time: 28800
+        description: '7 Auction Slots'
+        command:
+        - 'lp user {player} permission set auction.listings.amount.seven true'
+        - 'lp user {player} permission set crazyauctions.bid.7 true'
+
+      '3':
+        cost: 250000
+        time: 43200
+        description: '9 Auction Slots'
+        command:
+        - 'lp user {player} permission set auction.listings.amount.nine true'
+        - 'lp user {player} permission set crazyauctions.bid.9 true'
+
+      '4':
+        cost: 500000
+        time: 57600
+        description: '11 Auction Slots'
+        command:
+        - 'lp user {player} permission set auction.listings.amount.eleven true'
+        - 'lp user {player} permission set crazyauctions.bid.11 true'
+
+      '5':
+        cost: 750000
+        time: 72000
+        description: '13 Auction Slots'
+        command:
+        - 'lp user {player} permission set auction.listings.amount.thirteen true'
+        - 'lp user {player} permission set crazyauctions.bid.13 true'
+
+      '6':
+        cost: 1000000
+        time: 86400
+        description: '15 Auction Slots'
+        command:
+        - 'lp user {player} permission set auction.listings.amount.fifteen true'
+        - 'lp user {player} permission set crazyauctions.bid.15 true'
+
+      '7':
+        cost: 2000000
+        time: 172800
+        description: '17 Auction Slots'
+        command:
+        - 'lp user {player} permission set auction.listings.amount.seventeen true'
+        - 'lp user {player} permission set crazyauctions.bid.17 true'
+
+      '8':
+        cost: 3000000
+        time: 259200
+        description: '19 Auction Slots'
+        command:
+        - 'lp user {player} permission set auction.listings.amount.nineteen true'
+        - 'lp user {player} permission set crazyauctions.bid.19 true'
+
+      '9':
+        cost: 4000000
+        time: 345600
+        description: '21 Auction Slots'
+        command:
+        - 'lp user {player} permission set auction.listings.amount.twentyone true'
+        - 'lp user {player} permission set crazyauctions.bid.21 true'
+
+      '10':
+        cost: 5000000
+        time: 432000
+        description: '25 Auction Slots'
+        command:
+        - 'lp user {player} permission set auction.listings.amount.twentyfive true'
+        - 'lp user {player} permission set crazyauctions.bid.25 true'
+
+  ###Perks
+  fastplace_command:
+    display-name: <gold>Fastplace Command</gold>
+    icon: GOLDEN_AXE
+    slot: 31
+    levels:
+      '1':
+        cost: 50000
+        time: 14400
+        description: fastplace radius to 3
+        command:
+        - 'lp user {player} permission set fastplace.amount.3 true'
+        - 'lp user {player} permission set fastplace.height.3 true'
+      '2':
+        cost: 100000
+        time: 28800
+        description: fastplace radius to 6
+        command:
+        - 'lp user {player} permission set fastplace.amount.6 true'
+        - 'lp user {player} permission set fastplace.height.6 true'
+      '3':
+        cost: 250000
+        time: 43200
+        description: fastplace radius to 9
+        command:
+        - 'lp user {player} permission set fastplace.amount.9 true'
+        - 'lp user {player} permission set fastplace.height.9 true'
+      '4':
+        cost: 500000
+        time: 57600
+        description: fastplace radius to 12
+        command:
+        - 'lp user {player} permission set fastplace.amount.12 true'
+        - 'lp user {player} permission set fastplace.height.12 true'
+      '5':
+        cost: 1000000
+        time: 72000
+        description: fastplace radius to 15
+        command:
+        - 'lp user {player} permission set fastplace.amount.15 true'
+        - 'lp user {player} permission set fastplace.height.15 true'
+      '6':
+        cost: 2000000
+        time: 86400
+        description: fastplace radius to 18
+        command:
+        - 'lp user {player} permission set fastplace.amount.18 true'
+        - 'lp user {player} permission set fastplace.height.18 true'
+      '7':
+        cost: 4000000
+        time: 172800
+        description: fastplace radius to 21
+        command:
+        - 'lp user {player} permission set fastplace.amount.21 true'
+        - 'lp user {player} permission set fastplace.height.21 true'
+      '8':
+        cost: 6000000
+        time: 259200
+        description: fastplace radius to 24
+        command:
+        - 'lp user {player} permission set fastplace.amount.24 true'
+        - 'lp user {player} permission set fastplace.height.24 true'
+      '9':
+        cost: 8000000
+        time: 345600
+        description: fastplace radius to 27
+        command:
+        - 'lp user {player} permission set fastplace.amount.27 true'
+        - 'lp user {player} permission set fastplace.height.27 true'
+      '10':
+        cost: 10000000
+        time: 432000
+        description: fastplace radius to 30
+        command:
+        - 'lp user {player} permission set fastplace.amount.30 true'
+        - 'lp user {player} permission set fastplace.height.30 true'
+  storage_command:
+    display-name: <gold>Storage Space</gold>
+    icon: CHEST
+    slot: 32
+    levels:
+      '1':
+        cost: 50000
+        time: 14400
+        description: storage space by +10000
+        command:
+        - 'esadmin addspace 10000 {player}'
+      '2':
+        cost: 100000
+        time: 28800
+        description: storage space by +15000
+        command:
+        - 'esadmin addspace 15000 {player}'
+      '3':
+        cost: 250000
+        time: 43200
+        description: storage space by +20000
+        command:
+        - 'esadmin addspace 20000 {player}'
+      '4':
+        cost: 500000
+        time: 57600
+        description: storage space by +25000
+        command:
+        - 'esadmin addspace 25000 {player}'
+      '5':
+        cost: 1000000
+        time: 72000
+        description: storage space by +30000
+        command:
+        - 'esadmin addspace 30000 {player}'
+      '6':
+        cost: 2000000
+        time: 86400
+        description: storage space by +35000
+        command:
+        - 'esadmin addspace 35000 {player}'
+      '7':
+        cost: 4000000
+        time: 172800
+        description: storage space by +40000
+        command:
+        - 'esadmin addspace 40000 {player}'
+      '8':
+        cost: 6000000
+        time: 259200
+        description: storage space by +45000
+        command:
+        - 'esadmin addspace 45000 {player}'
+      '9':
+        cost: 8000000
+        time: 345600
+        description: storage space by +50000
+        command:
+        - 'esadmin addspace 50000 {player}'
+      '10':
+        cost: 10000000
+        time: 432000
+        description: storage space by +60000
+        command:
+        - 'esadmin addspace 60000 {player}'
+  playervault_command:
+    display-name: <gold>Playervault Command</gold>
+    icon: ENDER_CHEST
+    slot: 33
+    levels:
+      '1':
+        cost: 100000
+        time: 14400
+        description: playervaults by +1
+        command: 
+        - 'voucher give onepv 1 {player}'
+      '2':
+        cost: 250000
+        time: 28800
+        description: playervaults by +1
+        command: 
+        - 'voucher give onepv 1 {player}'
+      '3':
+        cost: 500000
+        time: 43200
+        description: playervaults by +1
+        command: 
+        - 'voucher give onepv 1 {player}'
+      '4':
+        cost: 750000
+        time: 57600
+        description: playervaults by +1
+        command: 
+        - 'voucher give onepv 1 {player}'
+      '5':
+        cost: 1000000
+        time: 72000
+        description: playervaults by +1
+        command: 
+        - 'voucher give onepv 1 {player}'
+      '6':
+        cost: 2000000
+        time: 86400
+        description: playervaults by +1
+        command: 
+        - 'voucher give onepv 1 {player}'
+      '7':
+        cost: 4000000
+        time: 172800
+        description: playervaults by +1
+        command: 
+        - 'voucher give onepv 1 {player}'
+      '8':
+        cost: 6000000
+        time: 259200
+        description: playervaults by +1
+        command: 
+        - 'voucher give onepv 1 {player}'
+      '9':
+        cost: 8000000
+        time: 345600
+        description: playervaults by +1
+        command: 
+        - 'voucher give onepv 1 {player}'
+      '10':
+        cost: 10000000
+        time: 432000
+        description: playervaults by +1
+        command: 
+        - 'voucher give onepv 1 {player}'
+  sethome_command:
+    display-name: <gold>Sethome Command</gold>
+    icon: RED_BED
+    slot: 34
+    levels:
+      '1':
+        cost: 100000
+        time: 14400
+        description: sethomes by +1
+        command: 
+        - 'voucher give onehome 1 {player}'
+      '2':
+        cost: 250000
+        time: 28800
+        description: sethomes by +1
+        command: 
+        - 'voucher give onehome 1 {player}'
+      '3':
+        cost: 500000
+        time: 43200
+        description: sethomes by +1
+        command: 
+        - 'voucher give onehome 1 {player}'
+      '4':
+        cost: 750000
+        time: 57600
+        description: sethomes by +1
+        command: 
+        - 'voucher give onehome 1 {player}'
+      '5':
+        cost: 1000000
+        time: 72000
+        description: sethomes by +1
+        command: 
+        - 'voucher give onehome 1 {player}'
+      '6':
+        cost: 2000000
+        time: 86400
+        description: sethomes by +1
+        command: 
+        - 'voucher give onehome 1 {player}'
+      '7':
+        cost: 4000000
+        time: 172800
+        description: sethomes by +1
+        command: 
+        - 'voucher give onehome 1 {player}'
+      '8':
+        cost: 6000000
+        time: 259200
+        description: sethomes by +1
+        command: 
+        - 'voucher give onehome 1 {player}'
+      '9':
+        cost: 8000000
+        time: 345600
+        description: sethomes by +1
+        command: 
+        - 'voucher give onehome 1 {player}'
+      '10':
+        cost: 10000000
+        time: 432000
+        description: sethomes by +1
+        command: 
+        - 'voucher give onehome 1 {player}'
+  pwarp_command:
+    display-name: <gold>Pwarp Command</gold>
+    icon: ENDER_PEARL
+    slot: 37
+    levels:
+      '1':
+        cost: 50000
+        time: 14400
+        description: pwarps by +1 (total 2)
+        command:
+        - 'lp user {player} permission set pw.limit.2 true'
+      '2':
+        cost: 100000
+        time: 28800
+        description: pwarps by +1 (total 3)
+        command:
+        - 'lp user {player} permission set pw.limit.3 true'
+      '3':
+        cost: 250000
+        time: 43200
+        description: pwarps by +1 (total 4)
+        command:
+        - 'lp user {player} permission set pw.limit.4 true'
+      '4':
+        cost: 500000
+        time: 57600
+        description: pwarps by +1 (total 5)
+        command:
+        - 'lp user {player} permission set pw.limit.5 true'
+      '5':
+        cost: 750000
+        time: 72000
+        description: pwarps by +1 (total 6)
+        command:
+        - 'lp user {player} permission set pw.limit.6 true'
+      '6':
+        cost: 1000000
+        time: 86400
+        description: pwarps by +1 (total 7)
+        command:
+        - 'lp user {player} permission set pw.limit.7 true'
+      '7':
+        cost: 2000000
+        time: 172800
+        description: pwarps by +1 (total 8)
+        command:
+        - 'lp user {player} permission set pw.limit.8 true'
+      '8':
+        cost: 3000000
+        time: 259200
+        description: pwarps by +1 (total 9)
+        command:
+        - 'lp user {player} permission set pw.limit.9 true'
+      '9':
+        cost: 4000000
+        time: 345600
+        description: pwarps by +1 (total 10)
+        command:
+        - 'lp user {player} permission set pw.limit.10 true'
+      '10':
+        cost: 5000000
+        time: 432000
+        description: pwarps by +1 (total 11)
+        command:
+        - 'lp user {player} permission set pw.limit.11 true'
+  jobs_command:
+    display-name: <gold>Jobs Command</gold>
+    icon: BOOK
+    slot: 38
+    levels:
+      '1':
+        cost: 250000
+        time: 14400
+        description: jobs by +1
+        command:
+        - 'lp user {player} permission set jobs.max.2 true'
+      '2':
+        cost: 500000
+        time: 28800
+        description: jobs by +1
+        command:
+        - 'lp user {player} permission set jobs.max.3 true'
+      '3':
+        cost: 1000000
+        time: 43200
+        description: jobs by +1
+        command:
+        - 'lp user {player} permission set jobs.max.4 true'
+      '4':
+        cost: 1500000
+        time: 57600
+        description: jobs by +1
+        command:
+        - 'lp user {player} permission set jobs.max.5 true'
+      '5':
+        cost: 2000000
+        time: 72000
+        description: jobs by +1
+        command:
+        - 'lp user {player} permission set jobs.max.6 true'
+      '6':
+        cost: 3000000
+        time: 86400
+        description: jobs by +1
+        command:
+        - 'lp user {player} permission set jobs.max.7 true'
+  afk_command:
+    display-name: <gold>Afk Command</gold>
+    icon: CLOCK
+    slot: 39
+    levels:
+      '1':
+        cost: 50000
+        time: 14400
+        description: afk time total 3 hours
+        command:
+        - 'lp user {player} permission set cmi.command.afk.kickOutIn.10800 true'
+      '2':
+        cost: 100000
+        time: 28800
+        description: afk time total 5 hours
+        command:
+        - 'lp user {player} permission set cmi.command.afk.kickOutIn.18000 true'
+      '3':
+        cost: 250000
+        time: 43200
+        description: afk time total 7 hours
+        command:
+        - 'lp user {player} permission set cmi.command.afk.kickOutIn.25200 true'
+      '4':
+        cost: 500000
+        time: 57600
+        description: afk time by 9 hours
+        command:
+        - 'lp user {player} permission set cmi.command.afk.kickOutIn.32400 true'
+      '5':
+        cost: 1000000
+        time: 72000
+        description: afk time total 11 hours
+        command:
+        - 'lp user {player} permission set cmi.command.afk.kickOutIn.39600 true'
+      '6':
+        cost: 2000000
+        time: 86400
+        description: afk time total 13 hours
+        command:
+        - 'lp user {player} permission set cmi.command.afk.kickOutIn.46800 true'
+      '7':
+        cost: 4000000
+        time: 172800
+        description: afk time total 15 hours
+        command:
+        - 'lp user {player} permission set cmi.command.afk.kickOutIn.54000 true'
+      '8':
+        cost: 6000000
+        time: 259200
+        description: afk time total 17 hours
+        command:
+        - 'lp user {player} permission set cmi.command.afk.kickOutIn.61200 true'
+      '9':
+        cost: 8000000
+        time: 345600
+        description: afk time total 19 hours
+        command:
+        - 'lp user {player} permission set cmi.command.afk.kickOutIn.68400 true'
+      '10':
+        cost: 10000000
+        time: 432000
+        description: afk time total 21 hours
+        command:
+        - 'lp user {player} permission set cmi.command.afk.kickOutIn.75600 true'
+
+###Commands
+  virtual_gui_commands:
+    display-name: <gold>Virtual Gui Commands</gold>
+    icon: OAK_SIGN
+    slot: 40
+    levels:
+      '1':
+        cost: 50000
+        time: 14400
+        description: '/craft'
+        command:
+        - 'lp user {player} permission set cmi.command.workbench true'
+      '2':
+        cost: 100000
+        time: 28800
+        description: '/anvil'
+        command:
+        - 'lp user {player} permission set cmi.command.anvil true'
+      '3':
+        cost: 250000
+        time: 43200
+        description: '/enderchest'
+        command:
+        - 'lp user {player} permission set cmi.command.ender true'
+      '4':
+        cost: 500000
+        time: 57600
+        description: '/grindstone'
+        command:
+        - 'lp user {player} permission set cmi.command.grindstone true'
+      '5':
+        cost: 1000000
+        time: 72000
+        description: '/stonecutter'
+        command:
+        - 'lp user {player} permission set cmi.command.stonecutter true'
+      '6':
+        cost: 2000000
+        time: 86400
+        description: '/loom'
+        command:
+        - 'lp user {player} permission set cmi.command.loom true'
+      '7':
+        cost: 4000000
+        time: 172800
+        description: '/cartographytable'
+        command:
+        - 'lp user {player} permission set cmi.command.cartographytable true'
+      '8':
+        cost: 6000000
+        time: 259200
+        description: 'Open Shulkers from inventory'
+        command:
+        - 'lp user {player} permission set cmi.openshulker true'
+        - 'lp user {player} permission set cmi.openshulker.shift true'
+  useful_commands:
+    display-name: <gold>Useful Commands</gold>
+    icon: COMPASS
+    slot: 41
+    levels:
+      '1':
+        cost: 50000
+        time: 14400
+        description: '/Hat'
+        command:
+        - 'lp user {player} permission set cmi.command.hat true'
+        - 'lp user {player} permission set cmi.inventoryhat.bypass true'
+      '2':
+        cost: 100000
+        time: 28800
+        description: '/Itemframe edit options'
+        command:
+        - 'lp user {player} permission set cmi.command.itemframe true'
+        - 'lp user {player} permission set cmi.command.itemframe.invisible true'
+        - 'lp user {player} permission set cmi.command.itemframe.fixed true'
+        - 'lp user {player} permission set cmi.command.itemframe.invulnerable true'
+        - 'lp user {player} permission set cmi.command.itemframe.all true'
+      '3':
+        cost: 250000
+        time: 43200
+        description: '/AFK'
+        command:
+        - 'lp user {player} permission set cmi.command.afk true'
+      '4':
+        cost: 500000
+        time: 57600
+        description: '/NV (Night Vision)'
+        command:
+        - 'lp user {player} permission set cmi.customalias.nv true'
+        - 'lp user {player} permission set cmi.customalias.nvoff true'
+      '5':
+        cost: 1000000
+        time: 72000
+        description: 'Colored Signs'
+        command:
+        - 'lp user {player} permission set cmi.colors.signs.* true'
+      '6':
+        cost: 2000000
+        time: 86400
+        description: 'HeadDatabase access'
+        command:
+        - 'lp user {player} permission set headdb.free.* true'
+      '7':
+        cost: 4000000
+        time: 172800
+        description: 'Shift Sign Editing'
+        command:
+        - 'lp user {player} permission set cmi.signs.shiftedit true'
+      '8':
+        cost: 6000000
+        time: 259200
+        description: '/Armorstand editor'
+        command:
+        - 'lp user {player} permission set cmi.command.armorstand true'
+  pro_commands:
+    display-name: <gold>Pro Commands</gold>
+    icon: BLAZE_ROD
+    slot: 42
+    levels:
+      '1':
+        cost: 50000
+        time: 14400
+        description: '/Antidrop'
+        command:
+        - 'lp user {player} permission set perk.antidrop true'
+        - 'lp user {player} permission set cmi.customalias.antidropon true'
+        - 'lp user {player} permission set cmi.customalias.antidropoff true'
+      '2':
+        cost: 100000
+        time: 28800
+        description: '/Condense & /Uncondense'
+        command:
+        - 'lp user {player} permission set cmi.command.condense true'
+        - 'lp user {player} permission set cmi.command.uncondense true'
+        - 'lp user {player} permission set perk.condense true'
+      '3':
+        cost: 250000
+        time: 43200
+        description: '/Head & /Mobhead'
+        command:
+        - 'lp user {player} permission set cmi.command.head true'
+        - 'lp user {player} permission set cmi.command.head.othersource true'
+        - 'lp user {player} permission set cmi.command.mobhead true'
+      '4':
+        cost: 500000
+        time: 57600
+        description: '/Glow (Custom colors)'
+        command:
+        - 'lp user {player} permission set cmi.command.glow true'
+        - 'lp user {player} permission set cmi.command.glow.color.* true'
+      '5':
+        cost: 1000000
+        time: 72000
+        description: '/Itemname (Colors)'
+        command:
+        - 'lp user {player} permission set cmi.command.itemname true'
+        - 'lp user {player} permission set cmi.colors.itemname.* true'
+      '6':
+        cost: 2000000
+        time: 86400
+        description: '/Feed'
+        command:
+        - 'lp user {player} permission set cmi.command.feed true'
+      '7':
+        cost: 4000000
+        time: 172800
+        description: '/Heal'
+        command:
+        - 'lp user {player} permission set cmi.command.heal true'
+      '8':
+        cost: 6000000
+        time: 259200
+        description: '/Repair (Hand)'
+        command:
+        - 'lp user {player} permission set cmi.command.repair true'
+        - 'lp user {player} permission set cmi.command.repair.hand true'
+        - 'lp user {player} permission set cmi.command.repaircost true'
+  other_commands:
+    display-name: <gold>Other Commands</gold>
+    icon: BOOKSHELF
+    slot: 43
+    levels:
+      '1':
+        cost: 50000
+        time: 14400
+        description: '/Sit'
+        command:
+        - 'lp user {player} permission set cmi.command.sit true'
+      '2':
+        cost: 100000
+        time: 28800
+        description: '/Cheque'
+        command:
+        - 'lp user {player} permission set cmi.command.cheque true'
+      '3':
+        cost: 250000
+        time: 43200
+        description: 'Auto Bucket Refill/Empty'
+        command:
+        - 'lp user {player} permission set cmi.customalias.bucketrefillon true'
+        - 'lp user {player} permission set cmi.customalias.bucketrefilloff true'
+        - 'lp user {player} permission set cmi.customalias.bucketemptyon true'
+        - 'lp user {player} permission set cmi.customalias.bucketemptyoff true'
+      '4':
+        cost: 500000
+        time: 57600
+        description: '/Blockcycling'
+        command:
+        - 'lp user {player} permission set cmi.command.blockcycling true'
+      '5':
+        cost: 1000000
+        time: 72000
+        description: '/Dye (Leather Colors)'
+        command:
+        - 'lp user {player} permission set cmi.command.dye true'
+      '6':
+        cost: 2000000
+        time: 86400
+        description: '/Findbiome'
+        command:
+        - 'lp user {player} permission set cmi.command.findbiome true'
+      '7':
+        cost: 4000000
+        time: 172800
+        description: '/Pweather'
+        command:
+        - 'lp user {player} permission set cmi.command.pweather true'
+      '8':
+        cost: 6000000
+        time: 259200
+        description: '/Ptime'
+        command:
+        - 'lp user {player} permission set cmi.command.ptime true'

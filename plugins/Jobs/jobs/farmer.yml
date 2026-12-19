@@ -1,0 +1,265 @@
+Farmer:
+  fullname: Farmer
+  shortname: Fa
+  FullDescription:
+  - "Earns money farming crops."
+  ChatColour: BLUE
+  chat-display: full
+  max-level: 100
+  leveling-progression-equation: 250*(joblevel*(2+(joblevel/2)))
+  income-progression-equation: baseincome*(1+((1.01^joblevel)-1))
+  points-progression-equation: basepoints
+  experience-progression-equation: baseexperience
+  rejoinCooldown: 3600
+  Gui:
+    Item: netherite_hoe
+  Tame:
+    Wolf:
+      income: 250.0
+      experience: 1.0
+    Horse:
+      income: 250.0
+      experience: 1.0
+    Parrot:
+      income: 250.0
+      experience: 1.0
+    Ocelot:
+      income: 250.0
+      experience: 1.0
+    Llama:
+      income: 250.0
+      experience: 1.0
+  Breed:
+    Horse:
+      income: 100.0
+      experience: 10.0
+    Sheep:
+      income: 100.0
+      experience: 10.0
+    Cow:
+      income: 100.0
+      experience: 10.0
+    mushroom_cow:
+      income: 100.0
+      experience: 10.0
+    Pig:
+      income: 100.0
+      experience: 10.0
+    Chicken:
+      income: 100.0
+      experience: 10.0
+    Wolf:
+      income: 100.0
+      experience: 10.0
+    Ocelot:
+      income: 100.0
+      experience: 10.0
+    Rabbit:
+      income: 100.0
+      experience: 10.0
+    Llama:
+      income: 100.0
+      experience: 10.0
+    Turtle:
+      income: 100.0
+      experience: 10.0
+  Shear:
+    Red:
+      income: 100
+      experience: 0.5
+    Orange:
+      income: 100
+      experience: 0.5
+    Yellow:
+      income: 100
+      experience: 0.5
+    Green:
+      income: 100
+      experience: 0.5
+    Blue:
+      income: 100
+      experience: 0.5
+    Light_Blue:
+      income: 100
+      experience: 0.5
+    Magenta:
+      income: 100
+      experience: 0.5
+    Pink:
+      income: 100
+      experience: 0.5
+    White:
+      income: 100
+      experience: 0.5
+    Light_Gray:
+      income: 100
+      experience: 0.5
+    Black:
+      income: 100
+      experience: 0.5
+    Brown:
+      income: 100
+      experience: 0.5
+    Purple:
+      income: 100
+      experience: 0.5
+    Cyan:
+      income: 100
+      experience: 0.5
+    Gray:
+      income: 100
+      experience: 0.5
+    Lime:
+      income: 100
+      experience: 0.5
+  Milk:
+    Cow:
+      income: 25.0
+      experience: 0.5
+  Break:
+    bamboo:
+      income: 0.3
+      experience: 0.50
+    chorus_plant:
+      income: 2.5
+      experience: 0.5
+    chorus_flower:
+      income: 2.5
+      experience: 0.5
+    beetroots-3:
+      income: 2.5
+      experience: 0.5
+    wheat-7:
+      income: 2.5
+      experience: 0.5
+    carrots-7:
+      income: 2.5
+      experience: 0.5
+    potatoes-7:
+      income: 2.5
+      experience: 0.5
+    pumpkin:
+      income: 3.0
+      experience: 0.5
+    melon:
+      income: 3.0
+      experience: 0.5
+    sugar_cane:
+      income: 1.2
+      experience: 0.5
+    cocoa-2:
+      income: 3.0
+      experience: 0.5
+    oak_sapling:
+      income: 2.0
+      experience: 0.5
+    spruce_sapling:
+      income: 2.0
+      experience: 0.5
+    birch_sapling:
+      income: 2.0
+      experience: 0.5
+    jungle_sapling:
+      income: 2.0
+      experience: 0.5
+    acacia_sapling:
+      income: 2.0
+      experience: 0.5
+    dark_oak_sapling:
+      income: 2.0
+      experience: 0.5
+    lily_pad:
+      income: 30.0
+      experience: 0.5
+    dandelion:
+      income: 2.0
+      experience: 0.5
+    poppy:
+      income: 2.0
+      experience: 0.5
+    blue_orchid:
+      income: 2.0
+      experience: 0.5
+    allium:
+      income: 2.0
+      experience: 0.5
+    azure_bluet:
+      income: 2.0
+      experience: 0.5
+    red_tulip:
+      income: 2.0
+      experience: 0.5
+    orange_tulip:
+      income: 2.0
+      experience: 0.5
+    white_tulip:
+      income: 2.0
+      experience: 0.5
+    pink_tulip:
+      income: 2.0
+      experience: 0.5
+    oxeye_daisy:
+      income: 2.0
+      experience: 0.5
+    brown_mushroom:
+      income: 2.0
+      experience: 0.5
+    red_mushroom:
+      income: 2.0
+      experience: 0.5
+    vine:
+      income: 2.1
+      experience: 0.5
+    cactus:
+      income: 0.6
+      experience: 0.5
+    nether_wart:
+      income: 2.0
+      experience: 0.5
+    sweet_berry_bush-3:
+      income: 2.0
+      experience: 0.5
+  Place:
+    sweet_berry_bush:
+      income: 1
+      experience: 0.05
+    wheat:
+      income: 1
+      experience: 0.05
+    potatoes:
+      income: 1
+      experience: 0.05
+    carrots:
+      income: 1
+      experience: 0.05
+    beetroots:
+      income: 1
+      experience: 0.05
+    cocoa:
+      income: 1.0
+      experience: 0.05
+    pumpkin_stem:
+      income: 1.0
+      experience: 0.05
+    nether_wart:
+      income: 1.0
+      experience: 0.05
+    melon_stem:
+      income: 1.0
+      experience: 0.05
+  Collect:
+    sweet_berries-3:
+      income: 1
+      experience: 0.10
+    glow_berries:
+      income: 1
+      experience: 0.10
+    bonemeal:
+      income: 0.5
+      experience: 0.25
+    honeybottle:
+      income: 10
+      experience: 0.25
+    honeycomb:
+      income: 10
+      experience: 0.25

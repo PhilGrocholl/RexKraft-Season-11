@@ -1,0 +1,650 @@
+menu_title: '      &8&m-(*)-&8 Kits Shop &m-(*)-'
+open_command:
+- bitkits
+size: 54
+update_interval: 1
+items:
+  'glass':
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    display_name: '&r '
+  'active':
+    material: LIME_STAINED_GLASS_PANE
+    slots:
+    - 16
+    display_name: '&r '
+  'bitdisguises':
+    material: CREEPER_HEAD
+    slot: 8
+    display_name: '&fDisguises'
+    left_click_commands:
+    - '[openguimenu] bitdisguises'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitranks':
+    material: ENCHANTED_BOOK
+    slot: 0
+    display_name: '&fRanks'
+    left_click_commands:
+    - '[openguimenu] bitranks'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitranksupgrades':
+    material: WRITABLE_BOOK
+    slot: 1
+    display_name: '&fRanks Upgrades'
+    left_click_commands:
+    - '[openguimenu] bitranksupgrades'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitboosters':
+    material: POTION
+    slot: 2
+    display_name: '&fBoosters'
+    left_click_commands:
+    - '[openguimenu] bitboosters'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitcrates':
+    material: TRIPWIRE_HOOK
+    slot: 3
+    display_name: '&fCrates Keys'
+    left_click_commands:
+    - '[openguimenu] bitcrates'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitunbtools':
+    material: DIAMOND_CHESTPLATE
+    slot: 4
+    display_name: '&fUnb Tools'
+    left_click_commands:
+    - '[openguimenu] bitunbtools'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitothers':
+    material: GOLDEN_SHOVEL
+    slot: 5
+    display_name: '&fOthers'
+    left_click_commands:
+    - '[openguimenu] bitothers'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitbattlepass':
+    material: CHEST_MINECART
+    slot: 6
+    display_name: '&fBattlepass'
+    left_click_commands:
+    - '[openguimenu] bitbattlepass'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitkits':
+    material: ENDER_CHEST
+    slot: 7
+    display_name: '&fKits'
+    left_click_commands:
+    - '[openguimenu] bitkits'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'link':
+    material: GOLD_BLOCK
+    slot: 49
+    display_name: '&fStore Link'
+    lore:
+    - '&e&l'
+    - '&3&l*&7 Click to purchase bits from store!'
+    left_click_commands:
+    - '[player] storelink'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+#  '29':
+#    material: CHEST
+#    amount: 1
+#    slot: 30
+#    display_name: '&cBits Januaryy Kit'
+#    lore:
+#    - ""
+#    - "&c❖ What could be inside this kit?"
+#    - ""
+#    - "&a- Monthly Cosmetics Skins Set"
+#    - "&b- 9x Custom Skins for:"
+#    - "&3- Axe, Hoe, Pickaxe, Shovel"
+#    - "&9- Shield, Sword"
+#    - ""
+#    - "&c⚠ Note:"
+#    - "&6This kit is a lifetime purchase and will transfer"
+#    - "&6to future seasons, just like donor ranks."
+#    - ""
+#    - "&3&l*&a Cost: &f150 Bits"
+#    - "&3&l*&7 Left click to buy!"
+#    - "&7&o(( Get Bits from &f&o/storelink&7&o! ))"
+#    left_click_requirement:
+#      requirements:
+#        anything_here:
+#          type: '>='
+#          input: '%excellenteconomy_balance_raw_bit%'
+#          output: '150'
+#          deny_commands:
+#          - '[message] &4Bits Shop &8> &fYou need &c150 Bits &fto buy &cBits Kit&f.'
+#          - '[sound] ENTITY_VILLAGER_NO 1 1'
+#    left_click_commands:
+#    - '[console] bits take %cmi_user_name% 150'
+#    - '[console] svar add monthly_kit 1 %cmi_user_name%'
+#    - '[console] svar add global_monthly_kit 1'
+#    - '[console] lp user %cmi_user_name% permission settemp bitshop.kit.bits.claimed true 15d'
+#    - '[console] voucher give januarykit 1 %cmi_user_name%'
+#    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x January Bits Kit &ffor &a150 Bits&f.'
+#    - '[refresh]'
+#  '33':
+#    material: IRON_GOLEM_SPAWN_EGG
+#    amount: 1
+#    slot: 32
+#    display_name: '&cSpawner Eggs Kit'
+#    lore:
+#    - '&e&l'
+#    - '&cWhat could be inside this kit?'
+#    - '&6- 1x Chicken Spawner Egg'
+#    - '&6- 1x Rabbit Spawner Egg'
+#    - '&6- 1x Pig Spawner Egg'
+#    - '&6- 1x Sheep Spawner Egg'
+#    - '&6- 1x Cow Spawner Egg'
+#    - '&6- 1x Mushroom Cow Spawner Egg'
+#    - '&6- 1x Squid Spawner Egg'
+#    - '&6- 1x Creeper Spawner Egg'
+#    - '&6- 1x Husk Spawner Egg'
+#    - '&6- 1x Witch Spawner Egg'
+#    - '&6- 1x Slime Spawner Egg'
+#    - '&6- 1x Zombified Piglin Spawner Egg'
+#    - '&6- 1x Drowned Spawner Egg'
+#    - '&6- 1x Stray Spawner Egg'
+#    - '&6- 1x Glow Squid Spawner Egg'
+#    - '&6- 1x Guardian Spawner Egg'
+#    - '&6- 1x Endernman Spawner Egg'
+#    - '&6- 1x Iron Golem Spawner Egg'
+#    - ''
+#    - '&3&l*&a Cost: &f400 Bits'
+#    - '&3&l*&7 Left click to buy!'
+#    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+#    left_click_requirement:
+#      requirements:
+#        anything_here:
+#          type: '>='
+#          input: '%excellenteconomy_balance_raw_bit%'
+#          output: '400'
+#          deny_commands:
+#          - '[message] &4Bits Shop &8> &fYou need &c400 Bits &fto buy &cSpawners Eggs Kit&f.'
+#          - '[sound] ENTITY_VILLAGER_NO 1 1'
+#    left_click_commands:
+#    - '[console] bits take %cmi_user_name% 400'
+#    - '[console] svar add spawner_eggs_kit 1 %cmi_user_name%'
+#    - '[console] lp user %cmi_user_name% permission settemp bitshop.kit.spawner.claimed true 15d'
+#    - '[console] voucher give spawnereggs 1 %cmi_user_name%'
+#    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Spawners Eggs Kit &ffor &a400 Bits&f.'
+  '23':
+    material: SPAWNER
+    amount: 1
+    slot: 23
+    display_name: '&cSpawner Kit'
+    lore:
+    - '&e&l'
+    - '&cWhat could be inside this kit?'
+    - '&6- 1x Zombie Spawner'
+    - '&6- 1x Skeleton Spawner'
+    - '&6- 1x Spider Spawner'
+    - '&6- 1x Cave Spider Spawner'
+    - '&6- 1x Magma Cube Spawner'
+    - '&6- 1x Blaze Spawner'
+    - '&6- 1x Chicken Spawner'
+    - '&6- 1x Rabbit Spawner'
+    - '&6- 1x Pig Spawner'
+    - '&6- 1x Sheep Spawner'
+    - '&6- 1x Cow Spawner'
+    - '&6- 1x Mushroom Cow Spawner'
+    - '&6- 1x Squid Spawner'
+    - '&6- 1x Creeper Spawner'
+    - '&6- 1x Husk Spawner'
+    - '&6- 1x Witch Spawner'
+    - '&6- 1x Slime Spawner'
+    - '&6- 1x Zombified Piglin Spawner'
+    - '&6- 1x Drowned Spawner'
+    - '&6- 1x Stray Spawner'
+    - '&6- 1x Glow Squid Spawner'
+    - '&6- 1x Guardian Spawner'
+    - '&6- 1x Enderman Spawner'
+    - '&6- 1x Iron Golem Spawner'
+    - ''
+    - '&3&l*&a Cost: &f500 Bits'
+    - '&3&l*&7 Left click to buy!'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '500'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c500 Bits &fto buy &cSpawners Kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 500'
+    - '[console] svar add spawner_kit 1 %cmi_user_name%'
+    - '[console] lp user %cmi_user_name% permission settemp bitshop.kit.spawner.claimed true 15d'
+    - '[console] voucher give spawners 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Spawners Kit &ffor &a500 Bits&f.'
+  '21':
+    material: SPAWNER
+    amount: 1
+    slot: 21
+    display_name: '&cSpawner Kit'
+    lore:
+    - '&e&l'
+    - '&cWhat could be inside this kit?'
+    - '&6- 1x Witch Spawner'
+    - '&6- 1x Mushroom Cow Spawner'
+    - '&6- 1x Sheep Spawner'
+    - '&6- 1x Cow Spawner'
+    - '&6- 1x Drowned Spawner'
+    - '&6- 1x Rabbit Spawner'
+    - '&6- 1x Husk Spawner'
+    - '&6- 1x Zombified Piglin Spawner'
+    - '&6- 1x Magma Cube Spawner'
+    - '&6- 1x Cave Spider Spawner'
+    - '&6- 1x Blaze Spawner'
+    - '&6- 1x Enderman Spawner'
+    - ''
+    - '&3&l*&a Cost: &f250 Bits'
+    - '&3&l*&7 Left click to buy!'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '250'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c250 Bits &fto buy &cSpawners Kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 250'
+    - '[console] svar add spawnershalf_kit 1 %cmi_user_name%'
+    - '[console] lp user %cmi_user_name% permission settemp bitshop.kit.spawnershalf.claimed true 15d'
+    - '[console] voucher give spawnershalf 1 %cmi_user_name%'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Spawners Kit &ffor &a250 Bits&f.'
+  'seamonster':
+    material: SHIELD
+    item_model: nexo:sea_of_monsters_shield
+    amount: 1
+    slot: 28
+    display_name: '&c&fSea Monster Kit (July Kit)'
+    lore:
+    - '&e&l'
+    - '&7A deep-sea kit for ocean conquerors.'
+    - '&7Right click to preview'
+    - '&7Once purchased access in /kits'
+    - ''
+    - '&3&l*&a Cost: &f200 Bits'
+    - '&3&l*&7 Left click to buy!'
+    - '&7&o(( This purchase will transfer into seasons&7&o! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        haskit:
+          type: "!has permission"
+          permission: cmi.kit.sea_monster
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already have this kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '200'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c200 Bits &fto buy &cSea Monster Kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 200'
+    - '[console] lp user %cmi_user_name% permission set cmi.kit.sea_monster true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Sea Monster Kit &ffor &a200 Bits&f.'
+    - '[refresh]'
+    right_click_commands:
+    - '[player] kitpreview sea_monster'
+  'bees':
+    material: SHIELD
+    item_model: nexo:bee_pickaxe
+    amount: 1
+    slot: 29
+    display_name: '&c&fBees Kit (August Kit)'
+    lore:
+    - '&e&l'
+    - '&7Beezzzzzzzzz kit.'
+    - '&7Right click to preview'
+    - '&7Once purchased access in /kits'
+    - ''
+    - '&3&l*&a Cost: &f200 Bits'
+    - '&3&l*&7 Left click to buy!'
+    - '&7&o(( This purchase will transfer into seasons&7&o! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        haskit:
+          type: "!has permission"
+          permission: cmi.kit.bees
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already have this kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '200'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c200 Bits &fto buy &cBees Kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 200'
+    - '[console] lp user %cmi_user_name% permission set cmi.kit.bees true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Bees Kit &ffor &a200 Bits&f.'
+    - '[refresh]'
+    right_click_commands:
+    - '[player] kitpreview bees'
+  'Unicorn':
+    material: SHIELD
+    item_model: nexo:littleunicorn_axe
+    amount: 1
+    slot: 30
+    display_name: '&c&fUnicorn Kit (September Kit)'
+    lore:
+    - '&e&l'
+    - '&7Unicorn kit.'
+    - '&7Right click to preview'
+    - '&7Once purchased access in /kits'
+    - ''
+    - '&3&l*&a Cost: &f200 Bits'
+    - '&3&l*&7 Left click to buy!'
+    - '&7&o(( This purchase will transfer into seasons&7&o! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        haskit:
+          type: "!has permission"
+          permission: cmi.kit.unicorn
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already have this kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '200'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c200 Bits &fto buy &cUnicorn Kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 200'
+    - '[console] lp user %cmi_user_name% permission set cmi.kit.unicorn true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Unicorn Kit &ffor &a200 Bits&f.'
+    - '[refresh]'
+    right_click_commands:
+    - '[player] kitpreview Unicorn'
+  'october':
+    material: SHIELD
+    item_model: nexo:reapkin_shield
+    amount: 1
+    slot: 31
+    display_name: '&c&fReapkin Kit (October Kit)'
+    lore:
+    - '&e&l'
+    - '&7A spooky harvest kit for the haunting season.'
+    - '&7Right click to preview'
+    - '&7Once purchased access in /kits'
+    - ''
+    - '&3&l*&a Cost: &f200 Bits'
+    - '&3&l*&7 Left click to buy!'
+    - '&7&o(( This purchase will transfer into seasons&7&o! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        haskit:
+          type: "!has permission"
+          permission: cmi.kit.october
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already have this kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '200'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c200 Bits &fto buy &cOctober Kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 200'
+    - '[console] lp user %cmi_user_name% permission set cmi.kit.october true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x October Kit &ffor &a200 Bits&f.'
+    - '[refresh]'
+    right_click_commands:
+    - '[player] kitpreview october'
+  'november':
+    material: SHIELD
+    item_model: nexo:wraith_shield
+    amount: 1
+    slot: 32
+    display_name: '&c&fWraith Kit (November Kit)'
+    lore:
+    - '&e&l'
+    - '&7A mystical dynasty kit forged in blossom and shadow.'
+    - '&7Right click to preview'
+    - '&7Once purchased access in /kits'
+    - ''
+    - '&3&l*&a Cost: &f200 Bits'
+    - '&3&l*&7 Left click to buy!'
+    - '&7&o(( This purchase will transfer into seasons&7&o! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        haskit:
+          type: "!has permission"
+          permission: cmi.kit.november
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already have this kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '200'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c200 Bits &fto buy &cNovember Kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 200'
+    - '[console] lp user %cmi_user_name% permission set cmi.kit.november true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x November Kit &ffor &a200 Bits&f.'
+    - '[refresh]'
+    right_click_commands:
+    - '[player] kitpreview november'
+  'december':
+    material: SHIELD
+    item_model: nexo:deepsea_shield
+    amount: 1
+    slot: 33
+    display_name: '&c&fDeepSea Kit (December Kit)'
+    lore:
+    - '&e&l'
+    - '&7A sunken treasure kit from the abyssal depths.'
+    - '&7Right click to preview'
+    - '&7Once purchased access in /kits'
+    - ''
+    - '&3&l*&a Cost: &f200 Bits'
+    - '&3&l*&7 Left click to buy!'
+    - '&7&o(( This purchase will transfer into seasons&7&o! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        haskit:
+          type: "!has permission"
+          permission: cmi.kit.december
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already have this kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '200'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c200 Bits &fto buy &cDecember Kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 200'
+    - '[console] lp user %cmi_user_name% permission set cmi.kit.december true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x December Kit &ffor &a200 Bits&f.'
+    - '[refresh]'
+    right_click_commands:
+    - '[player] kitpreview december'
+  'january':
+    material: SHIELD
+    item_model: nexo:void_colossus_shield
+    amount: 1
+    slot: 34
+    display_name: '&c&fVoid Kit (January Kit)'
+    lore:
+    - '&e&l'
+    - '&7A colossal void-forged kit from beyond the End.'
+    - '&7Right click to preview'
+    - '&7Once purchased access in /kits'
+    - ''
+    - '&3&l*&a Cost: &f200 Bits'
+    - '&3&l*&7 Left click to buy!'
+    - '&7&o(( This purchase will transfer into seasons&7&o! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        haskit:
+          type: "!has permission"
+          permission: cmi.kit.january
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already have this kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '200'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c200 Bits &fto buy &cJanuary Kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 200'
+    - '[console] lp user %cmi_user_name% permission set cmi.kit.january true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x January Kit &ffor &a200 Bits&f.'
+    - '[refresh]'
+    right_click_commands:
+    - '[player] kitpreview january'
+  'forest':
+    material: SHIELD
+    item_model: nexo:forest_shield
+    amount: 1
+    slot: 39
+    display_name: '&fForest Kit &7(From Pink)'
+    lore:
+    - '&e&l'
+    - '&7A woodland-themed kit for explorers.'
+    - '&7Right click to preview'
+    - '&7Once purchased access in /kits'
+    - ''
+    - '&3&l*&a Cost: &f100 Bits'
+    - '&3&l*&7 Left click to buy!'
+    - '&7&o(( This purchase will transfer into seasons&7&o! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        haskit:
+          type: "!has permission"
+          permission: cmi.kit.forest
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already have this kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '100'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c100 Bits &fto buy &cForest Kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 100'
+    - '[console] lp user %cmi_user_name% permission set cmi.kit.forest true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Forest Kit &ffor &a100 Bits&f.'
+    - '[refresh]'
+    right_click_commands:
+    - '[player] kitpreview forest'
+  'carnivoret':
+    material: SHIELD
+    item_model: nexo:carnivoret_shield
+    amount: 1
+    slot: 40
+    display_name: '&fCarnivoret Kit &7(From Pink)'
+    lore:
+    - '&e&l'
+    - '&7A fierce kit for the carnivorous at heart.'
+    - '&7Right click to preview'
+    - '&7Once purchased access in /kits'
+    - ''
+    - '&3&l*&a Cost: &f100 Bits'
+    - '&3&l*&7 Left click to buy!'
+    - '&7&o(( This purchase will transfer into seasons&7&o! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        haskit:
+          type: "!has permission"
+          permission: cmi.kit.carnivoret
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already have this kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '100'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c100 Bits &fto buy &cCarnivoret Kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 100'
+    - '[console] lp user %cmi_user_name% permission set cmi.kit.carnivoret true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Carnivoret Kit &ffor &a100 Bits&f.'
+    - '[refresh]'
+    right_click_commands:
+    - '[player] kitpreview carnivoret'
+  'luminite':
+    material: SHIELD
+    item_model: nexo:luminiteset_shield
+    amount: 1
+    slot: 41
+    display_name: '&c&fLuminite Kit &7(From Pink)'
+    lore:
+    - '&e&l'
+    - '&7A radiant kit that lights the way.'
+    - '&7Right click to preview'
+    - '&7Once purchased access in /kits'
+    - ''
+    - '&3&l*&a Cost: &f200 Bits'
+    - '&3&l*&7 Left click to buy!'
+    - '&7&o(( This purchase will transfer into seasons&7&o! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        haskit:
+          type: "!has permission"
+          permission: cmi.kit.luminite
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already have this kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '200'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c200 Bits &fto buy &cLuminite Kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 200'
+    - '[console] lp user %cmi_user_name% permission set cmi.kit.luminite true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Luminite Kit &ffor &a200 Bits&f.'
+    - '[refresh]'
+    right_click_commands:
+    - '[player] kitpreview luminite'

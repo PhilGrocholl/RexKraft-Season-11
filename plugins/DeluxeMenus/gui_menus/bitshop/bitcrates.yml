@@ -1,0 +1,478 @@
+menu_title: '   &8&m-(*)-&8 Crate Keys Shop &m-(*)-'
+open_command:
+- bitcrates
+size: 54
+update_interval: 1
+items:
+  'glass':
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 9    
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    display_name: '&r '
+  'active':
+    material: LIME_STAINED_GLASS_PANE
+    slots:
+    - 12
+    display_name: '&r '
+  'bitdisguises':
+    material: CREEPER_HEAD
+    slot: 8
+    display_name: '&fDisguises'
+    left_click_commands:
+    - '[openguimenu] bitdisguises'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitranks':
+    material: ENCHANTED_BOOK
+    slot: 0
+    display_name: '&fRanks'
+    left_click_commands:
+    - '[openguimenu] bitranks'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'    
+  'bitranksupgrades':
+    material: WRITABLE_BOOK
+    slot: 1
+    display_name: '&fRanks Upgrades'
+    left_click_commands:
+    - '[openguimenu] bitranksupgrades'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1' 
+  'bitboosters':
+    material: POTION
+    slot: 2
+    display_name: '&fBoosters'
+    left_click_commands:
+    - '[openguimenu] bitboosters'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'    
+  'bitcrates':
+    material: TRIPWIRE_HOOK
+    slot: 3
+    display_name: '&fCrates Keys'
+    left_click_commands:
+    - '[openguimenu] bitcrates'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'   
+  'bitunbtools':
+    material: DIAMOND_CHESTPLATE
+    slot: 4
+    display_name: '&fUnb Tools'
+    left_click_commands:
+    - '[openguimenu] bitunbtools'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'    
+  'bitothers':
+    material: GOLDEN_SHOVEL
+    slot: 5
+    display_name: '&fOthers'   
+    left_click_commands:
+    - '[openguimenu] bitothers'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitbattlepass':
+    material: CHEST_MINECART
+    slot: 6
+    display_name: '&fBattlepass'   
+    left_click_commands:
+    - '[openguimenu] bitbattlepass'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'    
+  'bitkits':
+    material: ENDER_CHEST
+    slot: 7
+    display_name: '&fKits'   
+    left_click_commands:
+    - '[openguimenu] bitkits'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'     
+  'link':
+    material: GOLD_BLOCK
+    slot: 49
+    display_name: '&fStore Link'
+    lore:
+    - '&e&l'
+    - '&3&l*&7 Click to purchase bits from store!'     
+    left_click_commands:
+    - '[player] storelink'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  '19':
+    material: TRIPWIRE_HOOK
+    amount: 1
+    slot: 19
+    display_name: '&c1x Infinity Crate Key'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f50 Bits'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '4'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c50 Bits &fto buy &c1x Infinity Crate Key&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 50'
+    - '[console] cratekey give %cmi_user_name% infinity 1'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Infinity Crate Key &ffor &a50 Bits&f.'
+  '20':
+    material: TRIPWIRE_HOOK
+    amount: 3
+    slot: 20
+    display_name: '&c3x Infinity Crate Keys'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f140 Bits'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '140'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c140 Bits &fto buy &c3x Infinity Crate Keys&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 140'
+    - '[console] cratekey give %cmi_user_name% infinity 3'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a3x Infinity Crate Keys &ffor &a140 Bits&f.'
+  '21':
+    material: TRIPWIRE_HOOK
+    amount: 7
+    slot: 21
+    display_name: '&c7x Infinity Crate Keys'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f300 Bits'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '300'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c300 Bits &fto buy &c7x Infinity Crate Keys&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 300'
+    - '[console] cratekey give %cmi_user_name% infinity 7'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a7x Infinity Crate Keys &ffor &a300 Bits&f.'    
+#  '28':
+#    material: TRIPWIRE_HOOK
+#    amount: 1
+#    slot: 21
+#    display_name: '&c1x Atomic Crate Key'
+#    lore:
+#    - '&e&l'
+#    - '&3&l*&a Cost: &f25 Bits'
+#    - '&e&l'
+#    - '&3&l*&7 Left click to buy!'
+#    - '&e&l'
+#    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+#    left_click_requirement:
+#      requirements:
+#        anything_here:
+#          type: '>='
+#          input: '%excellenteconomy_balance_raw_bit%'
+#          output: '25'
+#          deny_commands:
+#          - '[message] &4Bits Shop &8> &fYou need &c25 Bits &fto buy &c1x Atomic Crate Key&f.'
+#          - '[sound] ENTITY_VILLAGER_NO 1 1'
+#    left_click_commands:
+#    - '[console] bits take %cmi_user_name% 25'
+#    - '[console] cratekey give %cmi_user_name% Atomic 1'
+#    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Atomic Crate Key &ffor &a25 Bits&f.'
+#  '29':
+#    material: TRIPWIRE_HOOK
+#    amount: 3
+#    slot: 22
+#    display_name: '&c3x Atomic Crate Keys'
+#    lore:
+#    - '&e&l'
+#    - '&3&l*&a Cost: &f70 Bits'
+#    - '&e&l'
+#    - '&3&l*&7 Left click to buy!'
+#    - '&e&l'
+#    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+#    left_click_requirement:
+#      requirements:
+#        anything_here:
+#          type: '>='
+#          input: '%excellenteconomy_balance_raw_bit%'
+#          output: '70'
+#          deny_commands:
+#          - '[message] &4Bits Shop &8> &fYou need &c70 Bits &fto buy &c3x Atomic Crate Keys&f.'
+#          - '[sound] ENTITY_VILLAGER_NO 1 1'
+#    left_click_commands:
+#    - '[console] bits take %cmi_user_name% 70'
+#    - '[console] cratekey give %cmi_user_name% Atomic 3'
+#    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a3x Atomic Crate Keys &ffor &a70 Bits&f.'
+#  '30':
+#    material: TRIPWIRE_HOOK
+#    amount: 7
+#    slot: 23
+#    display_name: '&c7x Atomic Crate Keys'
+#    lore:
+#    - '&e&l'
+#    - '&3&l*&a Cost: &f150 Bits'
+#    - '&e&l'
+#    - '&3&l*&7 Left click to buy!'
+#    - '&e&l'
+#    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+#    left_click_requirement:
+#      requirements:
+#        anything_here:
+#          type: '>='
+#          input: '%excellenteconomy_balance_raw_bit%'
+#          output: '150'
+#          deny_commands:
+#          - '[message] &4Bits Shop &8> &fYou need &c150 Bits &fto buy &c7x Atomic Crate Keys&f.'
+#          - '[sound] ENTITY_VILLAGER_NO 1 1'
+#    left_click_commands:
+#    - '[console] bits take %cmi_user_name% 150'
+#    - '[console] cratekey give %cmi_user_name% Atomic 7'
+#    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a7x Atomic Crate Keys &ffor &a150 Bits&f.'
+  '23':
+    material: TRIPWIRE_HOOK
+    amount: 1
+    slot: 23
+    display_name: '&c1x Spawner Crate Key'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f25 Bits'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '25'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c25 Bits &fto buy &c1x Spawner Crate Key&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 25'
+    - '[console] cratekey give %cmi_user_name% spawner 1'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Spawner Crate Key &ffor &a25 Bits&f.'
+  '24':
+    material: TRIPWIRE_HOOK
+    amount: 3
+    slot: 24
+    display_name: '&c3x Spawner Crate Keys'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f70 Bits'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '70'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c70 Bits &fto buy &c3x Spawner Crate Keys&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 70'
+    - '[console] cratekey give %cmi_user_name% spawner 3'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a3x Spawner Crate Keys &ffor &a70 Bits&f.'
+  '25':
+    material: TRIPWIRE_HOOK
+    amount: 7
+    slot: 25
+    display_name: '&c7x Spawner Crate Keys'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f150 Bits'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '150'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c150 Bits &fto buy &c7x Spawner Crate Keys&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 150'
+    - '[console] cratekey give %cmi_user_name% spawner 7'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a7x Spawner Crate Keys &ffor &a150 Bits&f.' 
+#  '30':
+#    material: TRIPWIRE_HOOK
+#    amount: 1
+#    slot: 30
+#    display_name: '&c1x Monthly Crate Key'
+#    lore:
+#    - '&e&l'
+#    - '&3&l*&a Cost: &f50 Bits'
+#    - '&e&l'
+#    - '&3&l*&7 Left click to buy!'
+#    - '&e&l'
+#    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+#    left_click_requirement:
+#      requirements:
+#        anything_here:
+#          type: '>='
+#          input: '%excellenteconomy_balance_raw_bit%'
+#          output: '50'
+#          deny_commands:
+#          - '[message] &4Bits Shop &8> &fYou need &c50 Bits &fto buy &c1x Monthly Crate Key&f.'
+#          - '[sound] ENTITY_VILLAGER_NO 1 1'
+#    left_click_commands:
+#    - '[console] bits take %cmi_user_name% 50'
+#    - '[console] cratekey give %cmi_user_name% monthly 1'
+#    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Monthly Crate Key &ffor &a50 Bits&f.'
+#  '31':
+#    material: TRIPWIRE_HOOK
+#    amount: 3
+#    slot: 31
+#    display_name: '&c3x Monthly Crate Keys'
+#    lore:
+#    - '&e&l'
+#    - '&3&l*&a Cost: &f140 Bits'
+#    - '&e&l'
+#    - '&3&l*&7 Left click to buy!'
+#    - '&e&l'
+#    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+#    left_click_requirement:
+#      requirements:
+#        anything_here:
+#          type: '>='
+#          input: '%excellenteconomy_balance_raw_bit%'
+#          output: '140'
+#          deny_commands:
+#          - '[message] &4Bits Shop &8> &fYou need &c140 Bits &fto buy &c3x Monthly Crate Keys&f.'
+#          - '[sound] ENTITY_VILLAGER_NO 1 1'
+#    left_click_commands:
+#    - '[console] bits take %cmi_user_name% 140'
+#    - '[console] cratekey give %cmi_user_name% monthly 3'
+#    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a3x Monthly Crate Keys &ffor &a140 Bits&f.'
+#  '32':
+#    material: TRIPWIRE_HOOK
+#    amount: 7
+#    slot: 32
+#    display_name: '&c7x Monthly Crate Keys'
+#    lore:
+#    - '&e&l'
+#    - '&3&l*&a Cost: &f300 Bits'
+#    - '&e&l'
+#    - '&3&l*&7 Left click to buy!'
+#    - '&e&l'
+#    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+#    left_click_requirement:
+#      requirements:
+#        anything_here:
+#          type: '>='
+#          input: '%excellenteconomy_balance_raw_bit%'
+#          output: '300'
+#          deny_commands:
+#          - '[message] &4Bits Shop &8> &fYou need &c300 Bits &fto buy &c7x Monthly Crate Keys&f.'
+#          - '[sound] ENTITY_VILLAGER_NO 1 1'
+#    left_click_commands:
+#    - '[console] bits take %cmi_user_name% 300'
+#    - '[console] cratekey give %cmi_user_name% monthly 7'
+#    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a7x Monthly Crate Keys &ffor &a300 Bits&f.'     
+  '30':
+    material: TRIAL_KEY
+    amount: 1
+    slot: 39
+    display_name: "&d1x Cosmetics Crate Key"
+    lore:
+    - "&7Use each key at one of these crates:"
+    - "&bJoin Msg&7, &6Tags &7or &dSkins&7."
+    - "&e&l"
+    - "&3&l*&a Cost: &f40 Bits"
+    - "&e&l"
+    - "&3&l*&7 Left click to buy!"
+    - "&e&l"
+    - "&7&o(( Get Bits from &f&o/storelink&7&o! ))"
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: ">="
+          input: "%excellenteconomy_balance_raw_bit%"
+          output: '40'
+          deny_commands:
+          - "[message] &4Bits Shop &8> &fYou need &c40 Bits &fto buy &c1x Cosmetics Crate Key&f."
+          - "[sound] ENTITY_VILLAGER_NO 1 1"
+    left_click_commands:
+    - "[console] bits take %cmi_user_name% 40"
+    - "[console] cratekey give %cmi_user_name% cosmetics 1"
+    - "[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Cosmetics Crate Key &ffor &a40 Bits&f."
+  '31':
+    material: TRIAL_KEY
+    amount: 3
+    slot: 40
+    display_name: "&d3x Cosmetics Crate Keys"
+    lore:
+    - "&7Use each key at one of these crates:"
+    - "&bJoin Msg&7, &6Tags &7or &dSkins&7."
+    - "&e&l"
+    - "&3&l*&a Cost: &f110 Bits"
+    - "&e&l"
+    - "&3&l*&7 Left click to buy!"
+    - "&e&l"
+    - "&7&o(( Get Bits from &f&o/storelink&7&o! ))"
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: ">="
+          input: "%excellenteconomy_balance_raw_bit%"
+          output: '110'
+          deny_commands:
+          - "[message] &4Bits Shop &8> &fYou need &c110 Bits &fto buy &c3x Cosmetics Crate Keys&f."
+          - "[sound] ENTITY_VILLAGER_NO 1 1"
+    left_click_commands:
+    - "[console] bits take %cmi_user_name% 110"
+    - "[console] cratekey give %cmi_user_name% cosmetics 3"
+    - "[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a3x Cosmetics Crate Keys &ffor &a110 Bits&f."
+  '32':
+    material: TRIAL_KEY
+    amount: 7
+    slot: 41
+    display_name: "&d7x Cosmetics Crate Keys"
+    lore:
+    - "&7Use each key at one of these crates:"
+    - "&bJoin Msg&7, &6Tags &7or &dSkins&7."
+    - "&e&l"
+    - "&3&l*&a Cost: &f250 Bits"
+    - "&e&l"
+    - "&3&l*&7 Left click to buy!"
+    - "&e&l"
+    - "&7&o(( Get Bits from &f&o/storelink&7&o! ))"
+    left_click_requirement:
+      requirements:
+        anything_here:
+          type: ">="
+          input: "%excellenteconomy_balance_raw_bit%"
+          output: '250'
+          deny_commands:
+          - "[message] &4Bits Shop &8> &fYou need &c250 Bits &fto buy &c7x Cosmetics Crate Keys&f."
+          - "[sound] ENTITY_VILLAGER_NO 1 1"
+    left_click_commands:
+    - "[console] bits take %cmi_user_name% 250"
+    - "[console] cratekey give %cmi_user_name% cosmetics 7"
+    - "[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a7x Cosmetics Crate Keys &ffor &a250 Bits&f."

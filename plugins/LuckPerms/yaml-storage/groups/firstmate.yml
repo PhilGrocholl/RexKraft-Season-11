@@ -1,0 +1,45 @@
+name: firstmate
+permissions:
+- auction.listings.amount.25
+- auction.listings.amount.firstmate
+- cmi.command.scavenge
+- cmi.command.sethome.25
+- cmi.kit.bosun:
+    value: false
+- cmi.kit.firstmate
+- crazyauctions.bid.25
+- crazyauctions.sell.25
+- displayname.Firstmate
+- fastplace.amount.15
+- fastplace.height.15
+- fastplace.max.15
+- fastplace.use
+- gpflags.flag.noitemdrop
+- gpflags.flag.noitempickup
+- gpflags.flag.noleafdecay
+- gpflags.flag.noopendoors
+- gpflags.flag.novinegrowth
+- gpflags.nofluidflow
+- gpflags.noitemdrop
+- gpflags.noitempickup
+- gpflags.noleafdecay
+- gpflags.noopendoors
+- gpflags.nosnowform
+- gpflags.novehicle
+- gpflags.novinegrowth
+- gpflags.raidmemberonly
+- rkupgrades.skip.auction_house.10
+- rkupgrades.skip.fastplace_command.4
+- rkupgrades.skip.fastplace_command.5
+- upgrades.auctionhouse.extra.tenth.claimed
+- upgrades.fastplace.perks.fifth.claimed
+- upgrades.fastplace.perks.fourth.claimed
+- upgrades.flags.extra.first.claimed
+- upgrades.flags.extra.second.claimed
+- weight.360
+- zauctionhouse.max.25
+parents:
+- bosun
+prefixes:
+- '&x&F&F&2&4&0&0F&x&F&F&3&F&2&0i&x&F&F&5&B&4&0r&x&F&F&7&6&6&0s&x&F&F&9&2&8&0t&x&F&F&A&D&9&Fm&x&F&F&C&8&B&Fa&x&F&F&E&4&D&Ft&x&F&F&F&F&F&Fe':
+    priority: 360

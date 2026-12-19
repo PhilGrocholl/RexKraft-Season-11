@@ -1,0 +1,252 @@
+menu_title: '     &8&m-(*)-&8 Others &m-(*)-'
+open_command:
+- tokensothers
+size: 54
+update_interval: 1
+items:
+  'glass_tabs':
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    display_name: '&r '
+  'inactive_tabs':
+    material: GRAY_STAINED_GLASS_PANE
+    slots:
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    display_name: '&r '
+  'active_tab':
+    material: LIME_STAINED_GLASS_PANE
+    slot: 16
+    display_name: '&r '
+  'bitcrates':
+    material: TRIPWIRE_HOOK
+    slot: 1
+    display_name: '&fCrates Keys'
+    left_click_commands:
+    - '[openguimenu] tokenscrates'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'spawners':
+    material: SPAWNER
+    slot: 2
+    display_name: '&fSpawners'
+    left_click_commands:
+    - '[openguimenu] tokensspawners'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'spawneggs':
+    material: WARDEN_SPAWN_EGG
+    slot: 3
+    display_name: '&fSpawn Eggs'
+    left_click_commands:
+    - '[openguimenu] tokensspawneggs'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'shards':
+    material: PRISMARINE_SHARD
+    slot: 5
+    display_name: '&fEnchantment Shards'
+    left_click_commands:
+    - '[openguimenu] tokensshards'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'enchanter':
+    material: ENCHANTED_BOOK
+    slot: 6
+    display_name: '&fEnchanter'
+    left_click_commands:
+    - '[openguimenu] tokensenchanter'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'others':
+    material: BARRIER
+    slot: 7
+    display_name: '&fOthers'
+    left_click_commands:
+    - '[openguimenu] tokensothers'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+
+  # 'mystery_clue_scrolls':
+  #   material: PAPER
+  #   amount: 1
+  #   slot: 22
+  #   display_name: '&eMystery Clue Scrolls'
+  #   lore:
+  #   - '&e&l'
+  #   - '&3&l*&a Cost: &f5000 Tokens'
+  #   - '&e&l'
+  #   - '&3&l*&7 Left click to buy!'
+  #   - '&e&l'
+  #   - '&7&o(( Collect Tokens through doing activities ! ))'
+  #   left_click_requirement:
+  #     requirements:
+  #       token_check:
+  #         type: '>='
+  #         input: '%excellenteconomy_balance_raw_token%'
+  #         output: '5000'
+  #         deny_commands:
+  #         - '[message] &4Tokens Shop &8> &fYou need &c5000 Tokens &fto buy &eMystery Clue Scrolls&f.'
+  #         - '[sound] ENTITY_VILLAGER_NO 1 1'
+  #   left_click_commands:
+  #   - '[console] tokens take %cmi_user_name% 5000'
+  #   - '[console] cluescroll give %player_name% scroll mystery mystery 1'
+  #   - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &e1x Mystery Clue Scroll &ffor &a5000 Tokens&f.'
+
+  'single_use_mob_catcher':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTI5MTdiOTliNzFhNTA0NDg1OTA1MmIwMmIxMDBhNjgyODJkMzIyZjg5ZDJmNzg2YWNlNWRiZDA4MGE5OGJiNyJ9fX0=
+    amount: 1
+    slot: 29
+    display_name: '&dMob Catcher &7(&bSingle Use&7)'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f500 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        token_check:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '500'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c500 Tokens &fto buy &dMob Catcher (Single Use)&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 500'
+    - '[console] mobcatcher give %cmi_user_name% 1 single'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &d1x Mob Catcher (Single Use) &ffor &a500 Tokens&f.'
+
+  'mob_catcher_reusable':
+    material: basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODJjYWFhNzdhMTdjZGNhZjQ1YTIyZDlkYzdjYmI0OTIxMTRkNzIzNDMzZjk3OGE0MGNlYjM3ZmE3YjExYWEifX19
+    amount: 1
+    slot: 30
+    display_name: '&dMob Catcher &7(&bReusable&7)'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f50000 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        token_check:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '50000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c50000 Tokens &fto buy &dMob Catcher (Reusable)&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 50000'
+    - '[console] mobcatcher give %cmi_user_name% 1 reusable'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &d1x Mob Catcher (Reusable) &ffor &a50000 Tokens&f.'
+
+  '21':
+    material: BUDDING_AMETHYST
+    amount: 1
+    slot: 31
+    display_name: '&eBudding Amethyst'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f500 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        token_check:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '500'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c500 Tokens &fto buy &6Amethyst Block&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 500'
+    - '[console] cmi give %player_name% BUDDING_AMETHYST 1'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &61x Budding Amethyst &ffor &a500 Tokens&f.'
+
+  '20':
+    material: BARREL
+    amount: 1
+    slot: 32
+    display_name: '&d&lChunk Collector'
+    lore:
+    - '&e&l'
+    - '&3&l*&a Cost: &f2500 Tokens'
+    - '&e&l'
+    - '&3&l*&7 Left click to buy!'
+    - '&e&l'
+    - '&7&o(( Collect Tokens through doing activities ! ))'
+    left_click_requirement:
+      requirements:
+        token_check:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '2500'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c2500 Tokens &fto buy &dChunk Collector&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 2500'
+    - '[console] collector give %player_name% 1'
+    - '[console] svar add tokens_collector 1'
+    #- '[console] svar add personal_tokens_collector 1 %player_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &d1x Chunk Collector &ffor &a2500 Tokens&f.'
+
+  'super_potion_personal':
+    material: POTION
+    amount: 1
+    slot: 33
+    display_name: '&eSuper Potion (Personal)'
+    lore:
+    - ''
+    - '&7A powerful elixir crafted by the most skilled'
+    - '&7alchemists. When consumed it grants player'
+    - '&7who drinks temporary effects for 12 hours'
+    - ''
+    - '&8- &fSell items using &d/sell'
+    - '&8- &fExtract enchants with &d/scavenge'
+    - '&8- &fOpen &d/anvil &fanywhere'
+    - '&8- &fAccess &d/echest &fanywhere'
+    - '&8- &fBypass &aafk&f kick timer'
+    - '&8- &e+70% &fboost for selling in &d/shop'
+    - '&8- &e+70% &fboost for &aMcMMO&f gain'
+    - '&8- &e+70% &fboost for &aJobs&f gain'
+    - '&8- &e+70% &fboost for activity'    
+    - ''
+    - '&7Activity boost will affect all rewards'
+    - '&7Shards, Tokens, Spawner Shards, Souls'
+    - '&7Bp Exp [from activity] And Infinity stones.'
+    - ''
+    - '&3&l*&a Cost: &f50000 Tokens'
+    - ''
+    - '&3&l*&7 Left click to buy!'
+    left_click_requirement:
+      requirements:
+        token_check:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_token%'
+          output: '50000'
+          deny_commands:
+          - '[message] &4Tokens Shop &8> &fYou need &c50000 Tokens &fto buy &eSuper Potion (Personal)&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] tokens take %cmi_user_name% 50000'
+    - '[console] voucher give superpotion 1 %player_name%'
+    - '[console] msg %cmi_user_name% &2Tokens Shop &8> &fYou bought &e1x Super Potion (Personal) &ffor &a50000 Tokens&f.'

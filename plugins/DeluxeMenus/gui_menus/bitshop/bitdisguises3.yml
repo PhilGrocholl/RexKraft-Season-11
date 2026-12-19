@@ -1,0 +1,1040 @@
+menu_title: '   &8&m-(*)-&8 Disguises Shop (3) &m-(*)-'
+open_command:
+- bitdisguises3
+size: 54
+update_interval: 1
+items:
+  'glass':
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    display_name: '&r '
+  'active':
+    material: LIME_STAINED_GLASS_PANE
+    slots:
+    - 17
+    display_name: '&r '
+  'bitranks':
+    material: ENCHANTED_BOOK
+    slot: 0
+    display_name: '&fRanks'
+    left_click_commands:
+    - '[openguimenu] bitranks'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitranksupgrades':
+    material: WRITABLE_BOOK
+    slot: 1
+    display_name: '&fRanks Upgrades'
+    left_click_commands:
+    - '[openguimenu] bitranksupgrades'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitboosters':
+    material: POTION
+    slot: 2
+    display_name: '&fBoosters'
+    left_click_commands:
+    - '[openguimenu] bitboosters'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitcrates':
+    material: TRIPWIRE_HOOK
+    slot: 3
+    display_name: '&fCrates Keys'
+    left_click_commands:
+    - '[openguimenu] bitcrates'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitunbtools':
+    material: DIAMOND_CHESTPLATE
+    slot: 4
+    display_name: '&fUnb Tools'
+    left_click_commands:
+    - '[openguimenu] bitunbtools'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitothers':
+    material: GOLDEN_SHOVEL
+    slot: 5
+    display_name: '&fOthers'
+    left_click_commands:
+    - '[openguimenu] bitothers'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitbattlepass':
+    material: CHEST_MINECART
+    slot: 6
+    display_name: '&fBattlepass'
+    left_click_commands:
+    - '[openguimenu] bitbattlepass'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitkits':
+    material: ENDER_CHEST
+    slot: 7
+    display_name: '&fKits'
+    left_click_commands:
+    - '[openguimenu] bitkits'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'bitdisguises':
+    material: CREEPER_HEAD
+    slot: 8
+    display_name: '&fDisguises'
+    left_click_commands:
+    - '[openguimenu] bitdisguises'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'link':
+    material: GOLD_BLOCK
+    slot: 49
+    display_name: '&fStore Link'
+    lore:
+    - '&e&l'
+    - '&3&l*&7 Click to purchase bits from store!'
+    left_click_commands:
+    - '[player] storelink'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'
+  'magma_cube':
+    material: MAGMA_CUBE_SPAWN_EGG
+    amount: 1
+    slot: 18
+    display_name: '&fMagma Cube Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fMagma Cube&7.'
+    - '&7Unlock to use &f/disguise magma_cube&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.magma_cube%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.magma_cube
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cMagma Cube Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.magma_cube true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Magma Cube Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'phantom':
+    material: PHANTOM_SPAWN_EGG
+    amount: 1
+    slot: 19
+    display_name: '&fPhantom Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fPhantom&7.'
+    - '&7Unlock to use &f/disguise phantom&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.phantom%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.phantom
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cPhantom Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.phantom true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Phantom Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'piglin':
+    material: PIGLIN_SPAWN_EGG
+    amount: 1
+    slot: 20
+    display_name: '&fPiglin Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fPiglin&7.'
+    - '&7Unlock to use &f/disguise piglin&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.piglin%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.piglin
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cPiglin Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.piglin true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Piglin Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'piglin_brute':
+    material: PIGLIN_BRUTE_SPAWN_EGG
+    amount: 1
+    slot: 21
+    display_name: '&fPiglin Brute Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fPiglin Brute&7.'
+    - '&7Unlock to use &f/disguise piglin_brute&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.piglin_brute%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.piglin_brute
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cPiglin Brute Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.piglin_brute true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Piglin Brute Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'pillager':
+    material: PILLAGER_SPAWN_EGG
+    amount: 1
+    slot: 22
+    display_name: '&fPillager Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fPillager&7.'
+    - '&7Unlock to use &f/disguise pillager&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.pillager%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.pillager
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cPillager Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.pillager true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Pillager Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'ravager':
+    material: RAVAGER_SPAWN_EGG
+    amount: 1
+    slot: 23
+    display_name: '&fRavager Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fRavager&7.'
+    - '&7Unlock to use &f/disguise ravager&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.ravager%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.ravager
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cRavager Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.ravager true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Ravager Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'shulker':
+    material: SHULKER_SPAWN_EGG
+    amount: 1
+    slot: 24
+    display_name: '&fShulker Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fShulker&7.'
+    - '&7Unlock to use &f/disguise shulker&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.shulker%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.shulker
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cShulker Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.shulker true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Shulker Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'silverfish':
+    material: SILVERFISH_SPAWN_EGG
+    amount: 1
+    slot: 25
+    display_name: '&fSilverfish Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fSilverfish&7.'
+    - '&7Unlock to use &f/disguise silverfish&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.silverfish%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.silverfish
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cSilverfish Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.silverfish true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Silverfish Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'skeleton':
+    material: SKELETON_SPAWN_EGG
+    amount: 1
+    slot: 26
+    display_name: '&fSkeleton Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fSkeleton&7.'
+    - '&7Unlock to use &f/disguise skeleton&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.skeleton%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.skeleton
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cSkeleton Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.skeleton true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Skeleton Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'slime':
+    material: SLIME_SPAWN_EGG
+    amount: 1
+    slot: 27
+    display_name: '&fSlime Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fSlime&7.'
+    - '&7Unlock to use &f/disguise slime&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.slime%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.slime
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cSlime Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.slime true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Slime Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'spider':
+    material: SPIDER_SPAWN_EGG
+    amount: 1
+    slot: 28
+    display_name: '&fSpider Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fSpider&7.'
+    - '&7Unlock to use &f/disguise spider&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.spider%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.spider
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cSpider Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.spider true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Spider Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'stray':
+    material: STRAY_SPAWN_EGG
+    amount: 1
+    slot: 29
+    display_name: '&fStray Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fStray&7.'
+    - '&7Unlock to use &f/disguise stray&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.stray%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.stray
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cStray Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.stray true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Stray Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'vex':
+    material: VEX_SPAWN_EGG
+    amount: 1
+    slot: 30
+    display_name: '&fVex Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fVex&7.'
+    - '&7Unlock to use &f/disguise vex&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.vex%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.vex
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cVex Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.vex true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Vex Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'vindicator':
+    material: VINDICATOR_SPAWN_EGG
+    amount: 1
+    slot: 31
+    display_name: '&fVindicator Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fVindicator&7.'
+    - '&7Unlock to use &f/disguise vindicator&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.vindicator%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.vindicator
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cVindicator Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.vindicator true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Vindicator Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'witch':
+    material: WITCH_SPAWN_EGG
+    amount: 1
+    slot: 32
+    display_name: '&fWitch Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fWitch&7.'
+    - '&7Unlock to use &f/disguise witch&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.witch%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.witch
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cWitch Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.witch true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Witch Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'wither_skeleton':
+    material: WITHER_SKELETON_SPAWN_EGG
+    amount: 1
+    slot: 33
+    display_name: '&fWither Skeleton Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fWither Skeleton&7.'
+    - '&7Unlock to use &f/disguise wither_skeleton&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.wither_skeleton%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.wither_skeleton
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cWither Skeleton Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.wither_skeleton true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Wither Skeleton Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'zoglin':
+    material: ZOGLIN_SPAWN_EGG
+    amount: 1
+    slot: 34
+    display_name: '&fZoglin Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fZoglin&7.'
+    - '&7Unlock to use &f/disguise zoglin&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.zoglin%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.zoglin
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cZoglin Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.zoglin true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Zoglin Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'zombie':
+    material: ZOMBIE_SPAWN_EGG
+    amount: 1
+    slot: 35
+    display_name: '&fZombie Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fZombie&7.'
+    - '&7Unlock to use &f/disguise zombie&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.zombie%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.zombie
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cZombie Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.zombie true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Zombie Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'zombie_villager':
+    material: ZOMBIE_VILLAGER_SPAWN_EGG
+    amount: 1
+    slot: 36
+    display_name: '&fZombie Villager Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fZombie Villager&7.'
+    - '&7Unlock to use &f/disguise zombie_villager&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.zombie_villager%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.zombie_villager
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cZombie Villager Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.zombie_villager true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Zombie Villager Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'zombified_piglin':
+    material: ZOMBIFIED_PIGLIN_SPAWN_EGG
+    amount: 1
+    slot: 37
+    display_name: '&fZombified Piglin Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fZombified Piglin&7.'
+    - '&7Unlock to use &f/disguise zombified_piglin&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.zombified_piglin%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.zombified_piglin
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cZombified Piglin Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.zombified_piglin true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Zombified Piglin Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'copper_golem':
+    material: COPPER_GOLEM_SPAWN_EGG
+    amount: 1
+    slot: 38
+    display_name: '&fCopper Golem Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fCopper Golem&7.'
+    - '&7Unlock to use &f/disguise copper_golem&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.copper_golem%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.copper_golem
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cCopper Golem Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.copper_golem true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Copper Golem Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'iron_golem':
+    material: IRON_BLOCK
+    amount: 1
+    slot: 39
+    display_name: '&fIron Golem Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as an &fIron Golem&7.'
+    - '&7Unlock to use &f/disguise iron_golem&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.iron_golem%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.iron_golem
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cIron Golem Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.iron_golem true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Iron Golem Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'snowman':
+    material: CARVED_PUMPKIN
+    amount: 1
+    slot: 40
+    display_name: '&fSnow Golem Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fSnow Golem&7.'
+    - '&7Unlock to use &f/disguise snowman&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.snowman%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.snowman
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cSnow Golem Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.snowman true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Snow Golem Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'happy_ghast':
+    material: HAPPY_GHAST_SPAWN_EGG
+    amount: 1
+    slot: 41
+    display_name: '&fHappy Ghast Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fHappy Ghast&7.'
+    - '&7Unlock to use &f/disguise happy_ghast&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.happy_ghast%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.happy_ghast
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cHappy Ghast Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.happy_ghast true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Happy Ghast Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'wither':
+    material: NETHER_STAR
+    amount: 1
+    slot: 42
+    display_name: '&fWither Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fWither&7.'
+    - '&7Unlock to use &f/disguise wither&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.wither%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.wither
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cWither Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.wither true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Wither Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'warden':
+    material: WARDEN_SPAWN_EGG
+    amount: 1
+    slot: 43
+    display_name: '&fWarden Disguise'
+    lore:
+    - '&e&l'
+    - '&7Disguise yourself as a &fWarden&7.'
+    - '&7Unlock to use &f/disguise warden&7.'
+    - '&e&l'
+    - '&3&l*&a Cost: &f75 Bits'
+    - '&3&l*&7 Owned: &f%luckperms_check_permission_libsdisguises.disguise.warden%'
+    - '&3&l*&7 Left click to buy!'
+    - ''
+    - '&7&o(( Transfers to all future seasons! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        hasdisguise:
+          type: "!has permission"
+          permission: libsdisguises.disguise.warden
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already own this disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '75'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c75 Bits &fto buy &cWarden Disguise&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 75'
+    - '[console] lp user %cmi_user_name% permission set libsdisguises.disguise.warden true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Warden Disguise &ffor &a75 Bits&f.'
+    - '[refresh]'
+  'prevpage':
+    material: ARROW
+    slot: 45
+    display_name: '&e« Previous Page'
+    left_click_commands:
+    - '[openguimenu] bitdisguises2'
+    - '[sound] ENTITY_ARROW_HIT_PLAYER 1 1'

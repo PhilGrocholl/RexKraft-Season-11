@@ -1,0 +1,90 @@
+name: navigator
+permissions:
+- cmi.command.itemframe:
+    value: true
+    context:
+      world:
+      - forgehaven
+      - world
+      - world_nether
+      - world_the_end
+- cmi.command.itemframe.invisible:
+    value: true
+    context:
+      world:
+      - forgehaven
+      - world
+      - world_nether
+      - world_the_end
+- cmi.command.glow.color.*
+- cmi.colors.itemname.*
+- ability.nightvision
+- auction.listings.amount.15
+- auction.listings.amount.navigator
+- cmi.command.glow
+- cmi.command.heal.others:
+    value: false
+- cmi.command.itemlore:
+    value: false
+- cmi.command.itemname
+- cmi.command.jump
+- cmi.command.me
+- cmi.command.mobhead
+- cmi.command.repair
+- cmi.command.repair.hand
+- cmi.command.repaircost
+- cmi.command.scavenge
+- cmi.command.sethome.15
+- cmi.command.top
+- cmi.customalias.nv
+- cmi.customalias.nvoff
+- cmi.kit.Daily
+- cmi.kit.Navigator
+- cmi.kit.gunner:
+    value: false
+- cmi.openshulker.shift
+- crazyauctions.bid.15
+- crazyauctions.sell.15
+- displayname.Navigator
+- fastplace.amount.5
+- fastplace.height.5
+- fastplace.max.5
+- fastplace.use
+- gpflags.flag.noblockfade
+- gpflags.flag.noblockform
+- gpflags.flag.noblockgravity
+- gpflags.flag.noblockspread
+- rkupgrades.skip.auction_house.4
+- rkupgrades.skip.auction_house.5
+- rkupgrades.skip.auction_house.6
+- rkupgrades.skip.fastplace_command.1
+- rkupgrades.skip.fastplace_command.2
+- rkupgrades.skip.kits.7
+- rkupgrades.skip.pro_commands.4
+- rkupgrades.skip.pro_commands.5
+- rkupgrades.skip.pro_commands.8
+- rkupgrades.skip.useful_commands.2
+- rkupgrades.skip.useful_commands.4
+- rkupgrades.skip.virtual_gui_commands.8
+- upgrades.auctionhouse.extra.sixth.claimed
+- upgrades.cosmetics.commands.fourth.claimed
+- upgrades.fastplace.perks.first.claimed
+- upgrades.fastplace.perks.second.claimed
+- upgrades.gui.commands.eighth.claimed
+- upgrades.gui.commands.eigth.claimed
+- upgrades.kits.extra.seventh.claimed
+- upgrades.pro.commands.eighth.claimed
+- upgrades.pro.commands.fifth.claimed
+- upgrades.pro.commands.fourth.claimed
+- upgrades.useful.commands.fifth.claimed
+- upgrades.useful.commands.fourth.claimed
+- upgrades.useful.commands.second.claimed
+- upgrades.useful.commands.sixth.claimed
+- upgrades.useful.commands.third.claimed
+- weight.340
+- zauctionhouse.max.15
+parents:
+- gunner
+prefixes:
+- ? '&r&x&e&1&f&b&4&5N&x&d&c&f&c&5&3a&x&d&7&f&c&6&1v&x&d&1&f&d&6&fi&x&c&c&f&d&7&dg&x&c&e&f&2&8&fa&x&c&f&e&7&a&1t&x&d&1&d&b&b&2o&x&d&2&d&0&c&4r&r'
+  : priority: 340

@@ -1,0 +1,38 @@
+# RKUpgrades Messages
+# Supports MiniMessage formatting: https://docs.advntr.dev/minimessage/format.html
+
+prefix: '<dark_gray>[<gold>RKUpgrades</gold>]</dark_gray> '
+
+# General messages
+no-permission: <red>You don't have permission to do that!
+player-only: <red>This command can only be used by players!
+reloading: <yellow>Reloading configuration...
+reload-complete: <green>Configuration reloaded successfully!
+
+# Economy messages
+not-enough-money: <red>You need <gold>%amount%</gold> to unlock this upgrade!
+money-spent: <green>Spent <gold>%amount%</gold> for upgrade!
+money-free: <green>Upgrade unlocked for free (admin bypass)!
+
+# Upgrade messages
+upgrade-started: <green>Started unlocking <gold>%upgrade_name%</gold> Level <gold>%level%</gold>!
+upgrade-claimed: <green>Successfully claimed <gold>%upgrade_name%</gold> Level <gold>%level%</gold>!</green>
+upgrade-already-active: <red>This upgrade is already being unlocked!
+upgrade-max-level: <red>You've reached the maximum level for this upgrade!
+upgrade-not-ready: '<red>This upgrade is still being unlocked! Time remaining: <gold>%time%</gold></red>'
+upgrade-max-simultaneous: <red>You already have %current% upgrades unlocking! Maximum
+  is %max%.</red>
+
+# Time reduction messages (Bits currency)
+time-reduction:
+  success: '<green>Reduced timer by %hours% hour(s)! Cost: %cost% Bits</green>'
+  not-enough-bits: <red>You need %cost% Bits to reduce by %hours% hour(s)!</red>
+  already-minimal: <red>Timer is already minimal!</red>
+  max-reached: <red>Cannot reduce more than %max% hours at once!</red>
+  disabled: <red>Time reduction is disabled!</red>
+  not-in-progress: <red>Upgrade is not in progress!</red>
+  failed: <red>Failed to process time reduction!</red>
+
+# Admin messages
+admin-give-success: <green>Successfully gave %player% access to upgrade!
+admin-reset-success: <green>Successfully reset upgrade data for %player%!

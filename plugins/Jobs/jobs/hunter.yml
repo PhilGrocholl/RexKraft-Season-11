@@ -1,0 +1,127 @@
+Hunter:
+  fullname: Hunter
+  shortname: H
+  FullDescription:
+  - "Earns money killing animals and monsters."
+  ChatColour: RED
+  chat-display: full
+  max-level: 100
+  leveling-progression-equation: 250*(joblevel*(2+(joblevel/2)))
+  income-progression-equation: baseincome*(1+((1.01^joblevel)-1))
+  points-progression-equation: basepoints+(basepoints*(joblevel-1)*0.01)
+  experience-progression-equation: baseexperience
+  rejoinCooldown: 3600
+  Gui:
+    Item: bow
+  Kill:
+    Chicken:
+      income: 25.0
+      experience: 1.2
+    Cow:
+      income: 25.0
+      experience: 1.2
+    Pig:
+      income: 25.0
+      experience: 1.2
+    Sheep:
+      income: 25.0
+      experience: 1.2
+    Wolf:
+      income: 25.0
+      experience: 1.2
+    Creeper:
+      income: 50.0
+      experience: 0.5
+    Skeleton:
+      income: 50.0
+      experience: 0.5
+    Spider:
+      income: 50.0
+      experience: 0.5
+    wither_skeleton:
+      income: 50.0
+      experience: 1.5
+    Zombie:
+      income: 50.0
+      experience: 0.5
+    BLAZE:
+      income: 50.0
+      experience: 0.5
+    CAVE_SPIDER:
+      income: 50.0
+      experience: 0.5
+    ENDERMAN:
+      income: 50.0
+      experience: 0.10
+    GHAST:
+      income: 50.0
+      experience: 5
+    IRON_GOLEM:
+      income: 50.0
+      experience: 5
+    mushroom_cow:
+      income: 25.0
+      experience: 1.2
+    SILVERFISH:
+      income: 50.0
+      experience: 0.5
+    SNOWMAN:
+      income: 50.0
+      experience: 1.2
+    RABBIT:
+      income: 25.0
+      experience: 1.2
+    GUARDIAN:
+      income: 50.0
+      experience: 0.05
+    SHULKER:
+      income: 50.0
+      experience: 0.5
+    PHANTOM:
+      income: 50.0
+      experience: 20
+    DROWNED:
+      income: 25.0
+      experience: 1.2
+    HUSK:
+      income: 25.0
+      experience: 1.2
+    WITHER:
+      income: 250.0
+      experience: 150
+    ENDER_DRAGON:
+      income: 500.0
+      experience: 250
+    PILLAGER:
+      income: 25.0
+      experience: 0.5
+    RAVAGER:
+      income: 250.0
+      experience: 50
+    WARDEN:
+      income: 250.0
+      experience: 50
+    EVOKER:
+      income: 250.0
+      experience: 20
+    ZOMBIFIED_PIGLIN:
+      income: 50.0
+      experience: 0.15
+    PIGLIN:
+      income: 50.0
+      experience: 0.5
+    MAGMA_CUBE:
+      income: 25.0
+      experience: 0.2
+    STRIDER:
+      income: 25.0
+      experience: 0.5
+    HOGLIN:
+      income: 50.0
+      experience: 1.0
+    PIGLIN_BRUTE:
+      income: 50.0
+      experience: 1.0
+    ZOGLIN:
+      income: 50.0
+      experience: 1.0

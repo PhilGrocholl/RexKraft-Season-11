@@ -1,0 +1,61 @@
+name: buccaneer
+permissions:
+- cmi.colors.nickname.*
+- auction.listings.amount.buccaneer
+- auction.listings.amount.five
+- cmi.colors.nickname.aqua
+- cmi.colors.nickname.blue
+- cmi.colors.nickname.darkaqua
+- cmi.colors.nickname.darkblue
+- cmi.colors.nickname.darkgray
+- cmi.colors.nickname.darkgreen
+- cmi.colors.nickname.darkpurple
+- cmi.colors.nickname.darkred
+- cmi.colors.nickname.gold
+- cmi.colors.nickname.gray
+- cmi.colors.nickname.green
+- cmi.colors.nickname.lightpurple
+- cmi.colors.nickname.red
+- cmi.colors.nickname.reset
+- cmi.colors.nickname.white
+- cmi.colors.nickname.yellow
+- cmi.command.afk.kickOutIn.7200
+- cmi.command.c
+- cmi.command.dispose
+- cmi.command.hat
+- cmi.command.nick
+- cmi.command.nick.different
+- cmi.command.ptime
+- cmi.command.pweather
+- cmi.command.pweather.rain
+- cmi.command.pweather.reset
+- cmi.command.pweather.sun
+- cmi.command.sethome.5
+- cmi.command.workbench
+- cmi.inventoryhat.bypass
+- cmi.kit.Buccaneer
+- cmi.kit.buccaneer
+- crazyauctions.bid.5
+- displayname.Buccaneer
+- playervaults.amount.1
+- rkupgrades.skip.auction_house.1
+- rkupgrades.skip.other_commands.7
+- rkupgrades.skip.other_commands.8
+- rkupgrades.skip.useful_commands.1
+- rkupgrades.skip.virtual_gui_commands.1
+- shopguiplus.sell.all
+- shopguiplus.sell.hand
+- tab.group.buccaneer
+- upgrades.auctionhouse.extra.first.claimed
+- upgrades.cosmetics.commands.first.claimed
+- upgrades.gui.commands.first.claimed
+- upgrades.other.commands.eighth.claimed
+- upgrades.other.commands.seventh.claimed
+- upgrades.useful.commands.first.claimed
+- weight.310
+- zauctionhouse.max.5
+parents:
+- default
+prefixes:
+- ? '&r&x&b&e&3&d&f&bB&x&b&0&4&5&f&cu&x&a&2&4&d&f&cc&x&9&4&5&4&f&dc&x&8&6&5&c&f&da&x&7&e&6&8&f&2n&x&7&6&7&3&e&8e&x&6&e&7&f&d&de&x&6&6&8&a&d&2r&r'
+  : priority: 310

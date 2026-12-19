@@ -1,0 +1,35 @@
+#
+# Main menu: 45-slot chest with 11 category tiles + a toggle button.
+# Category menu: 54-slot paginated grid with Prev / Back / Next controls.
+#
+main-menu:
+  size: 45
+  filler:
+    enabled: true
+    material: GRAY_STAINED_GLASS_PANE
+  slots:
+    # Row 1 — items (6 buckets)
+    blocks: 10
+    tools: 11
+    weapons: 12
+    armor: 13
+    food: 14
+    misc: 15
+    # Row 2 — other categories
+    entities: 20
+    biomes: 22
+    structures: 24
+    # Row 3
+    enchantments: 30
+    effects: 32
+  # Notifications on/off button
+  toggle-slot: 40
+
+category-menu:
+  size: 54
+  filler:
+    enabled: true
+    material: BLACK_STAINED_GLASS_PANE
+  prev-slot: 45
+  back-slot: 49
+  next-slot: 53
