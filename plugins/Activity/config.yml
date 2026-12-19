@@ -231,7 +231,7 @@ activities:
       power_stone:
         chance: 0.0041
         commands:
-          - 'discord broadcast #1136188318351110315 {player} got power stone'
+          #- 'discord broadcast #1136188318351110315 {player} got power stone'
           - 'mm i give -d {player} power_stone {amount}'
           - 'svar add power_stone 1'
           - 'svar add personal_power_stone 1 {player} silent:true'
@@ -279,7 +279,7 @@ activities:
       mind_stone:
         chance: 0.0018
         commands:
-          - 'discord broadcast #1136188318351110315 {player} got mind stone'
+          #- 'discord broadcast #1136188318351110315 {player} got mind stone'
           - 'mm i give -d {player} mind_stone {amount}'
           - 'svar add mind_stone 1'
           - 'svar add personal_mind_stone 1 {player} silent:true'
@@ -372,7 +372,7 @@ activities:
       reality_stone:
         chance: 0.0018
         commands:
-          - 'discord broadcast #1136188318351110315 {player} got reality stone'
+          #- 'discord broadcast #1136188318351110315 {player} got reality stone'
           - 'mm i give -d {player} reality_stone {amount}'
           - 'svar add reality_stone 1'
           - 'svar add personal_reality_stone 1 {player} silent:true'           
@@ -421,7 +421,7 @@ activities:
       space_stone:
         chance: 0.0016
         commands:
-          - 'discord broadcast #1136188318351110315 {player} got space stone'
+          #- 'discord broadcast #1136188318351110315 {player} got space stone'
           - 'mm i give -d {player} space_stone {amount}'
           - 'svar add space_stone 1'
           - 'svar add personal_space_stone 1 {player} silent:true'
@@ -461,7 +461,7 @@ activities:
       time_stone:
         chance: 0.1
         commands:
-          - 'discord broadcast #1136188318351110315 {player} got time stone'
+          #- 'discord broadcast #1136188318351110315 {player} got time stone'
           - 'mm i give -d {player} time_stone {amount}'
           - 'svar add time_stone 1'
           - 'svar add personal_time_stone 1 {player} silent:true'
@@ -561,7 +561,7 @@ activities:
       soul_stone:
         chance: 0.0068
         commands:
-          - 'discord broadcast #1136188318351110315 {player} got soul stone'
+          #- 'discord broadcast #1136188318351110315 {player} got soul stone'
           - 'mm i give -d {player} soul_stone {amount}'
           - 'svar add soul_stone 1'
           - 'svar add personal_soul_stone 1 {player} silent:true'
