@@ -1,43 +1,1424 @@
-'1': # The id of the reward
+'1':
   type: command
-  name: 'First Reward (%value%)'
-  variables:
-    value: "(2 * %tier%) * (1 + (%booster% / 100))"
   lore-addon:
-    - '&7 - &eA cool message (%value%)'
+    - '&8+ &7Free Tier'
+    - ' &c* &f1x Common Shard Box'
   commands:
-    - 'msg %player% Sweet x%value%!'
-
+    - 'voucher give commonshards 1 %player%'
 '2':
-  type: item
-  variables:
-    value: "(8 * %tier%) * (1 + (%booster% / 100))"
+  type: command
   lore-addon:
-    - '&7 - &eWOAH! Something cool (maybe %value%)'
-  items:
-    '1': # The first item reward (required)
-      material: diamond_block:0
-      amount: 1
-      name: '' # If left null, the item will have the default Minecraft name.
-      lore: [] # If left null, the item will have no lore.
-      glow: true # Whether the item will have an enchantment 'glow'.
-    '2': # The second item reward (not required) -> You can have more than two.
-      material: coal_block:0
-      amount: '%value%'
-      name: ''
-      lore:
-        - '&7An &bawesome &7lore, for an &eawesome &7coal block'
-
-'3':
-  type: command # You can still use commands to give items :)
-  lore-addon:
-    - '&6 - &eLegacy Item Giving'
+    - ''
+    - ' &c* &f1x Common Token Box'
   commands:
-    - 'give %player% diamond_block 32'
-
+    - 'voucher give commonts 1 %player%'
+'3':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Common Money Box'
+  commands:
+    - 'voucher give commonmoney 1 %player%'
 '4':
   type: command
   lore-addon:
-    - '&6 - Announces you achievement.'
+    - ''
+    - ' &c* &f1x Common Job Boost Box'
   commands:
-    - 'broadcast &6%player% reached a key BattlePass tier!!'
+    - 'voucher give commonjobboost 1 %player%'
+'5':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Common Claim Blocks Box'
+  commands:
+    - 'voucher give commoncb 1 %player%'
+    - 'cmi broadcast &7(&b/Bp&7) &b%player% has leveled up to tier 5'
+'6':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Common Storage Box'
+  commands:
+    - 'voucher give commones 1 %player%'
+'7':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Common Money Boost Box'
+  commands:
+    - 'voucher give commonmoneyboost 1 %player%'
+'8':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Common MCMMO Boost Box'
+  commands:
+    - 'voucher give commonmcmmoboost 1 %player%'
+'9':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Common Flight Charge Box'
+  commands:
+    - 'voucher give commonfc 1 %player%'
+'10':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Spawner Shard'
+  commands:
+    - 'spawnershards give %player% 1'
+    - 'cmi broadcast &7(&b/Bp&7) &b%player% has leveled up to tier 10'
+'11':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Common Shard Box'
+  commands:
+    - 'voucher give commonshards 2 %player%'
+'12':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Common Token Box'
+  commands:
+    - 'voucher give commonts 2 %player%'
+'13':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Common Money Box'
+  commands:
+    - 'voucher give commonmoney 2 %player%'
+'14':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Common Job Boost Box'
+  commands:
+    - 'voucher give commonjobboost 2 %player%'
+'15':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Common Claim Blocks Box'
+  commands:
+    - 'voucher give commoncb 2 %player%'
+    - 'cmi broadcast &7(&b/Bp&7) &b%player% has leveled up to tier 15'
+'16':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Common Storage Box'
+  commands:
+    - 'voucher give commones 2 %player%'
+'17':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Common Money Boost Box'
+  commands:
+    - 'voucher give commonmoneyboost 2 %player%'
+'18':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Common MCMMO Boost Box'
+  commands:
+    - 'voucher give commonmcmmoboost 2 %player%'
+'19':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Common Flight Charge Box'
+  commands:
+    - 'voucher give commonfc 2 %player%'
+'20':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Spawner Shard'
+  commands:
+    - 'spawnershards give %player% 1'
+    - 'cmi broadcast &7(&b/Bp&7) &b%player% has leveled up to tier 20'
+'21':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Common Shard Box'
+  commands:
+    - 'voucher give commonshards 3 %player%'
+'22':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Common Token Box'
+  commands:
+    - 'voucher give commonts 3 %player%'
+'23':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Common Money Box'
+  commands:
+    - 'voucher give commonmoney 3 %player%'
+'24':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Common Job Boost Box'
+  commands:
+    - 'voucher give commonjobboost 3 %player%'
+'25':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Common Claim Blocks Box'
+  commands:
+    - 'voucher give commoncb 3 %player%'
+    - 'cmi broadcast &7(&b/Bp&7) &b%player% has leveled up to tier 25'
+'26':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Common Storage Box'
+  commands:
+    - 'voucher give commones 3 %player%'
+'27':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Common Money Boost Box'
+  commands:
+    - 'voucher give commonmoneyboost 3 %player%'
+'28':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Common MCMMO Boost Box'
+  commands:
+    - 'voucher give commonmcmmoboost 3 %player%'
+'29':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Common Flight Charge Box'
+  commands:
+    - 'voucher give commonfc 3 %player%'
+'30':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Spawner Shard'
+  commands:
+    - 'spawnershards give %player% 1'
+    - 'cmi broadcast &7(&b/Bp&7) &b%player% has leveled up to tier 30'
+'31':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Shard Box'
+  commands:
+    - 'voucher give rareshards 1 %player%'
+'32':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Token Box'
+  commands:
+    - 'voucher give rarets 1 %player%'
+'33':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Money Box'
+  commands:
+    - 'voucher give raremoney 1 %player%'
+'34':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Job Boost Box'
+  commands:
+    - 'voucher give rarejobboost 1 %player%'
+'35':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Claim Blocks Box'
+  commands:
+    - 'voucher give rarecb 1 %player%'
+    - 'cmi broadcast &7(&b/Bp&7) &b%player% has leveled up to tier 35'
+'36':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Storage Box'
+  commands:
+    - 'voucher give rarees 1 %player%'
+'37':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Money Boost Box'
+  commands:
+    - 'voucher give raremoneyboost 1 %player%'
+'38':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare MCMMO Boost Box'
+  commands:
+    - 'voucher give raremcmmoboost 1 %player%'
+'39':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Flight Charge Box'
+  commands:
+    - 'voucher give rarefc 1 %player%'
+'40':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Spawner Shard'
+  commands:
+    - 'spawnershards give %player% 1'
+    - 'cmi broadcast &7(&b/Bp&7) &b%player% has leveled up to tier 40'
+'41':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Rare Shard Box'
+  commands:
+    - 'voucher give rareshards 2 %player%'
+'42':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Rare Token Box'
+  commands:
+    - 'voucher give rarets 2 %player%'
+'43':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Rare Money Box'
+  commands:
+    - 'voucher give raremoney 2 %player%'
+'44':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Rare Job Boost Box'
+  commands:
+    - 'voucher give rarejobboost 2 %player%'
+'45':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Rare Claim Blocks Box'
+  commands:
+    - 'voucher give rarecb 2 %player%'
+    - 'cmi broadcast &7(&b/Bp&7) &b%player% has leveled up to tier 45'
+'46':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Rare Storage Box'
+  commands:
+    - 'voucher give rarees 2 %player%'
+'47':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Rare Money Boost Box'
+  commands:
+    - 'voucher give raremoneyboost 2 %player%'
+'48':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Rare MCMMO Boost Box'
+  commands:
+    - 'voucher give raremcmmoboost 2 %player%'
+'49':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Rare Flight Charge Box'
+  commands:
+    - 'voucher give rarefc 2 %player%'
+'50':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Spawner Shard'
+  commands:
+    - 'spawnershards give %player% 1'
+    - 'cmi broadcast &7(&b/Bp&7) &b%player% has leveled up to tier 50'
+'51':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Rare Shard Box'
+  commands:
+    - 'voucher give rareshards 3 %player%'
+'52':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Rare Token Box'
+  commands:
+    - 'voucher give rarets 3 %player%'
+'53':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Rare Money Box'
+  commands:
+    - 'voucher give raremoney 3 %player%'
+'54':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Rare Job Boost Box'
+  commands:
+    - 'voucher give rarejobboost 3 %player%'
+'55':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Claim Blocks Box'
+  commands:
+    - 'voucher give rarecb 3 %player%'
+    - 'cmi broadcast &7(&b/Bp&7) &b%player% has leveled up to tier 55'
+'56':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Rare Storage Box'
+  commands:
+    - 'voucher give rarees 3 %player%'
+'57':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Rare Money Boost Box'
+  commands:
+    - 'voucher give raremoneyboost 3 %player%'
+'58':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Rare MCMMO Boost Box'
+  commands:
+    - 'voucher give raremcmmoboost 3 %player%'
+'59':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Rare Flight Charge Box'
+  commands:
+    - 'voucher give rarefc 3 %player%'
+'60':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Spawner Shard'
+  commands:
+    - 'spawnershards give %player% 1'
+    - 'cmi broadcast &7(&b/Bp&7) &b%player% has leveled up to tier 60'
+'61':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f4x Rare Shard Box'
+  commands:
+    - 'voucher give rareshards 4 %player%'
+'62':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f4x Rare Token Box'
+  commands:
+    - 'voucher give rarets 4 %player%'
+'63':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f4x Rare Money Box'
+  commands:
+    - 'voucher give raremoney 4 %player%'
+'64':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f4x Rare Job Boost Box'
+  commands:
+    - 'voucher give rarejobboost 4 %player%'
+'65':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Claim Blocks Box'
+  commands:
+    - 'voucher give rarecb 4 %player%'
+    - 'cmi broadcast &7(&b/Bp&7) &b%player% has leveled up to tier 65'
+'66':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f4x Rare Storage Box'
+  commands:
+    - 'voucher give rarees 4 %player%'
+'67':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f4x Rare Money Boost Box'
+  commands:
+    - 'voucher give raremoneyboost 4 %player%'
+'68':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f4x Rare MCMMO Boost Box'
+  commands:
+    - 'voucher give raremcmmoboost 4 %player%'
+'69':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f4x Rare Flight Charge Box'
+  commands:
+    - 'voucher give rarefc 4 %player%'
+'70':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Spawner Shard'
+  commands:
+    - 'spawnershards give %player% 1'
+    - 'cmi broadcast &7(&b/Bp&7) &b%player% has leveled up to tier 70'
+'71':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic Shard Box'
+  commands:
+    - 'voucher give epicshards 1 %player%'
+'72':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic Token Box'
+  commands:
+    - 'voucher give epicts 1 %player%'
+'73':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic Money Box'
+  commands:
+    - 'voucher give epicmoney 1 %player%'
+'74':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic Job Boost Box'
+  commands:
+    - 'voucher give epicjobboost 1 %player%'
+'75':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic Claim Blocks Box'
+  commands:
+    - 'voucher give epiccb 1 %player%'
+    - 'cmi broadcast &7(&b/Bp&7) &b%player% has leveled up to tier 75'
+'76':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic Storage Box'
+  commands:
+    - 'voucher give epices 1 %player%'
+'77':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic Money Boost Box'
+  commands:
+    - 'voucher give epicmoneyboost 1 %player%'
+'78':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic MCMMO Boost Box'
+  commands:
+    - 'voucher give epicmcmmoboost 1 %player%'
+'79':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic Flight Charge Box'
+  commands:
+    - 'voucher give epicfc 1 %player%'
+'80':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Spawner Shard'
+  commands:
+    - 'spawnershards give %player% 1'
+    - 'cmi broadcast &7(&b/Bp&7) &b%player% has leveled up to tier 80'
+'81':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Epic Shard Box'
+  commands:
+    - 'voucher give epicshards 2 %player%'
+'82':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Epic Token Box'
+  commands:
+    - 'voucher give epicts 2 %player%'
+'83':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Epic Money Box'
+  commands:
+    - 'voucher give epicmoney 2 %player%'
+'84':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Epic Job Boost Box'
+  commands:
+    - 'voucher give epicjobboost 2 %player%'
+'85':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic Claim Blocks Box'
+  commands:
+    - 'voucher give epiccb 2 %player%'
+    - 'cmi broadcast &7(&b/Bp&7) &b%player% has leveled up to tier 85'
+'86':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Epic Storage Box'
+  commands:
+    - 'voucher give epices 2 %player%'
+'87':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Epic Money Boost Box'
+  commands:
+    - 'voucher give epicmoneyboost 2 %player%'
+'88':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Epic MCMMO Boost Box'
+  commands:
+    - 'voucher give epicmcmmoboost 2 %player%'
+'89':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Epic Flight Charge Box'
+  commands:
+    - 'voucher give epicfc 2 %player%'
+'90':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Spawner Shard'
+  commands:
+    - 'spawnershards give %player% 1'
+    - 'cmi broadcast &7(&b/Bp&7) &b%player% has leveled up to tier 90'
+'91':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Epic Shard Box'
+  commands:
+    - 'voucher give epicshards 3 %player%'
+'92':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Epic Token Box'
+  commands:
+    - 'voucher give epicts 3 %player%'
+'93':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Epic Money Box'
+  commands:
+    - 'voucher give epicmoney 3 %player%'
+'94':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Epic Job Boost Box'
+  commands:
+    - 'voucher give epicjobboost 3 %player%'
+'95':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic Claim Blocks Box'
+  commands:
+    - 'voucher give epiccb 3 %player%'
+    - 'cmi broadcast &7(&b/Bp&7) &b%player% has leveled up to tier 95'
+'96':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Epic Storage Box'
+  commands:
+    - 'voucher give epices 3 %player%'
+'97':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Epic Money Boost Box'
+  commands:
+    - 'voucher give epicmoneyboost 3 %player%'
+'98':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Epic MCMMO Boost Box'
+  commands:
+    - 'voucher give epicmcmmoboost 3 %player%'
+'99':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Epic Flight Charge Box'
+  commands:
+    - 'voucher give epicfc 3 %player%'
+'100':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Spawner Shard'
+    - ' &c* &f1x BattlePass Crate Key'
+  commands:
+    - 'spawnershards give %player% 1'
+    - 'cratekey give %player% battlepass 1'
+    - 'cmi broadcast &7(&b/Bp&7) &b%player% has leveled up to tier 100'
+'101':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Common Shard Box'
+  commands:
+    - 'voucher give commonshards 1 %player%'
+'102':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Common Token Box'
+  commands:
+    - 'voucher give commonts 1 %player%'
+'103':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Common Money Box'
+  commands:
+    - 'voucher give commonmoney 1 %player%'
+'104':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Common Job Boost Box'
+  commands:
+    - 'voucher give commonjobboost 1 %player%'
+'105':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Common Claim Blocks Box'
+  commands:
+    - 'voucher give commoncb 1 %player%'
+'106':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Common Storage Box'
+  commands:
+    - 'voucher give commones 1 %player%'
+'107':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Common Money Boost Box'
+  commands:
+    - 'voucher give commonmoneyboost 1 %player%'
+'108':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Common MCMMO Boost Box'
+  commands:
+    - 'voucher give commonmcmmoboost 1 %player%'
+'109':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Common Flight Charge Box'
+  commands:
+    - 'voucher give commonfc 1 %player%'
+'110':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Spawner Shard'
+  commands:
+    - 'spawnershards give %player% 1'
+'111':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Common Shard Box'
+  commands:
+    - 'voucher give commonshards 2 %player%'
+'112':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Common Token Box'
+  commands:
+    - 'voucher give commonts 2 %player%'
+'113':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Common Money Box'
+  commands:
+    - 'voucher give commonmoney 2 %player%'
+'114':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Common Job Boost Box'
+  commands:
+    - 'voucher give commonjobboost 2 %player%'
+'115':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Common Claim Blocks Box'
+  commands:
+    - 'voucher give commoncb 2 %player%'
+'116':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Common Storage Box'
+  commands:
+    - 'voucher give commones 2 %player%'
+'117':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Common Money Boost Box'
+  commands:
+    - 'voucher give commonmoneyboost 2 %player%'
+'118':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Common MCMMO Boost Box'
+  commands:
+    - 'voucher give commonmcmmoboost 2 %player%'
+'119':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Common Flight Charge Box'
+  commands:
+    - 'voucher give commonfc 2 %player%'
+'120':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Spawner Shard'
+  commands:
+    - 'spawnershards give %player% 1'
+'121':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Common Shard Box'
+  commands:
+    - 'voucher give commonshards 3 %player%'
+'122':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Common Token Box'
+  commands:
+    - 'voucher give commonts 3 %player%'
+'123':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Common Money Box'
+  commands:
+    - 'voucher give commonmoney 3 %player%'
+'124':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Common Job Boost Box'
+  commands:
+    - 'voucher give commonjobboost 3 %player%'
+'125':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Common Claim Blocks Box'
+  commands:
+    - 'voucher give commoncb 3 %player%'
+'126':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Common Storage Box'
+  commands:
+    - 'voucher give commones 3 %player%'
+'127':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Common Money Boost Box'
+  commands:
+    - 'voucher give commonmoneyboost 3 %player%'
+'128':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Common MCMMO Boost Box'
+  commands:
+    - 'voucher give commonmcmmoboost 3 %player%'
+'129':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Common Flight Charge Box'
+  commands:
+    - 'voucher give commonfc 3 %player%'
+'130':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Spawner Shard'
+  commands:
+    - 'spawnershards give %player% 1'
+'131':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Shard Box'
+  commands:
+    - 'voucher give rareshards 1 %player%'
+'132':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Token Box'
+  commands:
+    - 'voucher give rarets 1 %player%'
+'133':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Money Box'
+  commands:
+    - 'voucher give raremoney 1 %player%'
+'134':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Job Boost Box'
+  commands:
+    - 'voucher give rarejobboost 1 %player%'
+'135':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Claim Blocks Box'
+  commands:
+    - 'voucher give rarecb 1 %player%'
+'136':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Storage Box'
+  commands:
+    - 'voucher give rarees 1 %player%'
+'137':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Money Boost Box'
+  commands:
+    - 'voucher give raremoneyboost 1 %player%'
+'138':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare MCMMO Boost Box'
+  commands:
+    - 'voucher give raremcmmoboost 1 %player%'
+'139':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Flight Charge Box'
+  commands:
+    - 'voucher give rarefc 1 %player%'
+'140':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Spawner Shard'
+  commands:
+    - 'spawnershards give %player% 1'
+'141':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Rare Shard Box'
+  commands:
+    - 'voucher give rareshards 2 %player%'
+'142':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Rare Token Box'
+  commands:
+    - 'voucher give rarets 2 %player%'
+'143':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Rare Money Box'
+  commands:
+    - 'voucher give raremoney 2 %player%'
+'144':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Rare Job Boost Box'
+  commands:
+    - 'voucher give rarejobboost 2 %player%'
+'145':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Claim Blocks Box'
+  commands:
+    - 'voucher give rarecb 2 %player%'
+'146':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Rare Storage Box'
+  commands:
+    - 'voucher give rarees 2 %player%'
+'147':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Rare Money Boost Box'
+  commands:
+    - 'voucher give raremoneyboost 2 %player%'
+'148':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Rare MCMMO Boost Box'
+  commands:
+    - 'voucher give raremcmmoboost 2 %player%'
+'149':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Rare Flight Charge Box'
+  commands:
+    - 'voucher give rarefc 2 %player%'
+'150':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Spawner Shard'
+  commands:
+    - 'spawnershards give %player% 1'
+'151':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Rare Shard Box'
+  commands:
+    - 'voucher give rareshards 3 %player%'
+'152':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Rare Token Box'
+  commands:
+    - 'voucher give rarets 3 %player%'
+'153':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Rare Money Box'
+  commands:
+    - 'voucher give raremoney 3 %player%'
+'154':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Rare Job Boost Box'
+  commands:
+    - 'voucher give rarejobboost 3 %player%'
+'155':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Claim Blocks Box'
+  commands:
+    - 'voucher give rarecb 3 %player%'
+'156':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Rare Storage Box'
+  commands:
+    - 'voucher give rarees 3 %player%'
+'157':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Rare Money Boost Box'
+  commands:
+    - 'voucher give raremoneyboost 3 %player%'
+'158':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Rare MCMMO Boost Box'
+  commands:
+    - 'voucher give raremcmmoboost 3 %player%'
+'159':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Rare Flight Charge Box'
+  commands:
+    - 'voucher give rarefc 3 %player%'
+'160':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Spawner Shard'
+  commands:
+    - 'spawnershards give %player% 1'
+'161':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f4x Rare Shard Box'
+  commands:
+    - 'voucher give rareshards 4 %player%'
+'162':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f4x Rare Token Box'
+  commands:
+    - 'voucher give rarets 4 %player%'
+'163':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f4x Rare Money Box'
+  commands:
+    - 'voucher give raremoney 4 %player%'
+'164':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f4x Rare Job Boost Box'
+  commands:
+    - 'voucher give rarejobboost 4 %player%'
+'165':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Rare Claim Blocks Box'
+  commands:
+    - 'voucher give rarecb 4 %player%'
+'166':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f4x Rare Storage Box'
+  commands:
+    - 'voucher give rarees 4 %player%'
+'167':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f4x Rare Money Boost Box'
+  commands:
+    - 'voucher give raremoneyboost 4 %player%'
+'168':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f4x Rare MCMMO Boost Box'
+  commands:
+    - 'voucher give raremcmmoboost 4 %player%'
+'169':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f4x Rare Flight Charge Box'
+  commands:
+    - 'voucher give rarefc 4 %player%'
+'170':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Spawner Shard'
+  commands:
+    - 'spawnershards give %player% 1'
+'171':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic Shard Box'
+  commands:
+    - 'voucher give epicshards 1 %player%'
+'172':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic Token Box'
+  commands:
+    - 'voucher give epicts 1 %player%'
+'173':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic Money Box'
+  commands:
+    - 'voucher give epicmoney 1 %player%'
+'174':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic Job Boost Box'
+  commands:
+    - 'voucher give epicjobboost 1 %player%'
+'175':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic Claim Blocks Box'
+  commands:
+    - 'voucher give epiccb 1 %player%'
+'176':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic Storage Box'
+  commands:
+    - 'voucher give epices 1 %player%'
+'177':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic Money Boost Box'
+  commands:
+    - 'voucher give epicmoneyboost 1 %player%'
+'178':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic MCMMO Boost Box'
+  commands:
+    - 'voucher give epicmcmmoboost 1 %player%'
+'179':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic Flight Charge Box'
+  commands:
+    - 'voucher give epicfc 1 %player%'
+'180':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Spawner Shard'
+  commands:
+    - 'spawnershards give %player% 1'
+'181':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Epic Shard Box'
+  commands:
+    - 'voucher give epicshards 2 %player%'
+'182':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Epic Token Box'
+  commands:
+    - 'voucher give epicts 2 %player%'
+'183':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Epic Money Box'
+  commands:
+    - 'voucher give epicmoney 2 %player%'
+'184':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Epic Job Boost Box'
+  commands:
+    - 'voucher give epicjobboost 2 %player%'
+'185':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic Claim Blocks Box'
+  commands:
+    - 'voucher give epiccb 2 %player%'
+'186':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Epic Storage Box'
+  commands:
+    - 'voucher give epices 2 %player%'
+'187':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Epic Money Boost Box'
+  commands:
+    - 'voucher give epicmoneyboost 2 %player%'
+'188':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Epic MCMMO Boost Box'
+  commands:
+    - 'voucher give epicmcmmoboost 2 %player%'
+'189':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f2x Epic Flight Charge Box'
+  commands:
+    - 'voucher give epicfc 2 %player%'
+'190':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Spawner Shard'
+  commands:
+    - 'spawnershards give %player% 1'
+'191':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Epic Shard Box'
+  commands:
+    - 'voucher give epicshards 3 %player%'
+'192':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Epic Token Box'
+  commands:
+    - 'voucher give epicts 3 %player%'
+'193':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Epic Money Box'
+  commands:
+    - 'voucher give epicmoney 3 %player%'
+'194':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Epic Job Boost Box'
+  commands:
+    - 'voucher give epicjobboost 3 %player%'
+'195':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Epic Claim Blocks Box'
+  commands:
+    - 'voucher give epiccb 3 %player%'
+'196':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Epic Storage Box'
+  commands:
+    - 'voucher give epices 3 %player%'
+'197':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Epic Money Boost Box'
+  commands:
+    - 'voucher give epicmoneyboost 3 %player%'
+'198':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Epic MCMMO Boost Box'
+  commands:
+    - 'voucher give epicmcmmoboost 3 %player%'
+'199':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f3x Epic Flight Charge Box'
+  commands:
+    - 'voucher give epicfc 3 %player%'
+'200':
+  type: command
+  lore-addon:
+    - ''
+    - ' &c* &f1x Spawner Shard'
+    - ' &c* &f1x BattlePass Crate Key'
+  commands:
+    - 'spawnershards give %player% 1'
+    - 'cratekey give %player% battlepass 1'
