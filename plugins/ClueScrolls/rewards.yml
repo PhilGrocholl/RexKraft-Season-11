@@ -1,0 +1,139 @@
+version: 5.3.8
+tiers:
+  monthly_event:
+    l2:
+      weight: 25.0
+      command: cratekey give %player% spawner 1
+    l3:
+      weight: 20.0
+      command: voucher give epicts 1 %player%
+    l4:
+      weight: 20.0
+      command: voucher give epicmoney 1 %player%
+    l6:
+      weight: 15.0
+      command: tokens give %player% 2000
+    l10:
+      weight: 15.0
+      command: voucher give rarets 1 %player%
+    l7:
+      weight: 10.0
+      command: souls give %player% 1000
+    l12:
+      weight: 30.0
+      command: voucher give commonmoney 1 %player%
+    l9:
+      weight: 30.0
+      command: voucher give commonts 1 %player%
+    l11:
+      weight: 5.0
+      command: voucher give epicts 1 %player%
+    l14:
+      weight: 5.0
+      command: voucher give epicmoney 1 %player%
+    l13:
+      weight: 15.0
+      command: voucher give raremoney 1 %player%
+    l16:
+      weight: 15.0
+      command: voucher give commonsoul 1 %player%
+    l15:
+      weight: 30.0
+      command: voucher give randomcommon 1 %player%
+  weekly_event:
+    l1:
+      weight: 25.0
+      command: voucher give rarets 1 %player%
+    l2:
+      weight: 20.0
+      command: voucher give raremoney 1 %player%
+    l3:
+      weight: 20.0
+      command: cratekey give %player% spawner 1
+    l4:
+      weight: 15.0
+      command: cratekey give %player% vote 5
+    l5:
+      weight: 15.0
+      command: tokens give %player% 1000
+    l6:
+      weight: 10.0
+      command: voucher give epicts 1 %player%
+    l7:
+      weight: 10.0
+      command: souls give %player% soul 500
+  hard:
+    l1:
+      weight: 30.0
+      command: voucher give commonts 1 %player%
+    l2:
+      weight: 15.0
+      command: voucher give rarets 1 %player%
+    l3:
+      weight: 5.0
+      command: voucher give epicts 1 %player%
+    l4:
+      weight: 30.0
+      command: voucher give commonmoney 1 %player%
+    l5:
+      weight: 15.0
+      command: voucher give raremoney 1 %player%
+    l6:
+      weight: 5.0
+      command: voucher give epicmoney 1 %player%
+    l7:
+      weight: 30.0
+      command: voucher give randomcommon 1 %player%
+    l8:
+      weight: 15.0
+      command: voucher give commonsoul 1 %player%
+  easy:
+    l1:
+      weight: 30.0
+      command: voucher give commonts 1 %player%
+    l2:
+      weight: 15.0
+      command: voucher give rarets 1 %player%
+    l3:
+      weight: 5.0
+      command: voucher give epicts 1 %player%
+    l4:
+      weight: 30.0
+      command: voucher give commonmoney 1 %player%
+    l5:
+      weight: 15.0
+      command: voucher give raremoney 1 %player%
+    l6:
+      weight: 5.0
+      command: voucher give epicmoney 1 %player%
+    l7:
+      weight: 30.0
+      command: voucher give randomcommon 1 %player%
+    l8:
+      weight: 15.0
+      command: voucher give commonsoul 1 %player%
+  extreme:
+    l1:
+      weight: 30.0
+      command: voucher give commonts 1 %player%
+    l2:
+      weight: 15.0
+      command: voucher give rarets 1 %player%
+    l3:
+      weight: 5.0
+      command: voucher give epicts 1 %player%
+    l4:
+      weight: 30.0
+      command: voucher give commonmoney 1 %player%
+    l5:
+      weight: 15.0
+      command: voucher give raremoney 1 %player%
+    l6:
+      weight: 5.0
+      command: voucher give epicmoney 1 %player%
+    l7:
+      weight: 30.0
+      command: voucher give randomcommon 1 %player%
+    l8:
+      weight: 15.0
+      command: voucher give commonsoul 1 %player%

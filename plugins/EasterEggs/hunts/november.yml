@@ -1,0 +1,32 @@
+name: '<#FF8C00>November Build Event'
+menu-order: 1
+icon: ''
+enabled: true
+ordered: false
+collection: 'PERSONAL'
+hide-collected: false
+protect: true
+boss-bar: false
+timed:
+  enabled: false
+  limit-seconds: 300
+  continue-offline: true
+repeat:
+  mode: 'ONCE'
+  cooldown-seconds: 3600
+  reset-time: '00:00'
+  reset-day: 'MONDAY'
+schedule:
+  enabled: true
+  timezone: 'UTC'
+  start: '2026-12-01T00:00:00'
+  end: '2026-12-30T00:00:00'
+requirements:
+  match: 'ALL'
+  rules: {}
+hints:
+  enabled: true
+  hot-cold: false
+  cooldown-seconds: 60
+rewards:
+  - 'build-event'

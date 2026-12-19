@@ -1,0 +1,1518 @@
+# # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
+#                                                                             #
+#                                    Menus                                    #
+#                                                                             #
+#          https://docs.despical.dev/easter-eggs/configuration/menus/         #
+#                                                                             #
+#    Customize inventory rows, content slots, navigation, titles and          #
+#    button labels. Use messages.yml for chat text and help panels.           #
+#                                                                             #
+#    Titles, labels and descriptions follow the language selected in          #
+#    config.yml (languages/<code>.yml). Custom text here takes priority.      #
+#                                                                             #
+#    Slots are zero based: 0 is the top-left slot. With six rows, valid       #
+#    slots are 0..53. Content and navigation slots must not overlap.          #
+#    Write slot lists on one line, for example [10, 11, 12].                  #
+#                                                                             #
+#    Apply changes with /eggs admin reload. Invalid layouts leave the         #
+#    current configuration unchanged.                                         #
+#                                                                             #
+# # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
+
+# Shared inventory height in rows (3..6). Update slot lists before changing it.
+rows: 6
+
+# Default zero-based content positions, used when a screen has no explicit layout.
+# Keep positions unique, inside rows * 9 and separate from navigation buttons.
+content-slots: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34]
+
+# Decorative item materials. Changes apply on /eggs admin reload; no resource pack is required.
+theme:
+  # Empty center slots use AIR; any item material may be used instead.
+  background: 'AIR'
+
+  # Quiet border material; decoration hides its name and tooltip.
+  border: 'BLACK_STAINED_GLASS_PANE'
+
+# Menu click feedback; reload applies changes immediately and player Sounds preferences are respected.
+sounds:
+  # Master switch for all menu click sounds. false disables feedback without editing individual sounds.
+  enabled: true
+
+  # Namespaced sound key, including resource-pack sounds. Use none for silent clicks.
+  click: 'minecraft:ui.button.click'
+
+  # Playback volume from 0.0 to 1.0. Zero is silent.
+  volume: 0.35
+
+  # Playback pitch from 0.5 to 2.0; 1.0 is the sound's original pitch.
+  pitch: 1.2
+
+  # Confirmation after enabling a preference; uses the menu master switch.
+  preference-enabled:
+    # Namespaced sound key or none. Plays after a successful save.
+    sound: 'minecraft:block.note_block.pling'
+
+    # Playback volume, 0.0..1.0; zero is silent.
+    volume: 0.45
+
+    # Playback pitch, 0.5..2.0. A brighter tone confirms enabled.
+    pitch: 1.6
+
+  # Confirmation after disabling a preference; acknowledging Sounds OFF can play this final cue.
+  preference-disabled:
+    # Namespaced sound key or none. Failed writes never play a confirmation.
+    sound: 'minecraft:block.note_block.bass'
+
+    # Playback volume, 0.0..1.0; zero is silent.
+    volume: 0.45
+
+    # Playback pitch, 0.5..2.0. A lower tone confirms disabled.
+    pitch: 0.8
+
+  # Confirmation result after an administrator operation commits successfully.
+  confirm-success:
+    # Namespaced sound event or none. Obeys the menu master switch and player Sounds preference.
+    sound: 'minecraft:block.amethyst_block.chime'
+
+    # Volume, 0.0..1.0; zero is silent.
+    volume: 0.45
+
+    # Pitch, 0.5..2.0.
+    pitch: 1.0
+
+  # Confirmation result after permission denial, cancellation or a failed write.
+  confirm-failure:
+    # Namespaced sound event or none. Never plays a success cue for an uncommitted action.
+    sound: 'minecraft:entity.villager.no'
+
+    # Volume, 0.0..1.0; zero is silent.
+    volume: 0.45
+
+    # Pitch, 0.5..2.0.
+    pitch: 1.0
+
+  # A placement egg was added to the administrator inventory; replaces the ordinary button click.
+  template-received:
+    # Namespaced sound event or none; respects the menu master switch and player Sounds preference.
+    sound: 'minecraft:entity.item.pickup'
+
+    # Playback volume, 0.0..1.0.
+    volume: 0.45
+
+    # Playback pitch, 0.5..2.0.
+    pitch: 1.0
+
+  # A committed reset uses a page-turn cue to acknowledge the fresh attempt state.
+  reset-success:
+    # Namespaced sound event or none.
+    sound: 'minecraft:item.book.page_turn'
+
+    # Playback volume, 0.0..1.0.
+    volume: 0.45
+
+    # Playback pitch, 0.5..2.0.
+    pitch: 1.0
+
+  # A placed egg was removed successfully; failed and cancelled operations use confirm-failure.
+  remove-success:
+    # Namespaced sound event or none.
+    sound: 'minecraft:entity.item.break'
+
+    # Playback volume, 0.0..1.0.
+    volume: 0.45
+
+    # Playback pitch, 0.5..2.0.
+    pitch: 1.0
+
+  # An empty hunt was deleted successfully.
+  delete-success:
+    # Namespaced sound event or none.
+    sound: 'minecraft:block.fire.extinguish'
+
+    # Playback volume, 0.0..1.0.
+    volume: 0.45
+
+    # Playback pitch, 0.5..2.0.
+    pitch: 1.0
+
+# Screen-specific content slots. Lists may paginate and must avoid navigation buttons.
+screens:
+  # Content positions for the hunts screen.
+  hunts: [20, 22, 24, 29, 31, 33]
+
+  # Content positions for the preferences screen.
+  preferences: [19, 21, 23, 25]
+
+  # Content positions for the confirm screen.
+  confirm: [21, 23]
+
+  # Six hunt cards form two centered rows, with one empty slot between cards.
+  admin: [20, 22, 24, 29, 31, 33]
+
+  # Eight dashboard tools in two rows; dedicated hint and order lists keep individual egg tools uncluttered.
+  admin-hunt: [19, 21, 23, 25, 28, 30, 32, 34]
+
+  # Five egg tools form a centered three-plus-two layout with one-slot horizontal gaps.
+  placement: [20, 22, 24, 30, 32]
+
+  # Content positions for the hunt screen.
+  hunt: [13, 20, 22, 24, 30, 32]
+
+  # Untimed hunts have progress, hints, rewards and collection; no start or leave controls.
+  hunt-open: [13, 21, 23, 31]
+
+  # Content positions for the templates screen.
+  templates: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34]
+
+  # Content positions for the placements screen.
+  placements: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34]
+
+  # Select an egg before entering its clue in chat; list order follows collection order.
+  hint-eggs: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34]
+
+  # Select an egg before entering its collection order in chat.
+  order-eggs: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34]
+
+  # Content positions for the rewards screen.
+  rewards: [11, 13, 15, 20, 22, 24, 29, 31, 33]
+
+  # Content positions for the leaderboard screen.
+  leaderboard: [21, 23, 30, 32]
+
+  # Hunt selection for one ranking category, before opening its results.
+  board-hunts: [20, 22, 24, 29, 31, 33]
+
+  # Ranked player rows; separate from category selection and hunt selection.
+  board-results: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34]
+
+  # Dedicated content positions for collection view; navigation stays outside this list.
+  collection-view: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34]
+
+  # Dedicated content positions for admin rules; navigation stays outside this list.
+  admin-rules: [20, 22, 24, 30, 32]
+
+  # Time settings are grouped beneath Hunt Rules; slots avoid the shared navigation row.
+  admin-time: [21, 23]
+
+  # Dedicated content positions for admin feedback; navigation stays outside this list.
+  admin-feedback: [20, 22, 24, 30, 32]
+
+  # Dedicated content positions for admin recovery; navigation stays outside this list.
+  admin-recovery: [21, 23]
+
+# Navigation positions stay outside content lists. Back and home-only Preferences may share a slot.
+buttons:
+  # Zero-based slot for back navigation; unavailable controls remain noninteractive.
+  back: 45
+
+  # Zero-based slot for previous navigation; unavailable controls remain noninteractive.
+  previous: 48
+
+  # Zero-based slot for next navigation; unavailable controls remain noninteractive.
+  next: 50
+
+  # Home footer slot for Preferences; shown only with permission.
+  preferences: 45
+
+  # Home footer slot for the reward inbox; hidden while empty.
+  pending: 52
+
+  # Home Leaderboards slot, centered one row above the page-information footer.
+  leaderboard: 40
+
+# Centered MiniMessage window titles. Padding follows default-font pixel widths, including bold text.
+# Light mint player titles and ivory editor titles use a dark shadow. <hunt> remains unparsed.
+titles:
+  # Window title for hunts.
+  hunts: '<#D8FFF1><bold>Egg Hunts</bold></#D8FFF1>'
+
+  # Window title for hunt.
+  hunt: '<#D8FFF1><bold><hunt></bold></#D8FFF1>'
+
+  # Window heading for untimed free exploration.
+  hunt-open: '<#D8FFF1><bold><hunt></bold></#D8FFF1>'
+
+  # Window title for preferences.
+  preferences: '<#D8FFF1><bold>Preferences</bold></#D8FFF1>'
+
+  # Window title for pending.
+  pending: '<#D8FFF1><bold>Reward Inbox</bold></#D8FFF1>'
+
+  # Window title for leaderboard.
+  leaderboard: '<#D8FFF1><bold>Choose a Ranking</bold></#D8FFF1>'
+
+  # Hunt selector for the ranking category chosen on the previous screen.
+  board-hunts: '<#D8FFF1><bold>Choose a Hunt</bold></#D8FFF1>'
+
+  # Player standings after a ranking category and optional hunt have been selected.
+  board-results: '<#D8FFF1><bold>Player Rankings</bold></#D8FFF1>'
+
+  # Window title for admin.
+  admin: '<#FFF0C2><bold>Hunt Editor</bold></#FFF0C2>'
+
+  # Window title for admin hunt.
+  admin-hunt: '<#FFF0C2><bold>Hunt Dashboard</bold></#FFF0C2>'
+
+  # Window title for templates.
+  templates: '<#FFF0C2><bold>Egg Templates</bold></#FFF0C2>'
+
+  # Window title for placements.
+  placements: '<#FFF0C2><bold>Placed Eggs</bold></#FFF0C2>'
+
+  # Choose a placed egg to edit its clue.
+  hint-eggs: '<#FFF0C2><bold>Egg Hints</bold></#FFF0C2>'
+
+  # Choose a placed egg to edit its collection order.
+  order-eggs: '<#FFF0C2><bold>Collection Order</bold></#FFF0C2>'
+
+  # Window title for placement.
+  placement: '<#FFF0C2><bold>Egg Tools</bold></#FFF0C2>'
+
+  # Window title for rewards.
+  rewards: '<#D8FFF1><bold>Hunt Rewards</bold></#D8FFF1>'
+
+  # Window title for confirm.
+  confirm: '<#D8FFF1><bold>Are You Sure?</bold></#D8FFF1>'
+
+  # Window title for collection view.
+  collection-view: '<#D8FFF1><bold>Egg Collection</bold></#D8FFF1>'
+
+  # Window title for admin rules.
+  admin-rules: '<#FFF0C2><bold>Hunt Rules</bold></#FFF0C2>'
+
+  # Window title for admin feedback.
+  admin-feedback: '<#FFF0C2><bold>Hints & Displays</bold></#FFF0C2>'
+
+  # Window title for admin recovery.
+  admin-recovery: '<#FFF0C2><bold>Reset & Removal</bold></#FFF0C2>'
+
+  # Window title for the shared timer and reward-period settings screen.
+  admin-time: '<#FFF0C2><bold>Time Settings</bold></#FFF0C2>'
+
+# Item titles and readable state names; MiniMessage formatting is supported.
+labels:
+  # Reward card heading; <name> is derived from the rule ID and inserted as plain text.
+  reward-name: '<#FFE49A><bold><name></bold>'
+
+  # Accent-colored information card title; <title> inherits the current window title as plain text.
+  screen-heading: '<#FFE49A><bold><title></bold>'
+
+  # Display text for back.
+  back: '<#7FFFE1><bold>Back</bold>'
+
+  # Display text for next.
+  next: '<#7FFFE1><bold>Next page</bold>'
+
+  # Display text for previous.
+  previous: '<#7FFFE1><bold>Previous page</bold>'
+
+  # Display text for preferences.
+  preferences: '<#7FFFE1><bold>Preferences</bold>'
+
+  # Display text for pending.
+  pending: '<#FFE49A><bold>Unclaimed rewards</bold>'
+
+  # Display text for leaderboard.
+  leaderboard: '<#FFE49A><bold>Leaderboard</bold>'
+
+  # Display text for start.
+  start: '<#7FFFE1><bold>Start Hunt</bold>'
+
+  # Display text for hint.
+  hint: '<#7FFFE1><bold>Get a Hint</bold>'
+
+  # Display text for rewards.
+  rewards: '<#7FFFE1><bold>Rewards</bold>'
+
+  # Display text for leave.
+  leave: '<#FF7777><bold>Leave Attempt</bold>'
+
+  # Display text for confirm.
+  confirm: '<#FF5555><bold>Confirm</bold>'
+
+  # Display text for cancel.
+  cancel: '<#7FFFE1><bold>Cancel</bold>'
+
+  # Display text for found.
+  found: '<#7FFFE1><bold>Found</bold>'
+
+  # Display text for unfound.
+  unfound: '<#7FFFE1><bold>Not found</bold>'
+
+  # Display text for locked.
+  locked: '<#7FFFE1><bold>Locked</bold>'
+
+  # Display text for progress.
+  progress: '<#FFE49A><bold>Your Progress</bold>'
+
+  # Display text for create hunt.
+  create-hunt: '<#7FFFE1><bold>Create Hunt</bold>'
+
+  # Display text for templates.
+  templates: '<#7FFFE1><bold>Add Eggs</bold>'
+
+  # Display text for placements.
+  placements: '<#7FFFE1><bold>Placed Eggs</bold>'
+
+  # Display text for move.
+  move: '<#7FFFE1><bold>Move Egg</bold>'
+
+  # Display text for copy.
+  copy: '<#7FFFE1><bold>Duplicate Egg</bold>'
+
+  # Display text for edit hint.
+  edit-hint: '<#7FFFE1><bold>Edit Hint</bold>'
+
+  # Display text for edit order.
+  edit-order: '<#7FFFE1><bold>Collection Order</bold>'
+
+  # Display text for remove.
+  remove: '<#FF7777><bold>Remove Egg</bold>'
+
+  # Display text for reset attempts.
+  reset-attempts: '<#FF7777><bold>Reset Attempts</bold>'
+
+  # Display text for delete hunt.
+  delete-hunt: '<#FF7777><bold>Delete Hunt</bold>'
+
+  # Display text for particles.
+  particles: '<#FFE49A><bold>Particles</bold>'
+
+  # Display text for sounds.
+  sounds: '<#FFE49A><bold>Sounds</bold>'
+
+  # Display text for proximity.
+  proximity: '<#7FFFE1><bold>Nearby Hints</bold>'
+
+  # Display text for boss bar.
+  boss-bar: '<#7FFFE1><bold>Progress Bar</bold>'
+
+  # Display text for page.
+  page: '<#FFE49A><bold>Page <page> / <pages></bold>'
+
+  # Count nouns used by the persistent centered page-information card.
+  count-hunts: 'hunts'
+
+  # Count noun for reward galleries and item inboxes.
+  count-rewards: 'rewards'
+
+  # Count noun for player ranking lists.
+  count-players: 'players'
+
+  # Count noun for placement and template lists.
+  count-eggs: 'eggs'
+
+  # Opens the per-egg clue editor.
+  egg-hints: '<#7FFFE1><bold>Egg Hints</bold>'
+
+  # Opens the per-egg collection-order editor.
+  egg-order: '<#FFE49A><bold>Collection Order</bold>'
+
+  # Clickable policy header for the Collection Order selection screen.
+  order-policy: '<#FFE49A><bold>Collection Rules</bold>'
+
+  # Display text for expires.
+  expires: '<#7FFFE1><bold>Expires in <seconds>s</bold>'
+
+  # Display text for ranking entry.
+  ranking-entry: '<#FFE49A><bold>#<rank> <player></bold>'
+
+  # Display text for block-based placement heads.
+  egg-block: 'Placed head'
+
+  # Display text for animated item displays.
+  egg-floating: 'Floating and rotating'
+
+  # Paper information card shown at the bottom-left of the ranking categories.
+  ranking-info: '<#FFE49A><bold>How Rankings Work</bold>'
+
+  # Display text for board global.
+  board-global: '<#FFD166><bold>Server Total</bold>'
+
+  # Display text for board hunt.
+  board-hunt: '<#6EF2B3><bold>By Hunt</bold>'
+
+  # Display text for board cycle.
+  board-cycle: '<#C49BFF><bold>Since Last Reset</bold>'
+
+  # Display text for board fastest.
+  board-fastest: '<#69CFFF><bold>Fastest Finish</bold>'
+
+  # Display text for setting enabled.
+  setting-enabled: '<#FFE49A><bold>Open Hunt</bold>'
+
+  # Display text for setting ordered.
+  setting-ordered: '<#7FFFE1><bold>Require Order</bold>'
+
+  # Display text for setting timed.enabled.
+  setting-timed-enabled: '<#7FFFE1><bold>Timed Challenge</bold>'
+
+  # Display text for setting timed.continue offline.
+  setting-timed-continue-offline: '<#FFE49A><bold>Offline Timer</bold>'
+
+  # Display text for setting hide collected.
+  setting-hide-collected: '<#FFE49A><bold>Hide Found Eggs</bold>'
+
+  # Display text for setting boss bar.
+  setting-boss-bar: '<#7FFFE1><bold>Progress Bar</bold>'
+
+  # Display text for setting protect.
+  setting-protect: '<#7FFFE1><bold>World Protection</bold>'
+
+  # Display text for setting hints.enabled.
+  setting-hints-enabled: '<#7FFFE1><bold>Text Hints</bold>'
+
+  # Display text for setting hints.hot cold.
+  setting-hints-hot-cold: '<#7FFFE1><bold>Hot & Cold</bold>'
+
+  # Display text for repeat.
+  repeat: '<#FFE49A><bold>Reward Period</bold>'
+
+  # Display text for collection.
+  collection: '<#FFE49A><bold>Who Can Collect?</bold>'
+
+  # Display text for empty.
+  empty: '<#7FFFE1><bold>Nothing Here Yet</bold>'
+
+  # Display text for state open.
+  state-open: 'Open for exploration'
+
+  # Display text for state closed.
+  state-closed: 'Currently unavailable'
+
+  # Display text for state on.
+  state-on: 'Enabled'
+
+  # Display text for state off.
+  state-off: 'Disabled'
+
+  # Display text for mode timed.
+  mode-timed: 'Timed challenge'
+
+  # Display text for mode explore.
+  mode-explore: 'Free exploration'
+
+  # Display text for all hunts.
+  all-hunts: 'All hunts'
+
+  # Display text for preference on.
+  preference-on: 'Enabled'
+
+  # Display text for preference off.
+  preference-off: 'Disabled'
+
+  # Display text for repeat once.
+  repeat-once: 'One time'
+
+  # Display text for repeat daily.
+  repeat-daily: 'Daily'
+
+  # Display text for repeat weekly.
+  repeat-weekly: 'Weekly'
+
+  # Display text for repeat cooldown.
+  repeat-cooldown: 'Cooldown'
+
+  # Display text for collection personal.
+  collection-personal: 'Personal discoveries'
+
+  # Display text for collection shared.
+  collection-shared: 'Shared discoveries'
+
+  # Display text for collection view.
+  collection-view: '<#7FFFE1><bold>Egg Collection</bold>'
+
+  # Display text for hunt rules.
+  hunt-rules: '<#7FFFE1><bold>Hunt Rules</bold>'
+
+  # Display text for hunt feedback.
+  hunt-feedback: '<#7FFFE1><bold>Hints & Displays</bold>'
+
+  # Display text for hunt recovery.
+  hunt-recovery: '<#FF7777><bold>Reset & Removal</bold>'
+
+  # Opens the timer settings; reward periods remain in Hunt Rules.
+  hunt-time: '<#7FFFE1><bold>Time Settings</bold>'
+
+  # Display value for none.
+  none: 'None'
+
+  # Display value for hint-template.
+  hint-template: 'Uses the template clue'
+
+  # Display value for hint-custom.
+  hint-custom: 'Uses a custom placement clue'
+
+# Item lore templates; long resolved lines wrap to 156 default-font pixels while retaining their colors.
+# [] deliberately hides a description. Navigation controls always show their title only.
+descriptions:
+  # Description for hunt card. Keep the named placeholders intact.
+  hunt-card:
+    - ''
+    - '<#FFE49A><mode>'
+    - '<#A8B7C7><status>'
+    - ''
+    - '<#DCE3EE><found> <#A8B7C7>/ <total> eggs found'
+    - '<#7FFFE1><bold><filled><#526171><remaining></bold> <#DCE3EE><percent>%'
+    - ''
+    - '<#7FFFE1>Explore this hunt <#A8B7C7>›'
+
+  # Description for progress. Keep the named placeholders intact.
+  progress:
+    - ''
+    - '<#DCE3EE><found> <#A8B7C7>/ <total> eggs found'
+    - '<#7FFFE1><bold><filled><#526171><remaining></bold> <#DCE3EE><percent>%'
+    - ''
+    - '<#A8B7C7>Time  <#FFE49A><time>'
+
+  # Description for egg found. Keep the named placeholders intact.
+  egg-found:
+    - ''
+    - '<#76F5A4>✔ Found'
+    - '<#A8B7C7>Already in your collection.'
+    - ''
+    - '<#A8B7C7>Order  <#DCE3EE>#<order>'
+
+  # Description for egg unfound. Keep the named placeholders intact.
+  egg-unfound:
+    - ''
+    - '<#FFE49A>◇ Still Hidden'
+    - '<#DCE3EE>Search the world for this egg.'
+    - ''
+    - '<#A8B7C7>Order  <#DCE3EE>#<order>'
+
+  # Description for preference particles. Keep the named placeholders intact.
+  preference-particles:
+    - ''
+    - '<#DCE3EE>Show effects around eggs'
+    - '<#DCE3EE>and when you discover them.'
+
+  # Description for preference sounds. Keep the named placeholders intact.
+  preference-sounds:
+    - ''
+    - '<#DCE3EE>Hear clicks and egg sounds.'
+    - '<#A8B7C7>Mute them here at any time.'
+
+  # Description for preference proximity. Keep the named placeholders intact.
+  preference-proximity:
+    - ''
+    - '<#DCE3EE>Show hot-and-cold feedback'
+    - '<#DCE3EE>when an egg is nearby.'
+
+  # Description for preference boss bar. Keep the named placeholders intact.
+  preference-boss-bar:
+    - ''
+    - '<#DCE3EE>Show your hunt progress'
+    - '<#DCE3EE>at the top of the screen.'
+
+  # Description for toggle on. Keep the named placeholders intact.
+  toggle-on:
+    - ''
+    - '<#76F5A4>● Enabled'
+    - ''
+    - '<#7FFFE1>Click to disable <#A8B7C7>›'
+
+  # Description for toggle off. Keep the named placeholders intact.
+  toggle-off:
+    - ''
+    - '<#FF7777>● Disabled'
+    - ''
+    - '<#7FFFE1>Click to enable <#A8B7C7>›'
+
+  # Description for cycle setting. Keep the named placeholders intact.
+  cycle-setting:
+    - ''
+    - '<#FFE49A>● <value>'
+    - ''
+    - '<#7FFFE1>Click to choose the next policy <#A8B7C7>›'
+
+  # Introductory lore shared by hunt selection cards and the editor's context item.
+  editor-hunt:
+    - ''
+    - '<#DCE3EE>Create a trail of hidden eggs,'
+    - '<#DCE3EE>clues and rewards to discover.'
+    - ''
+
+  # Shown for a hunt with no placed eggs, instead of displaying a zero counter.
+  editor-hunt-empty:
+    - '<#FFE49A>Ready for your first egg'
+
+  # Shown for hunts with placements; <total> is the current egg count.
+  editor-hunt-count:
+    - '<#FFE49A><total> eggs hidden in the world'
+
+  # Indicates the enabled setting; schedules and entry requirements may still restrict access.
+  editor-hunt-enabled:
+    - ''
+    - '<#76F5A4>● Enabled'
+
+  # Indicates that the hunt is disabled in its settings.
+  editor-hunt-disabled:
+    - ''
+    - '<#FF7777>● Disabled'
+
+  # Added only to clickable hunt cards, not the noninteractive context item.
+  editor-hunt-open:
+    - ''
+    - '<#7FFFE1>Click to manage <#A8B7C7>›'
+
+  # Description for template card. Keep the named placeholders intact.
+  template-card:
+    - ''
+    - '<#DCE3EE>Receive this egg and place it in'
+    - '<#DCE3EE>the world to hide a collectible.'
+    - ''
+    - '<#7FFFE1><bold>APPEARANCE</bold>'
+    - '<#606A7B>│ <#A8B7C7>Template: <#FFE49A><template>'
+    - '<#606A7B>│ <#A8B7C7>Style: <#DCE3EE><style>'
+    - ''
+    - '<#FFE49A><bold>PARTICLE EFFECTS</bold>'
+    - '<#606A7B>│ <#A8B7C7>Nearby: <#DCE3EE><idle>'
+    - '<#606A7B>│ <#A8B7C7>On discovery: <#DCE3EE><discovery>'
+    - ''
+    - '<#7FFFE1><bold>REWARD GROUPS</bold>'
+    - '<#606A7B>│ <#DCE3EE><groups>'
+    - ''
+    - '<#7FFFE1>Click to receive one egg <#A8B7C7>›'
+
+  # Description for placement card. Keep the named placeholders intact.
+  placement-card:
+    - ''
+    - '<#DCE3EE>A collectible saved in this hunt.'
+    - ''
+    - '<#7FFFE1><bold>LOCATION & ORDER</bold>'
+    - '<#606A7B>│ <#A8B7C7>World: <#DCE3EE><world>'
+    - '<#606A7B>│ <#A8B7C7>Position: <#DCE3EE><position>'
+    - '<#606A7B>│ <#A8B7C7>Order: <#FFE49A>#<order>'
+    - ''
+    - '<#FFE49A><bold>APPEARANCE & EFFECTS</bold>'
+    - '<#606A7B>│ <#A8B7C7>Template: <#DCE3EE><template>'
+    - '<#606A7B>│ <#A8B7C7>Style: <#DCE3EE><style>'
+    - '<#606A7B>│ <#A8B7C7>Nearby: <#DCE3EE><idle>'
+    - '<#606A7B>│ <#A8B7C7>Discovery: <#DCE3EE><discovery>'
+    - ''
+    - '<#7FFFE1><bold>COLLECTION CLUE</bold>'
+    - '<#DCE3EE><hint-source>'
+    - ''
+    - '<#7FFFE1>Inspect and edit this egg <#A8B7C7>›'
+
+  # Description for reward card. Keep the named placeholders intact.
+  reward-card:
+    - ''
+
+  # Description for board. Keep the named placeholders intact.
+  board:
+    - ''
+    - '<#A8B7C7>Hunt  <#DCE3EE><hunt>'
+    - ''
+    - '<#FFE49A>View rankings <#A8B7C7>›'
+
+  # Description for record fastest. Keep the named placeholders intact.
+  record-fastest:
+    - ''
+    - '<#FFE49A><score> seconds'
+    - '<#A8B7C7>Fastest completed attempt.'
+
+  # Description for record count. Keep the named placeholders intact.
+  record-count:
+    - ''
+    - '<#FFE49A><score> eggs found'
+    - '<#A8B7C7>Recorded discoveries.'
+
+  # Description for back. Keep the named placeholders intact.
+  back: []
+
+  # Description for previous. Keep the named placeholders intact.
+  previous: []
+
+  # Description for next. Keep the named placeholders intact.
+  next: []
+
+  # Description for first page. Keep the named placeholders intact.
+  first-page: []
+
+  # Description for last page. Keep the named placeholders intact.
+  last-page: []
+
+  # Description for page. Keep the named placeholders intact.
+  page:
+    - ''
+    - '<#A8B7C7>Showing page <#FFE49A><page><#A8B7C7> of <#FFE49A><pages>'
+    - '<#A8B7C7>Total: <#DCE3EE><count> <kind>'
+
+  # Description for empty. Keep the named placeholders intact.
+  empty:
+    - ''
+    - '<#A8B7C7>Nothing to show here yet.'
+
+  # Description for no hints. Keep the named placeholders intact.
+  no-hints:
+    - ''
+    - '<#A8B7C7>Text hints are off for this hunt.'
+
+  # Description for preferences. Keep the named placeholders intact.
+  preferences:
+    - ''
+    - '<#DCE3EE>Choose the effects and feedback'
+    - '<#DCE3EE>you see while hunting.'
+    - ''
+    - '<#7FFFE1>Personalize <#A8B7C7>›'
+
+  # Description for pending. Keep the named placeholders intact.
+  pending:
+    - ''
+    - '<#DCE3EE>Your saved item rewards are here.'
+    - '<#DCE3EE>Make room before collecting them.'
+    - ''
+    - '<#FFE49A>Collect rewards <#A8B7C7>›'
+
+  # Description for leaderboard. Keep the named placeholders intact.
+  leaderboard:
+    - ''
+    - '<#DCE3EE>Compare discoveries and'
+    - '<#DCE3EE>the fastest completion times.'
+    - ''
+    - '<#FFE49A>View rankings <#A8B7C7>›'
+
+  # Description for start. Keep the named placeholders intact.
+  start:
+    - ''
+    - '<#DCE3EE>Begin or retry this hunt.'
+    - ''
+    - '<#7FFFE1>Start hunting <#A8B7C7>›'
+
+  # Description for hint. Keep the named placeholders intact.
+  hint:
+    - ''
+    - '<#DCE3EE>Reveal a clue for an unfound egg.'
+    - ''
+    - '<#7FFFE1>Request a clue <#A8B7C7>›'
+
+  # Description for rewards. Keep the named placeholders intact.
+  rewards:
+    - ''
+    - '<#DCE3EE>View rewards, earned milestones'
+    - '<#DCE3EE>and your next unlock.'
+    - ''
+    - '<#FFE49A>Browse rewards <#A8B7C7>›'
+
+  # Description for leave. Keep the named placeholders intact.
+  leave:
+    - ''
+    - '<#DCE3EE>End your current attempt.'
+    - '<#DCE3EE>You can review this before leaving.'
+    - ''
+    - '<#FF7777>Review leaving <#A8B7C7>›'
+
+  # Description for confirm. Keep the named placeholders intact.
+  confirm:
+    - ''
+    - '<#DCE3EE>Apply the action you selected.'
+    - ''
+    - '<#FF7777>Confirm action <#A8B7C7>›'
+
+  # Description for cancel. Keep the named placeholders intact.
+  cancel:
+    - ''
+    - '<#DCE3EE>Return to the previous screen.'
+    - ''
+    - '<#7FFFE1>Go back <#A8B7C7>›'
+
+  # Description for create hunt. Keep the named placeholders intact.
+  create-hunt:
+    - ''
+    - '<#DCE3EE>Give your new hunt an ID and name.'
+    - '<#DCE3EE>You will enter them in chat.'
+    - ''
+    - '<#7FFFE1>Create a hunt <#A8B7C7>›'
+
+  # Description for templates. Keep the named placeholders intact.
+  templates:
+    - ''
+    - '<#DCE3EE>Choose an egg appearance'
+    - '<#DCE3EE>and receive a placement item.'
+    - ''
+    - '<#7FFFE1>Choose a template <#A8B7C7>›'
+
+  # Description for placements. Keep the named placeholders intact.
+  placements:
+    - ''
+    - '<#DCE3EE>Browse placed eggs, move them'
+    - '<#DCE3EE>or edit their hints and order.'
+    - ''
+    - '<#7FFFE1>Browse placements <#A8B7C7>›'
+
+  # Description for move. Keep the named placeholders intact.
+  move:
+    - ''
+    - '<#DCE3EE>Move this egg to where you stand.'
+    - '<#DCE3EE>Its discovery history is preserved.'
+    - ''
+    - '<#7FFFE1>Move here <#A8B7C7>›'
+
+  # Description for copy. Keep the named placeholders intact.
+  copy:
+    - ''
+    - '<#DCE3EE>Place a new copy where you stand.'
+    - '<#DCE3EE>The original egg stays in place.'
+    - ''
+    - '<#7FFFE1>Duplicate here <#A8B7C7>›'
+
+  # Description for edit hint. Keep the named placeholders intact.
+  edit-hint:
+    - ''
+    - '<#DCE3EE>Write a clue for this egg in chat.'
+    - ''
+    - '<#7FFFE1>Write a clue <#A8B7C7>›'
+
+  # Description for edit order. Keep the named placeholders intact.
+  edit-order:
+    - ''
+    - '<#DCE3EE>Set this egg’s position in the hunt.'
+    - '<#DCE3EE>Enter a number starting at 0.'
+    - ''
+    - '<#7FFFE1>Change order <#A8B7C7>›'
+
+  # Description for remove. Keep the named placeholders intact.
+  remove:
+    - ''
+    - '<#DCE3EE>Remove this placed egg.'
+    - '<#DCE3EE>Confirmation is required.'
+    - ''
+    - '<#FF7777>Review removal <#A8B7C7>›'
+
+  # Description for reset attempts. Keep the named placeholders intact.
+  reset-attempts:
+    - ''
+    - '<#DCE3EE>Start fresh attempts without losing earned discoveries or reward rights.'
+    - ''
+    - '<#FF7777>Review reset <#A8B7C7>›'
+
+  # Description for delete hunt. Keep the named placeholders intact.
+  delete-hunt:
+    - ''
+    - '<#DCE3EE>Only empty, unreferenced hunts'
+    - '<#DCE3EE>can be deleted.'
+    - ''
+    - '<#FF7777>Review deletion <#A8B7C7>›'
+
+  # Description for screen hunts. Keep the named placeholders intact.
+  screen-hunts:
+    - ''
+    - '<#A8B7C7>CHOOSE YOUR HUNT'
+    - '<#DCE3EE>Explore a collection and track your discoveries.'
+    - ''
+    - '<#A8B7C7>Page <page> of <pages> <#606A7B>· <#A8B7C7><count> entries'
+
+  # Description for screen hunt. Keep the named placeholders intact.
+  screen-hunt:
+    - ''
+    - '<#A8B7C7>YOUR HUNT'
+    - '<#DCE3EE>Progress, useful actions and undiscovered eggs.'
+    - ''
+    - '<#A8B7C7>Page <page> of <pages> <#606A7B>· <#A8B7C7><count> entries'
+
+  # Description for screen preferences. Keep the named placeholders intact.
+  screen-preferences:
+    - ''
+    - '<#A8B7C7>YOUR EXPERIENCE'
+    - '<#DCE3EE>Tune the effects and feedback you receive.'
+    - ''
+    - '<#A8B7C7>Page <page> of <pages> <#606A7B>· <#A8B7C7><count> entries'
+
+  # Description for screen pending. Keep the named placeholders intact.
+  screen-pending:
+    - ''
+    - '<#A8B7C7>READY TO COLLECT'
+    - '<#DCE3EE>Item rewards that did not fit in your inventory.'
+    - ''
+    - '<#A8B7C7>Page <page> of <pages> <#606A7B>· <#A8B7C7><count> entries'
+
+  # Description for screen leaderboard. Keep the named placeholders intact.
+  screen-leaderboard:
+    - ''
+    - '<#A8B7C7>THE LEADERBOARDS'
+    - '<#DCE3EE>Discoveries, completion times and event rankings.'
+    - ''
+    - '<#A8B7C7>Page <page> of <pages> <#606A7B>· <#A8B7C7><count> entries'
+
+  # Description for screen admin. Keep the named placeholders intact.
+  screen-admin:
+    - ''
+    - '<#A8B7C7>HUNT WORKSPACE'
+    - '<#DCE3EE>Create a collection or edit an existing hunt.'
+    - ''
+    - '<#A8B7C7>Page <page> of <pages> <#606A7B>· <#A8B7C7><count> entries'
+
+  # Description for screen admin hunt. Keep the named placeholders intact.
+  screen-admin-hunt:
+    - ''
+    - '<#A8B7C7>HUNT SETTINGS'
+    - '<#DCE3EE>Manage the rules and tools for this hunt.'
+    - ''
+    - '<#A8B7C7>Page <page> of <pages> <#606A7B>· <#A8B7C7><count> entries'
+
+  # Description for screen templates. Keep the named placeholders intact.
+  screen-templates:
+    - ''
+    - '<#A8B7C7>EGG APPEARANCES'
+    - '<#DCE3EE>Find an appearance and receive placement eggs.'
+    - ''
+    - '<#A8B7C7>Page <page> of <pages> <#606A7B>· <#A8B7C7><count> entries'
+
+  # Description for screen placements. Keep the named placeholders intact.
+  screen-placements:
+    - ''
+    - '<#A8B7C7>PLACED EGGS'
+    - '<#DCE3EE>Inspect the placements registered in this hunt.'
+    - ''
+    - '<#A8B7C7>Page <page> of <pages> <#606A7B>· <#A8B7C7><count> entries'
+
+  # Description for screen placement. Keep the named placeholders intact.
+  screen-placement:
+    - ''
+    - '<#A8B7C7>EGG TOOLS'
+    - '<#DCE3EE>Move, duplicate or customize this placement.'
+    - ''
+    - '<#A8B7C7>Page <page> of <pages> <#606A7B>· <#A8B7C7><count> entries'
+
+  # Description for screen rewards. Keep the named placeholders intact.
+  screen-rewards:
+    - ''
+    - '<#A8B7C7>WHAT YOU CAN EARN'
+    - '<#DCE3EE>Requirements, guaranteed rewards and bonuses.'
+    - ''
+    - '<#A8B7C7>Page <page> of <pages> <#606A7B>· <#A8B7C7><count> entries'
+
+  # Description for screen confirm. Keep the named placeholders intact.
+  screen-confirm:
+    - ''
+    - '<#A8B7C7>REVIEW YOUR ACTION'
+    - '<#DCE3EE>Confirm your choice or return to the previous menu.'
+    - ''
+    - '<#A8B7C7>Page <page> of <pages> <#606A7B>· <#A8B7C7><count> entries'
+
+  # Reward template. Dynamic placeholders are inserted as plain text.
+  reward-template:
+    - '<#DCE3EE>Applies to <#FFFFFF><template> <#DCE3EE>eggs.'
+
+  # Reward guaranteed. Dynamic placeholders are inserted as plain text.
+  reward-guaranteed:
+    - ''
+    - '<#FFE49A><bold>YOU RECEIVE</bold>'
+
+  # Reward pool. Dynamic placeholders are inserted as plain text.
+  reward-pool:
+    - ''
+    - '<#FFE49A><bold>ONE RANDOM BONUS</bold>'
+    - '<#DCE3EE>One of these bundles is selected:'
+
+  # Reward chance. Dynamic placeholders are inserted as plain text.
+  reward-chance:
+    - ''
+    - '<#FFFFFF><chance>% <#A8B7C7>chance'
+
+  # Reward footer. Dynamic placeholders are inserted as plain text.
+  reward-footer:
+    - ''
+    - '<#A8B7C7>Granted automatically when earned.'
+
+  # Reward none. Dynamic placeholders are inserted as plain text.
+  reward-none:
+    - ''
+    - '<#A8B7C7>No reward actions are configured.'
+
+  # Reward item. Dynamic placeholders are inserted as plain text.
+  reward-item:
+    - '<#A8B7C7>│ <#FFFFFF><amount>× <detail>'
+
+  # Reward xp. Dynamic placeholders are inserted as plain text.
+  reward-xp:
+    - '<#A8B7C7>│ <#7FFFE1>+<amount> <#FFFFFF>experience points'
+
+  # Reward money. Dynamic placeholders are inserted as plain text.
+  reward-money:
+    - '<#A8B7C7>│ <#FFE49A>+<amount> <#FFFFFF>to your balance'
+
+  # Reward command. Dynamic placeholders are inserted as plain text.
+  reward-command:
+    - '<#A8B7C7>│ <#FFFFFF>Special server reward'
+
+  # Reward player_command. Dynamic placeholders are inserted as plain text.
+  reward-player_command:
+    - '<#A8B7C7>│ <#FFFFFF>Player command reward'
+
+  # Reward message. Dynamic placeholders are inserted as plain text.
+  reward-message:
+    - '<#A8B7C7>│ <#FFFFFF>A personal message'
+
+  # Reward message preview. Dynamic placeholders are inserted as plain text.
+  reward-message-preview:
+    - '<#A8B7C7>  “<text>”'
+
+  # Reward broadcast. Dynamic placeholders are inserted as plain text.
+  reward-broadcast:
+    - '<#A8B7C7>│ <#FFFFFF>A server-wide announcement'
+
+  # Reward title. Dynamic placeholders are inserted as plain text.
+  reward-title:
+    - '<#A8B7C7>│ <#FFFFFF>An on-screen celebration'
+
+  # Reward actionbar. Dynamic placeholders are inserted as plain text.
+  reward-actionbar:
+    - '<#A8B7C7>│ <#FFFFFF>An action-bar message'
+
+  # Reward sound. Dynamic placeholders are inserted as plain text.
+  reward-sound:
+    - '<#A8B7C7>│ <#FFFFFF>A celebratory sound'
+
+  # Reward particle. Dynamic placeholders are inserted as plain text.
+  reward-particle:
+    - '<#A8B7C7>│ <#FFFFFF>A particle effect'
+
+  # Reward firework. Dynamic placeholders are inserted as plain text.
+  reward-firework:
+    - '<#A8B7C7>│ <#FFFFFF>A firework celebration'
+
+  # Requirement first_find. Dynamic placeholders are inserted as plain text.
+  requirement-first_find:
+    - '<#DCE3EE>Discover your first egg in this hunt.'
+
+  # Requirement egg_found. Dynamic placeholders are inserted as plain text.
+  requirement-egg_found:
+    - '<#DCE3EE>Discover an egg for the first time'
+    - '<#DCE3EE>during this reward period.'
+
+  # Requirement count. Dynamic placeholders are inserted as plain text.
+  requirement-count:
+    - '<#DCE3EE>Collect <#FFFFFF><threshold> eggs <#DCE3EE>in this hunt.'
+
+  # Requirement percent. Dynamic placeholders are inserted as plain text.
+  requirement-percent:
+    - '<#DCE3EE>Discover <#FFFFFF><threshold>% <#DCE3EE>of the eggs in this hunt.'
+
+  # Requirement every. Dynamic placeholders are inserted as plain text.
+  requirement-every:
+    - '<#DCE3EE>Earn this for every <#FFFFFF><threshold> eggs <#DCE3EE>collected.'
+
+  # Requirement type_complete. Dynamic placeholders are inserted as plain text.
+  requirement-type_complete:
+    - '<#DCE3EE>Find every egg of the same template.'
+
+  # Requirement hunt_complete. Dynamic placeholders are inserted as plain text.
+  requirement-hunt_complete:
+    - '<#DCE3EE>Complete the entire hunt.'
+
+  # Requirement placement. Dynamic placeholders are inserted as plain text.
+  requirement-placement:
+    - '<#DCE3EE>Finish this hunt in <#FFE49A>place #<threshold><#DCE3EE>.'
+
+  # Requirement personal_best. Dynamic placeholders are inserted as plain text.
+  requirement-personal_best:
+    - '<#DCE3EE>Beat your personal completion record.'
+
+  # Requirement server_best. Dynamic placeholders are inserted as plain text.
+  requirement-server_best:
+    - '<#DCE3EE>Set a new server completion record.'
+
+  # Requirement event_rank. Dynamic placeholders are inserted as plain text.
+  requirement-event_rank:
+    - '<#DCE3EE>Reach <#FFE49A>rank #<threshold> <#DCE3EE>when the event ends.'
+
+  # Reward earned. Claim status uses durable rights, not inferred delivery.
+  reward-earned:
+    - ''
+    - '<#55FF55><bold>✔ Earned</bold>'
+
+  # Reward earned repeat. Claim status uses durable rights, not inferred delivery.
+  reward-earned-repeat:
+    - ''
+    - '<#55FF55><bold>✔ Earned <times>×</bold>'
+
+  # Reward unearned. Claim status uses durable rights, not inferred delivery.
+  reward-unearned:
+    - ''
+    - '<#FFAA00><bold>◇ Not Earned</bold>'
+
+  # Reward progress. Claim status uses durable rights, not inferred delivery.
+  reward-progress:
+    - ''
+    - '<#7FFFE1><bold>YOUR PROGRESS</bold>'
+    - '<#7FFFE1><bold><filled></bold><#606A7B><bold><remaining></bold> <#FFFFFF><percent>%'
+    - '<#DCE3EE><found> / <total> eggs <#A8B7C7>· <#FFE49A><left> left'
+
+  # Reward progress reached. Claim status uses durable rights, not inferred delivery.
+  reward-progress-reached:
+    - '<#A8B7C7>This discovery target has been reached.'
+
+  # Reward no more. Claim status uses durable rights, not inferred delivery.
+  reward-no-more:
+    - ''
+    - '<#55FF55>No further rewards of this type remain'
+    - '<#55FF55>in this hunt for the current period.'
+
+  # Reward no eggs. Claim status uses durable rights, not inferred delivery.
+  reward-no-eggs:
+    - ''
+    - '<#FFAA00>No matching eggs have been placed yet.'
+
+  # Reward next template. Claim status uses durable rights, not inferred delivery.
+  reward-next-template:
+    - ''
+    - '<#DCE3EE>Next egg type: <#FFE49A><template>'
+
+  # Reward rank missed. Claim status uses durable rights, not inferred delivery.
+  reward-rank-missed:
+    - ''
+    - '<#FFAA00>This finish rank was not earned.'
+    - '<#DCE3EE>Try again in the next reward period.'
+
+  # Reward record target. Claim status uses durable rights, not inferred delivery.
+  reward-record-target:
+    - ''
+    - '<#7FFFE1><bold>NEXT RECORD TARGET</bold>'
+    - '<#DCE3EE>Complete the hunt in under <#FFE49A><time>s<#DCE3EE>.'
+
+  # Reward event unscheduled. Claim status uses durable rights, not inferred delivery.
+  reward-event-unscheduled:
+    - ''
+    - '<#FFAA00>No event end has been configured.'
+
+  # Reward event waiting. Claim status uses durable rights, not inferred delivery.
+  reward-event-waiting:
+    - ''
+    - '<#7FFFE1><bold>EVENT ENDS IN</bold>'
+    - '<#FFE49A><hours>h <minutes>m'
+    - '<#DCE3EE>Rewards follow the final event rankings.'
+
+  # Reward event ended. Claim status uses durable rights, not inferred delivery.
+  reward-event-ended:
+    - ''
+    - '<#A8B7C7>The event has ended.'
+    - '<#DCE3EE>No reward claim is recorded for this rank.'
+
+  # Preference state on. Refreshed in place only after a successful save.
+  preference-state-on:
+    - ''
+    - '<#76F5A4>● Enabled'
+
+  # Preference state off. Refreshed in place only after a successful save.
+  preference-state-off:
+    - ''
+    - '<#FF7777>● Disabled'
+
+  # Preference footer. Refreshed in place only after a successful save.
+  preference-footer:
+    - ''
+    - '<#7FFFE1>Click to switch <#A8B7C7>›'
+
+  # Description for collection view.
+  collection-view:
+    - ''
+    - '<#DCE3EE>See every egg in this hunt'
+    - '<#DCE3EE>and which ones you have found.'
+    - ''
+    - '<#7FFFE1>Browse eggs <#A8B7C7>›'
+
+  # Description for hunt rules.
+  hunt-rules:
+    - ''
+    - '<#DCE3EE>Availability, collection order,'
+    - '<#DCE3EE>timers and reward periods.'
+    - ''
+    - '<#7FFFE1>Configure rules <#A8B7C7>›'
+
+  # Description for hunt feedback.
+  hunt-feedback:
+    - ''
+    - '<#DCE3EE>Hints, progress displays,'
+    - '<#DCE3EE>egg visibility and protection.'
+    - ''
+    - '<#7FFFE1>Configure feedback <#A8B7C7>›'
+
+  # Description for hunt recovery.
+  hunt-recovery:
+    - ''
+    - '<#DCE3EE>Reset attempts or remove'
+    - '<#DCE3EE>this hunt.'
+    - ''
+    - '<#FF7777>Review actions <#A8B7C7>›'
+
+  # Description for placements empty.
+  placements-empty:
+    - ''
+    - '<#DCE3EE>No eggs have been placed yet.'
+    - ''
+    - '<#7FFFE1>Choose a template to begin <#A8B7C7>›'
+
+  # Description for repeat.
+  repeat:
+    - ''
+    - '<#DCE3EE>Choose when this hunt’s rewards'
+    - '<#DCE3EE>can be earned again.'
+    - ''
+    - '<#FFE49A>● <value>'
+    - ''
+
+  # Description for collection.
+  collection:
+    - ''
+    - '<#DCE3EE>Personal: each player finds every egg.'
+    - '<#DCE3EE>Shared: only the first player gets it.'
+    - ''
+    - '<#FFE49A>● <value>'
+    - ''
+    - '<#7FFFE1>Click to cycle <#A8B7C7>›'
+
+  # Description for setting enabled.
+  setting-enabled:
+    - ''
+    - '<#DCE3EE>Allow players to take part'
+    - '<#DCE3EE>in this hunt.'
+
+  # Description for setting ordered.
+  setting-ordered:
+    - ''
+    - '<#DCE3EE>Enable to follow egg numbers. Disable to collect any egg first.'
+
+  # Description for setting timed enabled.
+  setting-timed-enabled:
+    - ''
+    - '<#DCE3EE>Challenge players to finish'
+    - '<#DCE3EE>before the time limit expires.'
+
+  # Description for setting timed continue offline.
+  setting-timed-continue-offline:
+    - ''
+    - '<#DCE3EE>Keep the timer running'
+    - '<#DCE3EE>while a player is offline.'
+    - '<#DCE3EE>Requires a timed hunt.'
+
+  # Description for setting hide collected.
+  setting-hide-collected:
+    - ''
+    - '<#DCE3EE>Hide collected eggs from'
+    - '<#DCE3EE>players who have found them.'
+
+  # Description for setting boss bar.
+  setting-boss-bar:
+    - ''
+    - '<#DCE3EE>Show hunt progress in a bar'
+    - '<#DCE3EE>at the top of the screen.'
+
+  # Description for setting protect.
+  setting-protect:
+    - ''
+    - '<#DCE3EE>Protect placed eggs from'
+    - '<#DCE3EE>ordinary world damage.'
+
+  # Description for setting hints enabled.
+  setting-hints-enabled:
+    - ''
+    - '<#DCE3EE>Let players request text clues'
+    - '<#DCE3EE>for eggs they have not found.'
+
+  # Description for setting hints hot cold.
+  setting-hints-hot-cold:
+    - ''
+    - '<#DCE3EE>Show hot-and-cold feedback'
+    - '<#DCE3EE>as players approach an egg.'
+
+  # Explains the grouped timing controls accessible from Hunt Rules.
+  hunt-time:
+    - ''
+    - '<#DCE3EE>Set the hunt timer and choose'
+    - '<#DCE3EE>whether it runs while offline.'
+    - ''
+    - '<#7FFFE1>Configure timing <#A8B7C7>›'
+
+  # Explains the score scope and next step for board-global.
+  board-global:
+    - ''
+    - '<#DCE3EE>Every hunt on the server'
+    - '<#DCE3EE>contributes to one score.'
+    - ''
+    - '<#FFD166>➜ ALL HUNTS, ALL TIME'
+    - '<#DCE3EE>Discoveries from Easter, Global'
+    - '<#DCE3EE>and every other hunt are added.'
+    - ''
+    - '<#DCE3EE>Example: 10 Easter + 5 Global'
+    - '<#DCE3EE>means a server score of 15.'
+    - ''
+    - '<#FFD166>View server totals ›'
+
+  # Explains the score scope and next step for board-hunt.
+  board-hunt:
+    - ''
+    - '<#DCE3EE>Compare players in one hunt'
+    - '<#DCE3EE>without mixing in other hunts.'
+    - ''
+    - '<#6EF2B3>➜ ONE HUNT, ALL TIME'
+    - '<#DCE3EE>Pick Easter to see Easter eggs.'
+    - '<#DCE3EE>Global discoveries stay separate.'
+    - ''
+    - '<#DCE3EE>Keeps totals across that hunt’s'
+    - '<#DCE3EE>daily and weekly reward resets.'
+    - ''
+    - '<#6EF2B3>Choose a hunt ›'
+
+  # Explains the score scope and next step for board-cycle.
+  board-cycle:
+    - ''
+    - '<#DCE3EE>Compare a hunt’s discoveries'
+    - '<#DCE3EE>since its latest reward reset.'
+    - ''
+    - '<#C49BFF>➜ ONE HUNT, CURRENT RESET'
+    - '<#DCE3EE>Daily hunt: today’s finds.'
+    - '<#DCE3EE>Weekly hunt: this week’s finds.'
+    - ''
+    - '<#DCE3EE>A one-time hunt never resets,'
+    - '<#DCE3EE>so all its discoveries count.'
+    - ''
+    - '<#C49BFF>Choose a hunt ›'
+
+  # Explains the score scope and next step for board-fastest.
+  board-fastest:
+    - ''
+    - '<#DCE3EE>Compare the quickest players'
+    - '<#DCE3EE>to finish a timed hunt.'
+    - ''
+    - '<#69CFFF>➜ COMPLETE RUNS ONLY'
+    - '<#DCE3EE>A shorter completion time'
+    - '<#DCE3EE>earns a higher position.'
+    - ''
+    - '<#DCE3EE>Choose a timed hunt to see'
+    - '<#DCE3EE>its best recorded finishes.'
+    - ''
+    - '<#69CFFF>Compare finish times ›'
+
+  # Hunt card for one category; category is inserted as plain text.
+  board-hunt-choice:
+    - ''
+    - '<#A8B7C7><category>'
+    - ''
+    - '<#7FFFE1>View this hunt <#A8B7C7>›'
+
+  # Noninteractive guide in the bottom-center; the return arrow stays on the bottom-left.
+  ranking-info:
+    - ''
+    - '<#DCE3EE>Which score do you want to see?'
+    - ''
+    - '<#FFD166>◆ Server Total'
+    - '<#A8B7C7>Every hunt added together.'
+    - ''
+    - '<#6EF2B3>◆ By Hunt'
+    - '<#A8B7C7>One hunt, lifetime discoveries.'
+    - ''
+    - '<#C49BFF>◆ Since Last Reset'
+    - '<#A8B7C7>One hunt’s newest reward period.'
+    - ''
+    - '<#69CFFF>◆ Fastest Finish'
+    - '<#A8B7C7>Shortest completed timed runs.'
+    - ''
+    - '<#DCE3EE>Pick a card, then a hunt.'
+    - '<#A8B7C7>Server Total needs no hunt choice.'
+
+  # Free-exploration progress has no attempt clock or manual start/leave behavior.
+  progress-open:
+    - ''
+    - '<#A8B7C7><found> / <total> eggs found'
+    - '<#7FFFE1><bold><filled><#606A7B><remaining></bold> <#FFFFFF><percent>%'
+    - ''
+    - '<#A8B7C7>Explore and collect at any time.'
+
+  # Explains the selected once reward policy; reset values use the hunt timezone.
+  repeat-detail-once:
+    - '<#A8B7C7>Rewards can be earned once.'
+    - '<#A8B7C7>This period does not reset.'
+
+  # Explains the selected daily reward policy; reset values use the hunt timezone.
+  repeat-detail-daily:
+    - '<#A8B7C7>A fresh reward period begins'
+    - '<#A8B7C7>each day at <reset-time>.'
+
+  # Explains the selected weekly reward policy; reset values use the hunt timezone.
+  repeat-detail-weekly:
+    - '<#A8B7C7>A fresh reward period begins'
+    - '<#A8B7C7>each <reset-day> at <reset-time>.'
+
+  # Explains the selected cooldown reward policy; reset values use the hunt timezone.
+  repeat-detail-cooldown:
+    - '<#A8B7C7>After completing the hunt, wait'
+    - '<#A8B7C7><cooldown> to earn rewards again.'
+
+  # Description for repeat-footer.
+  repeat-footer:
+    - ''
+    - '<#7FFFE1>Choose the next policy <#A8B7C7>›'
+
+  # Dashboard icon-copy instruction; only displayed to administrators with setting permission.
+  hunt-icon-drop:
+    - ''
+    - '<#7FFFE1>Drag an item onto this icon to use its appearance. Your item stays yours.'
+
+  # Dashboard entry for editing individual clues.
+  egg-hints:
+    - ''
+    - '<#DCE3EE>Choose a hidden egg, then write its clue in chat.'
+    - ''
+    - '<#7FFFE1>Choose an egg <#A8B7C7>›'
+
+  # Dashboard entry for editing collection order.
+  egg-order:
+    - ''
+    - '<#DCE3EE>Choose an egg and decide where it belongs in the collection trail.'
+    - ''
+    - '<#FFE49A>Arrange the trail <#A8B7C7>›'
+
+  # Egg card in the clue-selection screen; the hint placeholder is inserted as plain text.
+  hint-choice:
+    - ''
+    - '<#7FFFE1><bold>CURRENT CLUE</bold>'
+    - '<#DCE3EE><hint>'
+    - ''
+    - '<#606A7B>│ <#A8B7C7>World: <#DCE3EE><world>'
+    - '<#606A7B>│ <#A8B7C7>Order: <#FFE49A>#<order>'
+    - ''
+    - '<#7FFFE1>Write a new clue <#A8B7C7>›'
+
+  # Egg card in the order-selection screen.
+  order-choice:
+    - ''
+    - '<#FFE49A><bold>COLLECTION TRAIL</bold>'
+    - '<#606A7B>│ <#A8B7C7>Order: <#FFE49A>#<order>'
+    - '<#606A7B>│ <#A8B7C7>World: <#DCE3EE><world>'
+    - '<#606A7B>│ <#A8B7C7>Position: <#DCE3EE><position>'
+    - ''
+    - '<#FFE49A>Set collection order <#A8B7C7>›'
+
+  # Rich page information used by the Hunt Editor; counts include all registered hunts.
+  page-admin:
+    - ''
+    - '<#7FFFE1><bold>YOUR HUNT COLLECTION</bold>'
+    - '<#DCE3EE>A place for every trail, season and new idea.'
+    - ''
+    - '<#606A7B>│ <#A8B7C7>Hunts: <#FFE49A><count>'
+    - '<#606A7B>│ <#A8B7C7>Showing: <#DCE3EE><first>–<last>'
+    - '<#606A7B>│ <#A8B7C7>Page: <#DCE3EE><page> / <pages>'
+    - ''
+    - '<#A8B7C7>Open a hunt to shape its eggs, clues and rewards.'
+
+  # Collection Order header when eggs may be discovered freely; click requires admin.set.
+  order-policy-free:
+    - ''
+    - '<#76F5A4>● Any order'
+    - ''
+    - '<#DCE3EE>Players can discover any egg first. Numbers only arrange the list.'
+    - ''
+    - '<#7FFFE1>Require numbered order <#A8B7C7>›'
+
+  # Collection Order header when collection must follow placement numbers.
+  order-policy-required:
+    - ''
+    - '<#FFE49A>● Numbered order'
+    - ''
+    - '<#DCE3EE>Players must follow the egg numbers, starting with the lowest.'
+    - ''
+    - '<#7FFFE1>Allow any order <#A8B7C7>›'

@@ -1,0 +1,64 @@
+enabled: true
+groups:
+  build-event:
+    find:
+      trigger: 'EGG_FOUND'
+      actions:
+        - type: 'COMMAND'
+          value: 'voucher give eastereggsoctober 1 %player%'
+        - type: 'COMMAND'
+          value: 'cmi broadcast &b/BuildEggs > &6%player% &ediscovered a Build Event Egg!'
+    complete:
+      trigger: 'HUNT_COMPLETE'
+      actions:
+        - type: 'COMMAND'
+          value: 'tokens give %player% 500'
+        - type: 'COMMAND'
+          value: 'shards give %player% 10'
+        - type: 'COMMAND'
+          value: 'shards give %player% 10'
+        - type: 'COMMAND'
+          value: 'shards give %player% 10'          
+        - type: 'COMMAND'
+          value: 'spawnershards give %player% 3' 
+        - type: 'COMMAND'
+          value: 'spawnershards give %player% 3' 
+        - type: 'COMMAND'
+          value: 'spawnershards give %player% 3'           
+        - type: 'COMMAND'
+          value: 'souls give %player% 250'
+        - type: 'COMMAND'
+          value: 'voucher give luckyblock 1 %player%'
+        - type: 'MONEY'
+          amount: 2500
+        - type: 'COMMAND'
+          value: 'ss give %player% 1'
+        - type: 'BROADCAST'
+          value: '<gold>%player%</gold> <yellow>found</yellow> <#FF8C00><bold>ALL</bold></#FF8C00> <yellow>Build Event Eggs!</yellow>'
+  eastereggs:
+    find:
+      trigger: 'EGG_FOUND'
+      actions:
+        - type: 'COMMAND'
+          value: 'voucher give eastereggs 1 %player%'
+        - type: 'COMMAND'
+          value: 'cmi broadcast &b/Eggs > &6%player% &ediscovered an Easter Egg!'        
+    complete:
+      trigger: 'HUNT_COMPLETE'
+      actions:
+        - type: 'COMMAND'
+          value: 'tokens give %player% 2500'
+        - type: 'COMMAND'
+          value: 'souls give %player% 1000'
+        - type: 'COMMAND'
+          value: 'voucher give luckyblock 10 %player%'
+        - type: 'COMMAND'
+          value: 'cratekey give %player spawner 1'        
+        - type: 'COMMAND'
+          value: 'cratekey give %player infinity 1'          
+        - type: 'MONEY'
+          amount: 25000
+        - type: 'COMMAND'
+          value: 'ss give %player% 10'
+        - type: 'BROADCAST'
+          value: '<gold>%player%</gold> <yellow>found</yellow> <#FF8C00><bold>ALL</bold></#FF8C00> <yellow>Easter Eggs!</yellow>'

@@ -1,0 +1,958 @@
+# # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
+#                                                                             #
+#                                   Messages                                  #
+#                                                                             #
+#        https://docs.despical.dev/easter-eggs/configuration/messages/        #
+#                                                                             #
+#    Customize chat messages, help panels, buttons and hover text.            #
+#    Use menus.yml for inventory labels and titles.                           #
+#                                                                             #
+#    Choose a language in config.yml and edit languages/<code>.yml to         #
+#    customize it. Custom text here takes priority; unchanged defaults        #
+#    follow the selected language.                                            #
+#                                                                             #
+#    Each message accepts a string or a list of strings. Empty text or []     #
+#    disables it; missing keys inherit the bundled defaults.                  #
+#                                                                             #
+#    Style text with MiniMessage: <bold>text</bold>,                          #
+#    <#B8C2D4>text</#B8C2D4> and <newline>. Keep named placeholders           #
+#    such as <hunt>, <found> and <reason> unchanged. Double apostrophes       #
+#    inside single-quoted YAML strings.                                       #
+#                                                                             #
+#    Apply your changes with /eggs admin reload.                              #
+#                                                                             #
+# # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
+
+# Shared panel line, matching the MazeEngine chat style. Keep the strikethrough spaces intact.
+# Set to an empty string to hide separator lines without disabling panel bodies.
+panel-separator: ''
+
+# Shown for loading. Empty text disables this message.
+loading: '<#B8C2D4>Your hunt data is loading. Please try again shortly.</#B8C2D4>'
+
+# Error body. <reason> is unparsed text and wraps into readable panel lines without executing tags.
+error: '<#B8C2D4><reason></#B8C2D4>'
+
+# Shown for no-permission. Empty text disables this message.
+no-permission: '<#B8C2D4>You do not have permission to do that.</#B8C2D4>'
+
+# Shown for player-only. Empty text disables this message.
+player-only: '<#B8C2D4>This action requires a player.</#B8C2D4>'
+
+# Shown when a command is missing an argument or has an invalid one. <usage> is the expected syntax.
+usage: '<#B8C2D4>Usage: <#DCE3EE><usage></#DCE3EE></#B8C2D4>'
+
+# Shown for unknown-hunt. Empty text disables this message.
+unknown-hunt: '<#B8C2D4>That hunt does not exist.</#B8C2D4>'
+
+# Shown for unknown-template. Empty text disables this message.
+unknown-template: '<#B8C2D4>That egg template does not exist.</#B8C2D4>'
+
+# Shown for unknown-particle. Empty text disables this message.
+unknown-particle: '<#B8C2D4>That particle preset does not exist.</#B8C2D4>'
+
+# Shown for inactive. Empty text disables this message.
+inactive: '<#B8C2D4>This hunt is currently closed.</#B8C2D4>'
+
+# Shown for requirements. Empty text disables this message.
+requirements: '<#B8C2D4>You do not meet this hunt''s entry requirements.</#B8C2D4>'
+
+# Shown for empty-hunt. Empty text disables this message.
+empty-hunt: '<#B8C2D4>This hunt has no eggs yet.</#B8C2D4>'
+
+# Shown for already-found. Empty text disables this message.
+already-found: '<#B8C2D4>You have already found this egg.</#B8C2D4>'
+
+# Shown for shared-taken. Empty text disables this message.
+shared-taken: '<#B8C2D4>Another hunter already collected this egg.</#B8C2D4>'
+
+# Shown for wrong-order. Empty text disables this message.
+wrong-order: '<#B8C2D4>Find the previous egg first.</#B8C2D4>'
+
+# Shown for start-required. Empty text disables this message.
+start-required: '<#B8C2D4>Start this timed hunt from the hunt menu first.</#B8C2D4>'
+
+# Successful attempt start. Values: <hunt>, <found>, <total>, <time>; contextual actions use <hunt_id>.
+started: '<#B8C2D4>Started <hunt>! Good luck.</#B8C2D4>'
+
+# Shown for left. Plain values: <hunt>.
+
+# Shown for completed-before. Empty text disables this message.
+completed-before:
+  - '<#B8C2D4>You have found every egg in this hunt.'
+  - '<#A8B7C7>Open your collection to review them.'
+
+# Repeat-policy waiting time. <time> is the remaining wait before a fresh reward period.
+cooldown: '<#B8C2D4>You can play again in <time>.</#B8C2D4>'
+
+# Discovery chat uses the shared panel frame. Values: <egg>, <found>, <total>.
+found: '<#B8C2D4>Found <egg>!</#B8C2D4> <#B8C2D4>(<found>/<total>)</#B8C2D4>'
+
+# Committed completion body. <hunt> is a display name; <time> is the formatted attempt time.
+complete: '<#B8C2D4>HUNT COMPLETE!</#B8C2D4> <#B8C2D4><hunt></#B8C2D4> <#B8C2D4>·</#B8C2D4> <#B8C2D4><time></#B8C2D4>'
+
+# Committed timeout, including expiry discovered after reconnecting. <hunt> is available.
+failed: '<#B8C2D4>Time is up for <hunt>. Start again when you are ready.</#B8C2D4>'
+
+# Requested text hint. <hint> is unparsed; never put an exact position/direction placeholder here.
+hint: '<#B8C2D4><hint></#B8C2D4>'
+
+# Requested-hint waiting time. <time> is the remaining duration.
+hint-cooldown: '<#B8C2D4>Your next hint will be ready in <time>.</#B8C2D4>'
+
+# Shown for no-hint. Empty text disables this message.
+no-hint: '<#B8C2D4>No hint is available for this hunt right now.</#B8C2D4>'
+
+# Qualitative nearby feedback, sent through the action bar rather than the chat-panel renderer.
+hot: '<#F5A97F>You feel very warm...</#F5A97F>'
+
+# Qualitative nearby feedback for the middle proximity band. No numeric distance is exposed.
+warm: '<#D5B877>You feel warm...</#D5B877>'
+
+# Qualitative nearby feedback for the outer proximity band. No direction arrow is exposed.
+cold: '<#91D7E3>You feel a little chilly...</#91D7E3>'
+
+# Item-inbox messages only. Normal reminders are omitted when there are no claimable items.
+pending:
+  # Non-urgent reminder. <count> is the current claimable item-row count. The panel adds an inbox button.
+  reminder: '<#B8C2D4>You still have <count> unclaimed item rewards.</#B8C2D4>'
+
+  # Deadline warning. <count> is the number of items inside the configured advance-warning window.
+  warning:
+    - '<#B8C2D4><count> item rewards expire soon.</#B8C2D4>'
+    - '<#B8C2D4>Claim them before their deadline.</#B8C2D4>'
+
+  # Expiry notice. <count> is the number of removed rows; offline expiry is announced after login.
+  expired: '<#B8C2D4><count> unclaimed item rewards expired.</#B8C2D4>'
+
+  # Shown for pending empty. Empty text disables this message.
+  empty: '<#B8C2D4>You have no pending item rewards.</#B8C2D4>'
+
+  # Successful item claim. The remaining inventory state was persisted before this is sent.
+  claimed: '<#B8C2D4>Available rewards were added to your inventory.</#B8C2D4>'
+
+  # An item claim still has a remainder. Make inventory space before claiming again.
+  full: '<#B8C2D4>Make room in your inventory to collect the remaining items.</#B8C2D4>'
+
+  # Overflow was persisted. The panel offers the inbox action; non-item actions never enter this inbox.
+  received:
+    - '<#B8C2D4>Your inventory was full.</#B8C2D4>'
+    - '<#B8C2D4>The remaining items are waiting in your rewards inbox.</#B8C2D4>'
+
+# Hunt-wide availability changes; values include <hunt> and the internal <hunt_id>.
+schedule:
+  # Shown for schedule opened. Plain values: <hunt>.
+  opened: '<#B8C2D4><hunt> is now open!</#B8C2D4>'
+
+  # Shown for schedule closed. Plain values: <hunt>.
+  closed: '<#B8C2D4><hunt> has ended. Thank you for hunting!</#B8C2D4>'
+
+# Administrator/editor outcomes. Messages do not bypass permission, confirmation or normal command checks.
+admin:
+  # The selected destination contains another registered egg.
+  destination-egg:
+    - '<#B8C2D4>Another egg already occupies this spot.'
+    - '<#B8C2D4>Choose a different empty block.'
+
+  # New placements and moves need an air block; editing a clue or order does not.
+  destination-block:
+    - '<#B8C2D4>A block is already where this egg would go.'
+    - '<#B8C2D4>Aim at empty space above a surface'
+    - '<#B8C2D4>or move to a clear spot, then try again.'
+
+  # World or chunk is unavailable; storage has not been changed.
+  destination-unloaded:
+    - '<#B8C2D4>That location is not loaded.'
+    - '<#B8C2D4>Visit the area, then try placing'
+    - '<#B8C2D4>or moving the egg again.'
+
+  # Conflicting edits are reserved until the pending write finishes.
+  placement-busy: '<#B8C2D4>This egg or location is still being saved. Wait a moment before trying again.'
+  # Shown for admin create-prompt. Empty text disables this message.
+  create-prompt:
+    - '<#B8C2D4>First, type a unique ID such as <#FFE49A>summer<#B8C2D4>.'
+    - '<#B8C2D4>Use lowercase letters, numbers, - or _; cancel to stop.'
+
+  # Second creation step. <id> is the validated ID captured in the first step.
+  create-name-prompt:
+    - '<#B8C2D4>Now type the display name for <#FFE49A><id><#B8C2D4>.'
+    - '<#B8C2D4>Spaces and MiniMessage colors are welcome; cancel to stop.'
+
+  # Shown for admin hint-prompt. Empty text disables this message.
+  hint-prompt:
+    - '<#B8C2D4>Write a clue for egg <#FFE49A>#<order><#B8C2D4> in chat.'
+    - '<#B8C2D4>Type default to use its template clue, or cancel.'
+
+  # Shown for admin order-prompt. Empty text disables this message.
+  order-prompt:
+    - '<#B8C2D4>Type a collection order of 0 or higher.</#B8C2D4>'
+
+  # Shown for admin input-cancelled. Empty text disables this message.
+  input-cancelled: '<#B8C2D4>Editor input cancelled or expired.</#B8C2D4>'
+
+  # Shown for admin edit-on. Empty text disables this message.
+  edit-on:
+    - '<#B8C2D4>Editing enabled.</#B8C2D4>'
+    - '<#B8C2D4>Select a hunt and template, then place eggs.</#B8C2D4>'
+
+  # Shown for admin edit-off. Empty text disables this message.
+  edit-off: '<#B8C2D4>Editing disabled.</#B8C2D4>'
+
+  # Compact committed placement receipt. <hunt> is a themed, underlined reference with the hover below.
+  placed: '<#76F5A4>✔ <#DCE3EE>Placed <template><#DCE3EE> in <underlined><hunt></underlined><#DCE3EE> <#606A7B>· <#C49BFF>#<order>'
+
+  # Hover on the hunt reference. Values are inserted safely; newline tags separate short contextual lines.
+  placed-hover: '<#FFE49A><bold><hunt></bold><newline><#DCE3EE><total> eggs hidden in this hunt<newline><newline><#A8B7C7>World: <#DCE3EE><world><newline><#A8B7C7>Position: <#DCE3EE><position>'
+
+  # Hover on the egg name in placement and removal receipts. All operation values remain unparsed.
+  egg-hover: '<#FFE49A><bold><template></bold><newline><newline><#A8B7C7>Template: <#DCE3EE><template_id><newline><#A8B7C7>World: <#DCE3EE><world><newline><#A8B7C7>Position: <#DCE3EE><position><newline><#A8B7C7>Collection order: <#C49BFF>#<order>'
+
+  # Shown after copying a cursor item into the hunt dashboard icon.
+  icon-saved: '<#B8C2D4>The hunt icon was updated. Your item stays in your inventory.'
+
+  # Shown for admin removed. Empty text disables this message.
+  removed: '<#FF7777>✖ <#DCE3EE>Removed <template><#DCE3EE> from <underlined><hunt></underlined><#DCE3EE> <#606A7B>· <#C49BFF>#<order>'
+
+  # Shown for admin moved. Empty text disables this message.
+  moved: '<#B8C2D4>Egg moved; its discovery history was preserved.</#B8C2D4>'
+
+  # Shown for admin select-target. Empty text disables this message.
+  select-target: '<#B8C2D4>Look at an egg first.</#B8C2D4>'
+
+  # Shown for admin saved. Empty text disables this message.
+  saved: '<#B8C2D4>Settings saved and applied.</#B8C2D4>'
+
+  # Shown for admin reloaded. Empty text disables this message.
+  reloaded:
+    - '<#B8C2D4>Configuration reloaded.</#B8C2D4>'
+    - '<#B8C2D4>Active progress and reward rights were preserved.</#B8C2D4>'
+
+  # Rejected reload. <reason> explains the error; the previous running snapshot remains active.
+  reload-failed: '<#B8C2D4>Configuration was not applied: <reason></#B8C2D4>'
+
+  # Shown for admin restart-required. Empty text disables this message.
+  restart-required:
+    - '<#B8C2D4>Storage settings changed. Restart to apply them.</#B8C2D4>'
+    - '<#B8C2D4>No settings were replaced.</#B8C2D4>'
+
+  # Shown for admin confirm. Empty text disables this message.
+  confirm:
+    - '<#B8C2D4>Repeat the command with confirm.'
+    - '<#B8C2D4>This action changes saved hunt data.'
+
+  # Shown for admin preview. Plain values: <preset>.
+  preview: '<#B8C2D4>Previewing <preset>.</#B8C2D4>'
+
+  # Shown when a legacy import begins. <folder> is the resolved legacy folder.
+  migration-started: '<#B8C2D4>Importing legacy data from <folder>. Administrator commands are unavailable until it finishes.</#B8C2D4>'
+
+  # Explicit migration result. <report> is the generated result-report path.
+  migration: '<#B8C2D4>Migration finished. Imported hunts are disabled until you enable them. Report: <report></#B8C2D4>'
+
+  # Confirmed attempt reset. <count> is the affected attempt count; earned claims remain protected.
+  reset: '<#B8C2D4>Cleared <#FFE49A><count><#B8C2D4> player attempts while keeping earned reward claims.'
+
+  # A successful reset that had no attempt rows to clear; zero is never presented as a failed operation.
+  reset-empty: '<#B8C2D4>No attempts needed clearing; earned reward claims are unchanged.'
+
+  # Compact header for the recovery list. <count> is the number of uncertain rows returned.
+  deliveries-count: '<#B8C2D4>Uncertain reward deliveries: <count></#B8C2D4>'
+
+  # One recovery row. <id> is its dispatch UUID; <state> is its persisted state.
+  delivery-entry: '<#B8C2D4><id></#B8C2D4> <#B8C2D4><state></#B8C2D4>'
+
+  # Recovery update result. <count> is the number of rows matching the confirmed operation.
+  deliveries-updated: '<#B8C2D4>Updated deliveries: <count></#B8C2D4>'
+
+  # Shown for admin deliveries-failed. Empty text disables this message.
+  deliveries-failed: '<#B8C2D4>Could not read or update reward deliveries. Inspect the server log.</#B8C2D4>'
+
+# Chat outcome for action-cancelled; empty text disables the message. Named values remain unparsed.
+action-cancelled: '<#B8C2D4>Another plugin cancelled this action. No changes were applied.</#B8C2D4>'
+
+# Chat outcome for admin.token-received; empty text disables the message. Named values remain unparsed.
+admin.token-received: ''
+
+# Chat outcome for admin.token-full; empty text disables the message. Named values remain unparsed.
+admin.token-full: '<#B8C2D4>Make room in your inventory, then choose the egg again.</#B8C2D4>'
+
+# Chat outcome for admin.reset-failed; empty text disables the message. Named values remain unparsed.
+admin.reset-failed: '<#B8C2D4>Could not reset attempts. Please check the server log.</#B8C2D4>'
+
+# Shown when a placement or progress change could not be saved to the database.
+admin.save-failed: '<#B8C2D4>The change could not be saved. Please try again.</#B8C2D4>'
+
+# Shown when a collection order is not a whole number of zero or higher.
+admin.order-invalid: '<#B8C2D4>Choose a collection order of zero or higher.</#B8C2D4>'
+
+# Chat outcome for admin.deleted; empty text disables the message. Named values remain unparsed.
+admin.deleted: '<#B8C2D4>Deleted the empty hunt <hunt>.</#B8C2D4>'
+
+# Fallback heading when a message-specific title is missing or empty. Keep this nonempty.
+panel-title: '<#7FFFE1><bold>Easter Eggs</bold></#7FFFE1>'
+
+# Every chat message has a heading and a muted description. Empty titles use panel-title.
+# Shown when leaving a hunt without an active attempt; empty disables it.
+no-active-attempt: '<#B8C2D4>You have no active attempt to leave.'
+
+# Shown when a placement is busy or edit mode is inactive; empty disables it.
+admin.placement-unavailable: '<#B8C2D4>Enable editing and wait for any pending save, then try again.'
+
+# Centered headings; missing or empty entries use panel-title.
+panel-titles:
+  # Heading for occupied target locations.
+  admin.destination-egg: '<#FF7777><bold>Spot Already Used</bold>'
+
+  # Heading for a solid-block placement target.
+  admin.destination-block: '<#FF7777><bold>Choose an Empty Space</bold>'
+
+  # Heading for unloaded placement destinations.
+  admin.destination-unloaded: '<#FFE49A><bold>Visit This Area First</bold>'
+
+  # Heading for a pending placement write.
+  admin.placement-busy: '<#FFE49A><bold>Still Saving</bold>'
+  # Heading for an unavailable attempt.
+  no-active-attempt: '<#FFD166><bold>No Active Attempt</bold></#FFD166>'
+
+  # Heading for an unavailable placement operation.
+  admin.placement-unavailable: '<#FFD166><bold>Egg Not Ready</bold></#FFD166>'
+
+  # Centered heading for error; its body is configured separately.
+  error: '<#FF7777><bold>Action Unavailable</bold></#FF7777>'
+
+  # Centered heading for no-permission; its body is configured separately.
+  no-permission: '<#FF7777><bold>Permission Required</bold></#FF7777>'
+
+  # Centered heading for player-only; its body is configured separately.
+  player-only: '<#FF7777><bold>Player Action</bold></#FF7777>'
+
+  # Centered heading for unknown-hunt; its body is configured separately.
+  unknown-hunt: '<#FF7777><bold>Hunt Not Found</bold></#FF7777>'
+
+  # Centered heading for unknown-template; its body is configured separately.
+  unknown-template: '<#FF7777><bold>Template Not Found</bold></#FF7777>'
+
+  # Centered heading for unknown-particle; its body is configured separately.
+  unknown-particle: '<#FF7777><bold>Effect Not Found</bold></#FF7777>'
+
+  # Centered heading for inactive; its body is configured separately.
+  inactive: '<#FFD166><bold>Hunt Closed</bold></#FFD166>'
+
+  # Centered heading for requirements; its body is configured separately.
+  requirements: '<#FFD166><bold>Entry Requirements</bold></#FFD166>'
+
+  # Centered heading for empty-hunt; its body is configured separately.
+  empty-hunt: '<#FFD166><bold>No Eggs Placed</bold></#FFD166>'
+
+  # Centered heading for start-required; its body is configured separately.
+  start-required: '<#7FFFE1><bold>Start Your Hunt</bold></#7FFFE1>'
+
+  # Centered heading for started; its body is configured separately.
+  started: '<#76F5A4><bold>Hunt Started</bold></#76F5A4>'
+
+  # Centered heading for left; its body is configured separately.
+  left: '<#7FFFE1><bold>Attempt Closed</bold></#7FFFE1>'
+
+  # Centered heading for completed-before; its body is configured separately.
+  completed-before: '<#FFD166><bold>Hunt Already Complete</bold></#FFD166>'
+
+  # Centered heading for cooldown; its body is configured separately.
+  cooldown: '<#FFD166><bold>Next Attempt</bold></#FFD166>'
+
+  # Centered heading for complete; its body is configured separately.
+  complete: '<#76F5A4><bold>Hunt Complete</bold></#76F5A4>'
+
+  # Centered heading for failed; its body is configured separately.
+  failed: '<#FF7777><bold>Time Is Up</bold></#FF7777>'
+
+  # Centered heading for pending.reminder; its body is configured separately.
+  pending.reminder: '<#7FFFE1><bold>Unclaimed Rewards</bold></#7FFFE1>'
+
+  # Centered heading for pending.warning; its body is configured separately.
+  pending.warning: '<#7FFFE1><bold>Rewards Expiring</bold></#7FFFE1>'
+
+  # Centered heading for pending.expired; its body is configured separately.
+  pending.expired: '<#7FFFE1><bold>Reward Deadline</bold></#7FFFE1>'
+
+  # Centered heading for pending.received; its body is configured separately.
+  pending.received: '<#76F5A4><bold>Rewards Saved</bold></#76F5A4>'
+
+  # Centered heading for pending.claimed; its body is configured separately.
+  pending.claimed: '<#76F5A4><bold>Rewards Collected</bold></#76F5A4>'
+
+  # Centered heading for schedule.opened; its body is configured separately.
+  schedule.opened: '<#7FFFE1><bold>Season Open</bold></#7FFFE1>'
+
+  # Centered heading for schedule.closed; its body is configured separately.
+  schedule.closed: '<#7FFFE1><bold>Season Complete</bold></#7FFFE1>'
+
+  # Centered heading for admin.edit-on; its body is configured separately.
+  admin.edit-on: '<#76F5A4><bold>Hunt Editor</bold></#76F5A4>'
+
+  # Centered heading for admin.edit-off; its body is configured separately.
+  admin.edit-off: '<#7FFFE1><bold>Editor Closed</bold></#7FFFE1>'
+
+  # Centered heading for admin.saved; its body is configured separately.
+  admin.saved: '<#76F5A4><bold>Settings Saved</bold></#76F5A4>'
+
+  # Centered heading for admin.reloaded; its body is configured separately.
+  admin.reloaded: '<#76F5A4><bold>Configuration Reloaded</bold></#76F5A4>'
+
+  # Centered heading for admin.reload-failed; its body is configured separately.
+  admin.reload-failed: '<#FF7777><bold>Reload Rejected</bold></#FF7777>'
+
+  # Centered heading for admin.restart-required; its body is configured separately.
+  admin.restart-required: '<#FFD166><bold>Restart Required</bold></#FFD166>'
+
+  # Centered heading for admin.migration; its body is configured separately.
+  admin.migration: '<#7FFFE1><bold>Migration Complete</bold></#7FFFE1>'
+
+  # Heading for admin.migration-started.
+  admin.migration-started: '<#7FFFE1><bold>Migration Started</bold></#7FFFE1>'
+
+  # Centered heading for admin.reset; its body is configured separately.
+  admin.reset: '<#76F5A4><bold>Attempts Reset</bold></#76F5A4>'
+
+  # Centered heading for a reset with no affected attempts.
+  admin.reset-empty: '<#FFE49A><bold>Nothing to Reset</bold></#FFE49A>'
+
+  # Centered heading for the display-name step of hunt creation.
+  admin.create-name-prompt: '<#7FFFE1><bold>Name Your Hunt</bold></#7FFFE1>'
+
+  # Centered heading for a successfully updated hunt icon.
+  admin.icon-saved: '<#76F5A4><bold>Hunt Icon Updated</bold></#76F5A4>'
+
+  # Centered heading for admin.create-prompt; its body is configured separately.
+  admin.create-prompt: '<#7FFFE1><bold>Create a Hunt</bold></#7FFFE1>'
+
+  # Centered heading for admin.hint-prompt; its body is configured separately.
+  admin.hint-prompt: '<#7FFFE1><bold>Edit Hint</bold></#7FFFE1>'
+
+  # Centered heading for admin.order-prompt; its body is configured separately.
+  admin.order-prompt: '<#7FFFE1><bold>Collection Order</bold></#7FFFE1>'
+
+  # Centered heading for loading; its body is configured separately.
+  loading: '<#7FFFE1><bold>Loading Your Hunt</bold></#7FFFE1>'
+
+  # Centered heading for already-found; its body is configured separately.
+  already-found: '<#FFD166><bold>Already Discovered</bold></#FFD166>'
+
+  # Centered heading for shared-taken; its body is configured separately.
+  shared-taken: '<#FFD166><bold>Egg Claimed</bold></#FFD166>'
+
+  # Centered heading for wrong-order; its body is configured separately.
+  wrong-order: '<#FFD166><bold>Follow the Trail</bold></#FFD166>'
+
+  # Centered heading for found; its body is configured separately.
+  found: '<#76F5A4><bold>Egg Discovered</bold></#76F5A4>'
+
+  # Centered heading for hint; its body is configured separately.
+  hint: '<#7FFFE1><bold>Your Clue</bold></#7FFFE1>'
+
+  # Centered heading for hint-cooldown; its body is configured separately.
+  hint-cooldown: '<#FFD166><bold>Next Clue</bold></#FFD166>'
+
+  # Centered heading for no-hint; its body is configured separately.
+  no-hint: '<#FFD166><bold>No Clue Available</bold></#FFD166>'
+
+  # Centered heading for pending.empty; its body is configured separately.
+  pending.empty: '<#FFD166><bold>Inbox Empty</bold></#FFD166>'
+
+  # Centered heading for pending.full; its body is configured separately.
+  pending.full: '<#FFD166><bold>Inventory Full</bold></#FFD166>'
+
+  # Centered heading for admin.input-cancelled; its body is configured separately.
+  admin.input-cancelled: '<#FFD166><bold>Input Cancelled</bold></#FFD166>'
+
+  # Centered heading for admin.placed; its body is configured separately.
+  admin.placed: '<#76F5A4><bold>Egg Placed</bold></#76F5A4>'
+
+  # Centered heading for admin.removed; its body is configured separately.
+  admin.removed: '<#76F5A4><bold>Egg Removed</bold></#76F5A4>'
+
+  # Centered heading for admin.moved; its body is configured separately.
+  admin.moved: '<#76F5A4><bold>Egg Moved</bold></#76F5A4>'
+
+  # Centered heading for admin.select-target; its body is configured separately.
+  admin.select-target: '<#FFD166><bold>Select an Egg</bold></#FFD166>'
+
+  # Centered heading for admin.confirm; its body is configured separately.
+  admin.confirm: '<#FFD166><bold>Confirm This Action</bold></#FFD166>'
+
+  # Centered heading for admin.preview; its body is configured separately.
+  admin.preview: '<#7FFFE1><bold>Effect Preview</bold></#7FFFE1>'
+
+  # Centered heading for admin.deliveries-count; its body is configured separately.
+  admin.deliveries-count: '<#7FFFE1><bold>Reward Recovery</bold></#7FFFE1>'
+
+  # Centered heading for admin.delivery-entry; its body is configured separately.
+  admin.delivery-entry: '<#7FFFE1><bold>Delivery Details</bold></#7FFFE1>'
+
+  # Centered heading for admin.deliveries-updated; its body is configured separately.
+  admin.deliveries-updated: '<#76F5A4><bold>Deliveries Updated</bold></#76F5A4>'
+
+  # Centered heading for admin.deliveries-failed; its body is configured separately.
+  admin.deliveries-failed: '<#FF7777><bold>Recovery Unavailable</bold></#FF7777>'
+
+  # Centered heading for action-cancelled; its body is configured separately.
+  action-cancelled: '<#FFD166><bold>Action Cancelled</bold></#FFD166>'
+
+  # Centered heading for admin.token-received; its body is configured separately.
+  admin.token-received: '<#76F5A4><bold>Egg Ready to Place</bold></#76F5A4>'
+
+  # Centered heading for admin.token-full; its body is configured separately.
+  admin.token-full: '<#FFD166><bold>Inventory Full</bold></#FFD166>'
+
+  # Centered heading for admin.reset-failed; its body is configured separately.
+  admin.reset-failed: '<#FF7777><bold>Reset Unavailable</bold></#FF7777>'
+
+  # Centered heading for usage.
+  usage: '<#FFD166><bold>Check the Command</bold></#FFD166>'
+
+  # Centered heading for admin.save-failed.
+  admin.save-failed: '<#FF7777><bold>Not Saved</bold></#FF7777>'
+
+  # Centered heading for admin.order-invalid.
+  admin.order-invalid: '<#FFD166><bold>Collection Order</bold></#FFD166>'
+
+  # Centered heading for admin.deleted; its body is configured separately.
+  admin.deleted: '<#76F5A4><bold>Hunt Deleted</bold></#76F5A4>'
+
+  # Centered heading for help.invalid-page; its body is configured separately.
+  help.invalid-page: '<#FF7777><bold>Page Unavailable</bold></#FF7777>'
+
+  # Centered heading for reward-message; its body is configured separately.
+  reward-message: ''
+
+# MiniMessage labels for context actions. The renderer chooses safe commands and respects permissions.
+# Inbox actions are only offered by messages that indicate claimable items exist.
+buttons:
+  # Cancels the exact pending editor prompt; stale buttons cannot cancel a newer prompt.
+  cancel-input: '<#FF9999>[Cancel]</#FF9999>'
+  # Visible label for the hunts action; keep it short enough for the chat panel.
+  hunts: '<#7ABFCC>[Hunts]</#7ABFCC>'
+
+  # Visible label for the progress action; keep it short enough for the chat panel.
+  progress: '<#7ABFCC>[Progress]</#7ABFCC>'
+
+  # Visible label for the retry action; keep it short enough for the chat panel.
+  retry: '<#7ABFCC>[Start again]</#7ABFCC>'
+
+  # Visible label for the rewards action; keep it short enough for the chat panel.
+  rewards: '<#7ABFCC>[Rewards]</#7ABFCC>'
+
+  # Visible label for the leaderboard action; keep it short enough for the chat panel.
+  leaderboard: '<#7ABFCC>[Leaderboard]</#7ABFCC>'
+
+  # Visible label for the inbox action; keep it short enough for the chat panel.
+  inbox: '<#7ABFCC>[Open rewards]</#7ABFCC>'
+
+  # Visible label for the help action; keep it short enough for the chat panel.
+  help: '<#7ABFCC>[Help]</#7ABFCC>'
+
+  # Visible label for the editor action; keep it short enough for the chat panel.
+  editor: '<#7ABFCC>[Editor]</#7ABFCC>'
+
+  # Visible label for the previous action; keep it short enough for the chat panel.
+  previous: '<#7ABFCC>[Previous]</#7ABFCC>'
+
+  # Visible label for the next action; keep it short enough for the chat panel.
+  next: '<#7ABFCC>[Next]</#7ABFCC>'
+
+# MiniMessage hover descriptions for context and navigation buttons. <newline> creates a tooltip line break.
+hovers:
+  # Hover for returning to the originating clue or order list without changing its values.
+  cancel-input: '<#DCE3EE>Return without saving this edit.</#DCE3EE>'
+  # Hover explanation for the hunts action.
+  hunts: '<#7ABFCC>Browse the available seasonal hunts.</#7ABFCC>'
+
+  # Hover explanation for the progress action.
+  progress: '<#7ABFCC>Open this hunt''s progress and collectible list.</#7ABFCC>'
+
+  # Hover explanation for the retry action.
+  retry: '<#7ABFCC>Start a new eligible attempt.</#7ABFCC><newline><#B8C2D4>Existing earned rights are preserved.</#B8C2D4>'
+
+  # Hover explanation for the rewards action.
+  rewards: '<#7ABFCC>Preview milestones and weighted reward chances.</#7ABFCC>'
+
+  # Hover explanation for the leaderboard action.
+  leaderboard: '<#7ABFCC>Browse the enabled hunt rankings.</#7ABFCC>'
+
+  # Hover explanation for the inbox action.
+  inbox: '<#7ABFCC>Claim item rewards that did not fit in your inventory.</#7ABFCC><newline><#B8C2D4>Free some inventory space before claiming.</#B8C2D4>'
+
+  # Hover explanation for the help action.
+  help: '<#7ABFCC>Browse your available commands and hover for details.</#7ABFCC>'
+
+  # Hover explanation for the editor action.
+  editor: '<#7ABFCC>Open the administrator hunt editor.</#7ABFCC>'
+
+  # Hover explanation for the previous action.
+  previous: '<#7ABFCC>Open the previous command page.</#7ABFCC>'
+
+  # Hover explanation for the next action.
+  next: '<#7ABFCC>Open the next command page.</#7ABFCC>'
+
+# Paginated command panels. Player and administrator lists are separate and entries follow command permissions.
+help:
+  # Centered player-help title. Titles are the only default chat text using bold.
+  title: '<#DCE3EE><bold>Easter Eggs</bold></#DCE3EE>'
+
+  # Centered subtitle beneath the player-help title.
+  description: '<#B8C2D4>Hover for details. Click to open or fill a command.</#B8C2D4>'
+
+  # Centered administrator-help title, shown only to administrators.
+  admin-title: '<#DCE3EE><bold>Hunt Administration</bold></#DCE3EE>'
+
+  # Centered subtitle beneath the administrator-help title.
+  admin-description: '<#B8C2D4>Hover for details. Click to open or fill a command.</#B8C2D4>'
+
+  # One command row. <command> is a rich click/hover component; <description> is inserted as plain text.
+  row: '  <#606A7B>•</#606A7B> <command> <#606A7B>·</#606A7B> <#B8C2D4><description></#B8C2D4>'
+
+  # Long commands place their description on a separate indented line, retaining click and hover events.
+  command-row: '  <#606A7B>•</#606A7B> <command>'
+
+  # Description beneath a command whose complete row would exceed the default chat width.
+  detail-row: '     <#B8C2D4><description></#B8C2D4>'
+
+  # Centered page controls. <previous>/<next> are components; <page>/<pages> are plain numbers.
+  navigation: '<previous>  <#8792A6><page> / <pages></#8792A6>  <next>'
+
+  # Unavailable page-control appearance. <label> is the plain button label.
+  disabled-navigation: '<#586174>[<label>]</#586174>'
+
+  # Invalid page response. <pages> is the last valid page.
+  invalid-page: '<#D5B877>Choose a command page between 1 and <pages>.</#D5B877>'
+
+  # Player command catalogue. Entries are conditionally shown; changing a label does not change command routing.
+  player:
+    # Command guide entry for menu.
+    menu:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Browse hunts'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Your Hunts</bold></#7FFFE1><newline><newline><#DCE3EE>Browse the available hunts and see how</#DCE3EE><newline><#DCE3EE>many eggs you have found in each one.</#DCE3EE><newline><newline><#DCE3EE>Open a hunt to view its collection,</#DCE3EE><newline><#DCE3EE>rewards and available actions.</#DCE3EE>'
+
+    # Command guide entry for start.
+    start:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs start [hunt]'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Start a timed attempt'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Start a Timed Hunt</bold></#7FFFE1><newline><newline><#DCE3EE>Start or retry a timed hunt.</#DCE3EE><newline><#DCE3EE>The countdown begins when the</#DCE3EE><newline><#DCE3EE>attempt starts.</#DCE3EE><newline><newline><#DCE3EE>Untimed hunts need no start.</#DCE3EE><newline><#DCE3EE>Just explore and find eggs.</#DCE3EE>'
+
+    # Command guide entry for leave.
+    leave:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs leave [hunt]'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Leave a timed attempt'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Leave a Timed Attempt</bold></#7FFFE1><newline><newline><#DCE3EE>End your active timed attempt.</#DCE3EE><newline><#DCE3EE>Its timer stops without completing</#DCE3EE><newline><#DCE3EE>the hunt.</#DCE3EE><newline><newline><#DCE3EE>Untimed hunts cannot be left.</#DCE3EE><newline><#DCE3EE>Your saved discoveries stay intact.</#DCE3EE>'
+
+    # Command guide entry for hint.
+    hint:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs hint [hunt]'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Request a text hint'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Need a Clue?</bold></#7FFFE1><newline><newline><#DCE3EE>Request a written clue for an egg you</#DCE3EE><newline><#DCE3EE>have not found in this hunt.</#DCE3EE><newline><newline><#DCE3EE>Text hints must be enabled. If a hint</#DCE3EE><newline><#DCE3EE>cooldown is active, wait before asking</#DCE3EE><newline><#DCE3EE>again.</#DCE3EE>'
+
+    # Command guide entry for rewards.
+    rewards:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs rewards [hunt]'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Preview rewards'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Hunt Rewards</bold></#7FFFE1><newline><newline><#DCE3EE>Browse the rewards linked to this hunt</#DCE3EE><newline><#DCE3EE>and its egg types.</#DCE3EE><newline><newline><#DCE3EE>Each card shows what you can earn,</#DCE3EE><newline><#DCE3EE>whether it was earned and any</#DCE3EE><newline><#DCE3EE>remaining discovery target.</#DCE3EE>'
+
+    # Command guide entry for leaderboard.
+    leaderboard:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs leaderboard'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Browse rankings'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Rankings</bold></#7FFFE1><newline><newline><#DCE3EE>Browse discovery rankings and the</#DCE3EE><newline><#DCE3EE>fastest recorded hunt completions.</#DCE3EE><newline><newline><#DCE3EE>Add a hunt ID to narrow the list. Speed</#DCE3EE><newline><#DCE3EE>rankings are available for timed hunts.</#DCE3EE>'
+
+    # Command guide entry for preferences.
+    preferences:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs preferences'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Adjust personal effects'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Your Preferences</bold></#7FFFE1><newline><newline><#DCE3EE>Enable or disable your particles,</#DCE3EE><newline><#DCE3EE>sounds, nearby hints and progress bar.</#DCE3EE><newline><newline><#DCE3EE>Your choices are saved for you. They</#DCE3EE><newline><#DCE3EE>do not enable features disabled by the</#DCE3EE><newline><#DCE3EE>hunt or server.</#DCE3EE>'
+
+    # Command guide entry for inbox.
+    inbox:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs inbox'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Claim waiting items'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Reward Inbox</bold></#7FFFE1><newline><newline><#DCE3EE>Claim item rewards saved when your</#DCE3EE><newline><#DCE3EE>inventory did not have enough room.</#DCE3EE><newline><newline><#DCE3EE>Free some inventory space, then click</#DCE3EE><newline><#DCE3EE>an item to collect it. An empty inbox</#DCE3EE><newline><#DCE3EE>shows a message instead.</#DCE3EE>'
+
+  # Administrator command catalogue. This section is permission-gated and paginated.
+  admin:
+    # Bare administrator entry point; menu is the help key, not an accepted subcommand.
+    menu:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs admin'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Open the editor'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Hunt Editor</bold></#7FFFE1><newline><newline><#DCE3EE>Open the hunt editor to manage eggs,</#DCE3EE><newline><#DCE3EE>hunt rules, timing and player feedback.</#DCE3EE><newline><newline><#DCE3EE>Choose a hunt to view its tools. Each</#DCE3EE><newline><#DCE3EE>action still requires its own permission.</#DCE3EE>'
+
+    # Command guide entry for edit.
+    edit:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs admin edit off'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Turn editing off'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Stop Editing</bold></#7FFFE1><newline><newline><#DCE3EE>Leave placement mode so you can</#DCE3EE><newline><#DCE3EE>collect eggs again.</#DCE3EE><newline><newline><#DCE3EE>Getting an egg with give or the template</#DCE3EE><newline><#DCE3EE>gallery enables placement mode</#DCE3EE><newline><#DCE3EE>automatically.</#DCE3EE>'
+
+    # Command guide entry for give.
+    give:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs admin give [hunt] [template]'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Get a placement token'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Placement Item</bold></#7FFFE1><newline><newline><#DCE3EE>Select a hunt and template, then receive</#DCE3EE><newline><#DCE3EE>its egg item in your inventory.</#DCE3EE><newline><newline><#DCE3EE>Editing is enabled automatically. Place</#DCE3EE><newline><#DCE3EE>the item in the world to add an egg to</#DCE3EE><newline><#DCE3EE>that hunt.</#DCE3EE>'
+
+    # Command guide entry for place.
+    place:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs admin place'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Place at your position'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Place an Egg</bold></#7FFFE1><newline><newline><#DCE3EE>Place the currently selected hunt and</#DCE3EE><newline><#DCE3EE>template at the block where you stand.</#DCE3EE><newline><newline><#DCE3EE>Select a hunt and template first. The</#DCE3EE><newline><#DCE3EE>destination must be empty and loaded.</#DCE3EE>'
+
+    # Command guide entry for remove.
+    remove:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs admin remove confirm'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Remove a targeted egg'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Remove an Egg</bold></#7FFFE1><newline><newline><#DCE3EE>Look at a placed egg within six blocks,</#DCE3EE><newline><#DCE3EE>then add confirm to remove it.</#DCE3EE><newline><newline><#DCE3EE>The placement is removed from the hunt.</#DCE3EE><newline><#DCE3EE>Previously earned reward rights are</#DCE3EE><newline><#DCE3EE>preserved.</#DCE3EE>'
+
+    # Command guide entry for move.
+    move:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs admin move'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Move a targeted egg'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Move an Egg</bold></#7FFFE1><newline><newline><#DCE3EE>Look at a placed egg within six blocks to</#DCE3EE><newline><#DCE3EE>move it to your current position.</#DCE3EE><newline><newline><#DCE3EE>It remains the same egg, keeping its</#DCE3EE><newline><#DCE3EE>identity and discovery history.</#DCE3EE>'
+
+    # Command guide entry for copy.
+    copy:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs admin copy'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Copy a targeted egg'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Duplicate an Egg</bold></#7FFFE1><newline><newline><#DCE3EE>Look at a placed egg within six blocks to</#DCE3EE><newline><#DCE3EE>create a copy at your position.</#DCE3EE><newline><newline><#DCE3EE>The copy is a new collectible egg. The</#DCE3EE><newline><#DCE3EE>original stays where it is.</#DCE3EE>'
+
+    # Command guide entry for order.
+    order:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs admin order [number]'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Set collection order'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Collection Order</bold></#7FFFE1><newline><newline><#DCE3EE>Look at an egg and assign a</#DCE3EE><newline><#DCE3EE>collection-order number of zero or</#DCE3EE><newline><#DCE3EE>higher.</#DCE3EE><newline><newline><#DCE3EE>Ordered hunts use these numbers to</#DCE3EE><newline><#DCE3EE>decide which egg players must find next.</#DCE3EE>'
+
+    # Command guide entry for hint.
+    hint:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs admin hint [text]'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Set a placement hint'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Write a Clue</bold></#7FFFE1><newline><newline><#DCE3EE>Look at a placed egg and write the clue</#DCE3EE><newline><#DCE3EE>that players should receive for it.</#DCE3EE><newline><newline><#DCE3EE>This overrides the template clue for</#DCE3EE><newline><#DCE3EE>this placement only. Other eggs keep</#DCE3EE><newline><#DCE3EE>their own hints.</#DCE3EE>'
+
+    # Command guide entry for create.
+    create:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs admin create [id] [name]'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Create a hunt'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>New Hunt</bold></#7FFFE1><newline><newline><#DCE3EE>Create a new hunt with a unique ID and</#DCE3EE><newline><#DCE3EE>a display name.</#DCE3EE><newline><newline><#DCE3EE>IDs use lowercase letters, numbers,</#DCE3EE><newline><#DCE3EE>underscores or dashes. Add eggs</#DCE3EE><newline><#DCE3EE>through the editor afterwards.</#DCE3EE>'
+
+    # Command guide entry for delete.
+    delete:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs admin delete [hunt] confirm'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Delete an empty hunt'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Delete a Hunt</bold></#7FFFE1><newline><newline><#DCE3EE>Delete a hunt after removing all of its</#DCE3EE><newline><#DCE3EE>placed eggs. Add confirm to continue.</#DCE3EE><newline><newline><#DCE3EE>Other configuration must not reference</#DCE3EE><newline><#DCE3EE>it. Invalid deletions are rejected.</#DCE3EE>'
+
+    # Command guide entry for set.
+    set:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs admin set [type] [id] [key] [value]'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Edit a YAML value'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Edit a Setting</bold></#7FFFE1><newline><newline><#DCE3EE>Edit a setting in hunts, templates or</#DCE3EE><newline><#DCE3EE>particle definitions. Use Tab to choose</#DCE3EE><newline><#DCE3EE>an ID and key.</#DCE3EE><newline><newline><#DCE3EE>Supply the new value as YAML. The</#DCE3EE><newline><#DCE3EE>complete configuration is checked</#DCE3EE><newline><#DCE3EE>before the change is applied.</#DCE3EE>'
+
+    # Command guide entry for clone.
+    clone:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs admin clone [type] [source] [new-id]'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Clone configuration'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Copy a Definition</bold></#7FFFE1><newline><newline><#DCE3EE>Copy a hunt, template or particle</#DCE3EE><newline><#DCE3EE>definition into a new file with a unique ID.</#DCE3EE><newline><newline><#DCE3EE>The source remains unchanged. Cloning</#DCE3EE><newline><#DCE3EE>a hunt does not copy its placed eggs.</#DCE3EE>'
+
+    # Command guide entry for reload.
+    reload:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs admin reload'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Reload configuration'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Reload Settings</bold></#7FFFE1><newline><newline><#DCE3EE>Reload configuration files and refresh</#DCE3EE><newline><#DCE3EE>their settings in the running plugin.</#DCE3EE><newline><newline><#DCE3EE>Invalid changes keep the previous</#DCE3EE><newline><#DCE3EE>settings. Changing the storage backend</#DCE3EE><newline><#DCE3EE>requires a restart.</#DCE3EE>'
+
+    # Command guide entry for preview.
+    preview:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs admin preview [preset]'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Preview particles'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Preview an Effect</bold></#7FFFE1><newline><newline><#DCE3EE>Play a particle preset privately in front</#DCE3EE><newline><#DCE3EE>of you for about ten seconds.</#DCE3EE><newline><newline><#DCE3EE>Only you see the preview. It does not</#DCE3EE><newline><#DCE3EE>place an egg or change a template.</#DCE3EE>'
+
+    # Command guide entry for migrate.
+    migrate:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs admin migrate [flat|mysql] [legacy-folder]'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Import legacy data'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Import Old Data</bold></#7FFFE1><newline><newline><#DCE3EE>Import legacy flat-file or MySQL data</#DCE3EE><newline><#DCE3EE>from the specified legacy folder.</#DCE3EE><newline><newline><#DCE3EE>Run from the console with no players</#DCE3EE><newline><#DCE3EE>online. A source backup and migration</#DCE3EE><newline><#DCE3EE>report are created.</#DCE3EE>'
+
+    # Command guide entry for reset.
+    reset:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs admin reset [hunt] [target] confirm'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Reset attempt progress'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Reset Attempts</bold></#7FFFE1><newline><newline><#DCE3EE>Reset attempt progress for one player</#DCE3EE><newline><#DCE3EE>UUID, or use all for the entire hunt.</#DCE3EE><newline><newline><#DCE3EE>Add confirm to apply the reset. Earned</#DCE3EE><newline><#DCE3EE>reward rights remain recorded, so they</#DCE3EE><newline><#DCE3EE>cannot be claimed again.</#DCE3EE>'
+
+    # Command guide entry for deliveries.
+    deliveries:
+      # Plain command usage displayed in chat. [arguments] produce a suggestion rather than immediate execution.
+      syntax: '/eggs admin deliveries'
+
+      # Short plain-text summary shown beside the clickable command.
+      description: 'Inspect uncertain actions'
+
+      # Detailed tooltip; keep short lines and separate paragraphs with <newline>.
+      hover: '<#7FFFE1><bold>Check Deliveries</bold></#7FFFE1><newline><newline><#DCE3EE>List reward actions whose delivery</#DCE3EE><newline><#DCE3EE>could not be confirmed after an</#DCE3EE><newline><#DCE3EE>interruption.</#DCE3EE><newline><newline><#DCE3EE>Check the external result first. Use</#DCE3EE><newline><#DCE3EE>retry or done with the delivery ID, then</#DCE3EE><newline><#DCE3EE>add confirm.</#DCE3EE>'
+
+# Sent when a placed egg is clicked while editing; the panel offers an explicit disable action.
+admin.edit-active:
+  - '<#B8C2D4>Turn off edit mode to collect this egg.'
+
+# Explains why start and leave do not apply to an untimed hunt.
+free-exploration:
+  - '<#B8C2D4>This hunt has no timer.'
+  - '<#B8C2D4>Find eggs whenever you like;'
+  - '<#B8C2D4>your discoveries stay saved.'
+
+# Repeated start commands do not reset the current timed attempt.
+already-started: '<#B8C2D4>Your timer is already running. Continue finding eggs.'
+
+# Concise result after a confirmed active timed attempt is abandoned.
+left:
+  - '<#B8C2D4>Your timed attempt has ended.'
+  - '<#B8C2D4>Start again when you are ready.'
+
+# Headings for the edit-mode reminder and timed-only controls.
+panel-titles.admin.edit-active: '<#FFD166><bold>Edit Mode Active</bold></#FFD166>'
+
+# Heading for freely collectible hunts with no attempt controls.
+panel-titles.free-exploration: '<#7FFFE1><bold>Free Exploration</bold></#7FFFE1>'
+
+# Heading for an already running timed attempt.
+panel-titles.already-started: '<#FFD166><bold>Attempt In Progress</bold></#FFD166>'
+
+# Heading for the end of an active timed attempt.
+panel-titles.left: '<#FFD166><bold>Attempt Ended</bold></#FFD166>'
+
+# Explicit stop command; unlike the edit toggle, repeated clicks cannot turn editing back on.
+buttons.disable-editor: '<#7FFFE1>[Turn Editing Off]</#7FFFE1>'
+
+# Tooltip for the edit-mode stop action.
+hovers.disable-editor: '<#B8C2D4>Leave edit mode and collect eggs normally.'
+
+# Progress action for already discovered eggs and completed hunts; ordinary menu permission still applies.
+buttons.progress: '<#7FFFE1>[View Your Progress]</#7FFFE1>'
+
+# Tooltip for opening the current hunt’s collection and progress.
+hovers.progress: '<#B8C2D4>Review the eggs you have found in this hunt.'
