@@ -152,6 +152,8 @@ permissions:
       - world
       - world_nether
       - world_the_end
+- weight.380
+- displayname.Captain
 - headdb.free.*
 - auction.listings.amount.50
 - auction.listings.amount.captain
@@ -173,11 +175,11 @@ permissions:
 - cmi.openshulker.shift
 - crazyauctions.bid.50
 - crazyauctions.sell.50
-- displayname.Captain
 - drmap.command.create
 - drmap.command.erase
 - drmap.command.info
 - drmap.place
+- drmap.place.magic
 - fastplace.max.20
 - fastplace.use
 - gpflags.command.noenterplayer
@@ -218,7 +220,6 @@ permissions:
 - upgrades.flags.extra.first.claimed
 - upgrades.flags.extra.second.claimed
 - upgrades.kits.extra.tenth.claimed
-- weight.380
 - zauctionhouse.max.50
 parents:
 - firstmate

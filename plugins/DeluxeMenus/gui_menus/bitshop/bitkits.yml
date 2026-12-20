@@ -648,3 +648,41 @@ items:
     - '[refresh]'
     right_click_commands:
     - '[player] kitpreview luminite'
+  'santa':
+    material: NETHERITE_HELMET
+    item_model: mythicarmor:santa_armor_head_piece
+    amount: 1
+    slot: 36
+    display_name: '&cSanta &fKit'
+    lore:
+    - '&e&l'
+    - '&7A festive kit for the holidays.'
+    - '&7Right click to preview'
+    - '&7Once purchased access in /kits'
+    - ''
+    - '&3&l*&a Cost: &f100 Bits'
+    - '&3&l*&7 Left click to buy!'
+    - '&7&o(( This purchase will transfer into seasons&7&o! ))'
+    - '&7&o(( Get Bits from &f&o/storelink&7&o! ))'
+    left_click_requirement:
+      requirements:
+        haskit:
+          type: "!has permission"
+          permission: cmi.kit.santa
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou already have this kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+        anything_here:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_bit%'
+          output: '100'
+          deny_commands:
+          - '[message] &4Bits Shop &8> &fYou need &c100 Bits &fto buy &cSanta Kit&f.'
+          - '[sound] ENTITY_VILLAGER_NO 1 1'
+    left_click_commands:
+    - '[console] bits take %cmi_user_name% 100'
+    - '[console] lp user %cmi_user_name% permission set cmi.kit.santa true'
+    - '[console] msg %cmi_user_name% &2Bits Shop &8> &fYou bought &a1x Santa Kit &ffor &a100 Bits&f.'
+    - '[refresh]'
+    right_click_commands:
+    - '[player] kitpreview santa'    

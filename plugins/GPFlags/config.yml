@@ -1,6 +1,6 @@
 # GP Flags
 # Plugin Version: 5.13.9
-# Server Version: 26.3-277-1f0289c (MC: 26.3)
+# Server Version: 26.3-2662-f819952 (MC: 26.3)
 
 Settings:
   Log Enter/Exit Messages To Console: true
@@ -42,6 +42,54 @@ World Flags:
     NoMobSpawn Flag Ignores Spawners and Eggs: true
     Clear Flags On Transfer Claim: false
   dragon:
+    Default Gamemode: survival
+    PvP Only In PvP-Flagged Claims: false
+    Message To Send When PvP Is Denied: Player vs. player combat is restricted to
+      designated areas.
+    Send Message On Enter PvP Enabled Claim: false
+    Message: PvP is enabled in this claim, be careful
+    Send Message On Exit PvP Enabled Claim: false
+    ExitMessage: PvP is disabled in this area, you are now safe
+    NoMonsterSpawn Flag Ignores Spawners and Eggs: true
+    NoMobSpawn Flag Ignores Spawners and Eggs: true
+    Clear Flags On Transfer Claim: false
+  forgehaven:
+    Default Gamemode: survival
+    PvP Only In PvP-Flagged Claims: false
+    Message To Send When PvP Is Denied: Player vs. player combat is restricted to
+      designated areas.
+    Send Message On Enter PvP Enabled Claim: false
+    Message: PvP is enabled in this claim, be careful
+    Send Message On Exit PvP Enabled Claim: false
+    ExitMessage: PvP is disabled in this area, you are now safe
+    NoMonsterSpawn Flag Ignores Spawners and Eggs: true
+    NoMobSpawn Flag Ignores Spawners and Eggs: true
+    Clear Flags On Transfer Claim: false
+  res_end:
+    Default Gamemode: survival
+    PvP Only In PvP-Flagged Claims: false
+    Message To Send When PvP Is Denied: Player vs. player combat is restricted to
+      designated areas.
+    Send Message On Enter PvP Enabled Claim: false
+    Message: PvP is enabled in this claim, be careful
+    Send Message On Exit PvP Enabled Claim: false
+    ExitMessage: PvP is disabled in this area, you are now safe
+    NoMonsterSpawn Flag Ignores Spawners and Eggs: true
+    NoMobSpawn Flag Ignores Spawners and Eggs: true
+    Clear Flags On Transfer Claim: false
+  res_nether:
+    Default Gamemode: survival
+    PvP Only In PvP-Flagged Claims: false
+    Message To Send When PvP Is Denied: Player vs. player combat is restricted to
+      designated areas.
+    Send Message On Enter PvP Enabled Claim: false
+    Message: PvP is enabled in this claim, be careful
+    Send Message On Exit PvP Enabled Claim: false
+    ExitMessage: PvP is disabled in this area, you are now safe
+    NoMonsterSpawn Flag Ignores Spawners and Eggs: true
+    NoMobSpawn Flag Ignores Spawners and Eggs: true
+    Clear Flags On Transfer Claim: false
+  res_world:
     Default Gamemode: survival
     PvP Only In PvP-Flagged Claims: false
     Message To Send When PvP Is Denied: Player vs. player combat is restricted to

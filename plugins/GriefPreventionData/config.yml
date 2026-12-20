@@ -6,14 +6,22 @@ GriefPrevention:
     world_nether: -1
     world_the_end: -1
     dragon: -1
+    forgehaven: -1
+    res_end: -1
+    res_nether: -1
+    res_world: -1
     Spawn: -1
   Claims:
     Mode:
-      world_the_end: Survival
       dragon: Disabled
       Spawn: Disabled
-      world_nether: Survival
+      res_end: Disabled
+      res_world: Disabled
+      res_nether: Disabled
+      forgehaven: Survival
       world: Survival
+      world_nether: Survival
+      world_the_end: Survival
     PreventGlobalMonsterEggs: true
     PreventTheft: true
     HoppersRequireBuildTrust: false
@@ -83,6 +91,10 @@ GriefPrevention:
       world_nether: false
       world_the_end: false
       dragon: true
+      forgehaven: true
+      res_end: true
+      res_nether: true
+      res_world: true
       Spawn: true
     ProtectFreshSpawns: true
     PunishLogout: false

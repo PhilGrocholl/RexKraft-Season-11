@@ -147,9 +147,6 @@ permissions:
 - weekend.doublerewards:
     value: true
     expiry: 1797811200
-- cmi.command.fly:
-    value: true
-    expiry: 1797921033
 - activity.boost.chance.super:
     value: true
     expiry: 1798383095
@@ -186,6 +183,9 @@ permissions:
 - superpotion.active:
     value: true
     expiry: 1798383095
+- cmi.command.fly:
+    value: true
+    expiry: 1798533209
 - cmi.command.point.*
 - cmi.command.ride.*
 - cmi.teleport.with.*
