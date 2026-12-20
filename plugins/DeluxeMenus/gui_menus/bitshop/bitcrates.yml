@@ -112,7 +112,7 @@ items:
         anything_here:
           type: '>='
           input: '%excellenteconomy_balance_raw_bit%'
-          output: '50'
+          output: '4'
           deny_commands:
           - '[message] &4Bits Shop &8> &fYou need &c50 Bits &fto buy &c1x Infinity Crate Key&f.'
           - '[sound] ENTITY_VILLAGER_NO 1 1'
