@@ -1434,22 +1434,22 @@ Builder:
       experience: 1
     smooth_quartz_slab:
       income: 2.5
-      experience: 1 
+      experience: 1
     poplar_log:
-      income 2.5
+      income: 2.5
       experience: 1
     poplar_wood:
-      income 2.5
-      experience 1
+      income: 2.5
+      experience: 1
     poplar_planks:
-      income 2.5
-      experience 1
+      income: 2.5
+      experience: 1
     poplar_slab:
-      income 2.5
-      experience 1
+      income: 2.5
+      experience: 1
     poplar_fence:
-      income 2.5
-      experience 1
+      income: 2.5
+      experience: 1
     poplar_fence_gate:
-      income 2.5
-      experience 1
+      income: 2.5
+      experience: 1
